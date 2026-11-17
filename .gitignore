@@ -50,3 +50,11 @@ app.*.map.json
 android/key.properties
 android/*.jks
 android/*.keystore
+
+android/key.properties
+android/*.jks
+android/*.keystore
+
+android/key.properties
+android/*.jks
+android/*.keystore
