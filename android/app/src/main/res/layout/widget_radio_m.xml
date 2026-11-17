@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quran Radio 2x1: play / stop button, reciter and live status. -->
+<LinearLayout android:id="@+id/radio_root" xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/radio_bg" android:paddingStart="8dp" android:paddingEnd="14dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+<FrameLayout android:layout_width="48dp" android:layout_height="48dp">
+<ProgressBar android:id="@+id/radio_progress" style="?android:attr/progressBarStyle" android:layout_width="match_parent" android:layout_height="match_parent" android:indeterminateTint="@color/radio_gold" android:visibility="gone" />
+<ImageView android:id="@+id/radio_play" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="4dp" android:background="@drawable/radio_btn" android:padding="9dp" android:scaleType="fitCenter" android:src="@drawable/ic_radio_play" android:contentDescription="Play Quran Radio" />
+</FrameLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+<TextView android:id="@+id/radio_station" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:textSize="14sp" android:textColor="@color/radio_text" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" android:gravity="bottom|start" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="18sp" android:autoSizeStepGranularity="1sp" android:textStyle="bold" android:text="Mishary Alafasy" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.8" android:orientation="horizontal" android:gravity="top|start">
+<ImageView android:id="@+id/radio_live" android:layout_width="8dp" android:layout_height="8dp" android:layout_marginEnd="5dp" android:layout_marginTop="4dp" android:src="@drawable/radio_live_dot" android:visibility="gone" android:importantForAccessibility="no" />
+<TextView android:id="@+id/radio_status" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:textSize="11sp" android:textColor="@color/radio_muted" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" android:gravity="top|start" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" android:text="Live" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resizable: small shows "To Asr" + countdown; medium adds the time;
+     large adds the Arabic name. Chronometer ticks with no wake-ups. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialLayout="@layout/widget_countdown_m"
+    android:previewLayout="@layout/widget_countdown_m"
+    android:minWidth="110dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:description="@string/widget_countdown_desc"
+    android:widgetCategory="home_screen" />

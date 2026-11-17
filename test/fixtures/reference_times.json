@@ -1,0 +1,2050 @@
+[
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+114,
+188,
+549,
+752,
+909,
+978
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+118,
+187,
+550,
+741,
+912,
+977
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+111,
+179,
+545,
+726,
+907,
+972
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+98,
+173,
+542,
+747,
+908,
+979
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+99,
+168,
+532,
+715,
+894,
+959
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+91,
+161,
+524,
+721,
+884,
+951
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+90,
+161,
+523,
+723,
+884,
+950
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+102,
+177,
+538,
+742,
+897,
+968
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+114,
+188,
+549,
+808,
+909,
+978
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+118,
+187,
+550,
+807,
+912,
+977
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+111,
+179,
+545,
+798,
+907,
+972
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+98,
+173,
+542,
+805,
+908,
+979
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+99,
+168,
+532,
+786,
+894,
+959
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+91,
+161,
+524,
+783,
+884,
+951
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+90,
+161,
+523,
+782,
+884,
+950
+]
+},
+{
+"city": "Mogadishu",
+"lat": 2.0469,
+"lng": 45.3182,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+102,
+177,
+538,
+797,
+897,
+968
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+130,
+204,
+554,
+753,
+902,
+972
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+125,
+194,
+556,
+753,
+915,
+980
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+113,
+183,
+550,
+740,
+914,
+980
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+87,
+165,
+547,
+753,
+926,
+999
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+103,
+173,
+537,
+731,
+899,
+965
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+102,
+173,
+529,
+728,
+883,
+950
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+102,
+174,
+528,
+728,
+881,
+948
+]
+},
+{
+"city": "Hargeisa",
+"lat": 9.56,
+"lng": 44.065,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+119,
+195,
+543,
+741,
+889,
+959
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+137,
+211,
+558,
+755,
+902,
+973
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+129,
+199,
+559,
+758,
+918,
+984
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+116,
+186,
+553,
+747,
+918,
+985
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+87,
+165,
+550,
+756,
+933,
+1007
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+106,
+177,
+541,
+737,
+903,
+969
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+107,
+178,
+532,
+732,
+885,
+952
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+108,
+179,
+532,
+731,
+882,
+950
+]
+},
+{
+"city": "Djibouti",
+"lat": 11.5721,
+"lng": 43.1456,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+126,
+202,
+546,
+743,
+889,
+960
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+135,
+209,
+559,
+759,
+907,
+977
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+130,
+199,
+561,
+758,
+920,
+985
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+118,
+188,
+555,
+745,
+919,
+985
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+93,
+170,
+552,
+758,
+931,
+1004
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+108,
+178,
+542,
+736,
+904,
+970
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+107,
+178,
+534,
+733,
+888,
+955
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+107,
+179,
+533,
+733,
+886,
+953
+]
+},
+{
+"city": "Jigjiga",
+"lat": 9.35,
+"lng": 42.8,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+124,
+199,
+548,
+746,
+894,
+965
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+151,
+225,
+575,
+775,
+924,
+994
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+146,
+216,
+577,
+774,
+936,
+1002
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+135,
+204,
+571,
+761,
+935,
+1001
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+110,
+187,
+568,
+774,
+946,
+1019
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+125,
+194,
+558,
+751,
+921,
+986
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+123,
+193,
+550,
+750,
+905,
+971
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+123,
+194,
+550,
+749,
+903,
+970
+]
+},
+{
+"city": "Addis Ababa",
+"lat": 9.03,
+"lng": 38.74,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+140,
+215,
+564,
+763,
+911,
+982
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+142,
+216,
+583,
+787,
+948,
+1017
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+151,
+220,
+584,
+770,
+947,
+1012
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+146,
+215,
+578,
+765,
+940,
+1005
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+138,
+213,
+576,
+779,
+936,
+1007
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+133,
+202,
+566,
+748,
+928,
+993
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+122,
+192,
+558,
+753,
+921,
+988
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+120,
+192,
+557,
+756,
+921,
+988
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+129,
+205,
+572,
+777,
+937,
+1008
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+142,
+216,
+583,
+846,
+948,
+1017
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+151,
+220,
+584,
+840,
+947,
+1012
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+146,
+215,
+578,
+834,
+940,
+1005
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+138,
+213,
+576,
+835,
+936,
+1007
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+133,
+202,
+566,
+820,
+928,
+993
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+122,
+192,
+558,
+817,
+921,
+988
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+120,
+192,
+557,
+818,
+921,
+988
+]
+},
+{
+"city": "Nairobi",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+129,
+205,
+572,
+834,
+937,
+1008
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+162,
+236,
+600,
+804,
+962,
+1032
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+168,
+237,
+601,
+790,
+964,
+1028
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+162,
+231,
+595,
+779,
+958,
+1023
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+152,
+227,
+592,
+797,
+956,
+1027
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+150,
+219,
+583,
+763,
+945,
+1010
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+140,
+211,
+575,
+771,
+937,
+1003
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+139,
+210,
+574,
+773,
+936,
+1003
+]
+},
+{
+"city": "Kampala",
+"lat": 0.3476,
+"lng": 32.5825,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+149,
+225,
+589,
+793,
+951,
+1022
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+123,
+198,
+574,
+778,
+947,
+1017
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+139,
+208,
+575,
+758,
+939,
+1005
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+137,
+206,
+569,
+763,
+930,
+995
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+138,
+213,
+566,
+766,
+917,
+988
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+123,
+192,
+557,
+747,
+919,
+984
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+107,
+178,
+548,
+739,
+917,
+984
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+104,
+176,
+548,
+742,
+917,
+985
+]
+},
+{
+"city": "Dar es Salaam",
+"lat": -6.7924,
+"lng": 39.2083,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+109,
+186,
+562,
+769,
+937,
+1009
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+136,
+216,
+583,
+787,
+948,
+1019
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+145,
+220,
+584,
+770,
+947,
+1014
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+140,
+215,
+578,
+765,
+940,
+1007
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+131,
+213,
+576,
+779,
+936,
+1009
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+127,
+202,
+566,
+748,
+928,
+995
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+116,
+192,
+558,
+753,
+921,
+990
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+114,
+192,
+557,
+756,
+921,
+990
+]
+},
+{
+"city": "Nairobi-Egyptian",
+"lat": -1.2864,
+"lng": 36.8172,
+"method": "EGYPTIAN",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+123,
+205,
+572,
+777,
+937,
+1010
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+161,
+241,
+570,
+758,
+899,
+989
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+140,
+216,
+571,
+775,
+928,
+1018
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+120,
+197,
+565,
+771,
+935,
+1025
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+71,
+159,
+562,
+762,
+966,
+1056
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+114,
+190,
+553,
+757,
+916,
+1006
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+123,
+200,
+545,
+742,
+889,
+979
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+126,
+204,
+544,
+739,
+885,
+975
+]
+},
+{
+"city": "Mecca",
+"lat": 21.4225,
+"lng": 39.8262,
+"method": "UMM_AL_QURA",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+152,
+234,
+559,
+743,
+884,
+974
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+359,
+479,
+731,
+842,
+981,
+1095
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+279,
+390,
+732,
+913,
+1073,
+1178
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+226,
+343,
+726,
+935,
+1109,
+1219
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+2,
+223,
+723,
+985,
+1222,
+1442
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+234,
+348,
+714,
+909,
+1077,
+1183
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+289,
+402,
+706,
+855,
+1007,
+1112
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+300,
+414,
+705,
+845,
+994,
+1100
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+359,
+484,
+719,
+818,
+953,
+1071
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+359,
+479,
+731,
+874,
+981,
+1095
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+279,
+390,
+732,
+959,
+1073,
+1178
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+226,
+343,
+726,
+988,
+1109,
+1219
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+2,
+223,
+723,
+1060,
+1222,
+1442
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+234,
+348,
+714,
+959,
+1077,
+1183
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+289,
+402,
+706,
+896,
+1007,
+1112
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+300,
+414,
+705,
+884,
+994,
+1100
+]
+},
+{
+"city": "London",
+"lat": 51.5074,
+"lng": -0.1278,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "HANAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+359,
+484,
+719,
+847,
+953,
+1071
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+741,
+828,
+1104,
+1239,
+1378,
+1465
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+678,
+758,
+1105,
+1296,
+1450,
+1531
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+637,
+719,
+1099,
+1311,
+1477,
+1559
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+510,
+626,
+1096,
+1344,
+1563,
+1680
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+640,
+721,
+1086,
+1286,
+1448,
+1529
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+681,
+762,
+1078,
+1243,
+1391,
+1473
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+689,
+772,
+1078,
+1235,
+1381,
+1463
+]
+},
+{
+"city": "Minneapolis",
+"lat": 44.9778,
+"lng": -93.265,
+"method": "NORTH_AMERICA",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+739,
+828,
+1092,
+1217,
+1354,
+1443
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-01-15",
+"utcMinutes": [
+328,
+484,
+687,
+758,
+889,
+1038
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-08",
+"utcMinutes": [
+216,
+355,
+689,
+853,
+1022,
+1153
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-03-29",
+"utcMinutes": [
+138,
+292,
+683,
+885,
+1073,
+1217
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-06-21",
+"utcMinutes": [
+-41,
+114,
+680,
+960,
+1244,
+1399
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-09-23",
+"utcMinutes": [
+158,
+303,
+670,
+853,
+1034,
+1169
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-10-25",
+"utcMinutes": [
+241,
+381,
+662,
+783,
+940,
+1072
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-11-01",
+"utcMinutes": [
+256,
+399,
+662,
+769,
+922,
+1056
+]
+},
+{
+"city": "Oslo",
+"lat": 59.9139,
+"lng": 10.7522,
+"method": "MUSLIM_WORLD_LEAGUE",
+"madhab": "SHAFI",
+"date": "2026-12-21",
+"utcMinutes": [
+332,
+498,
+676,
+727,
+852,
+1009
+]
+}
+]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Honeycomb widget: pointy-top hexagon (vector, shown fitCenter so it keeps its shape). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp" android:height="115.47dp"
+    android:viewportWidth="100" android:viewportHeight="115.47">
+    <path android:fillColor="@color/hex_rim" android:pathData="M50.00,0.00 L100.00,28.87 L100.00,86.60 L50.00,115.47 L0.00,86.60 L0.00,28.87 Z" />
+    <path android:fillColor="@color/hex_fill" android:pathData="M50.00,3.50 L96.97,30.62 L96.97,84.85 L50.00,111.97 L3.03,84.85 L3.03,30.62 Z" />
+    <path android:strokeColor="#33FFFFFF" android:strokeWidth="1" android:pathData="M50.00,8.00 L93.07,32.87 L93.07,82.60 L50.00,107.47 L6.93,82.60 L6.93,32.87 Z" />
+</vector>

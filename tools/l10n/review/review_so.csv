@@ -1,0 +1,634 @@
+﻿key,english,translation,correction,where it appears,screenshot,notes
+about_credits,Recording credits & licences,Codadka iyo shatiyadooda,,Settings > About,screenshots/so/16_about.png,
+about_how,How times are calculated,Sida waqtiyada loo xisaabiyo,,Settings > About,screenshots/so/16_about.png,
+about_how_body,Times use the standard astronomical method with the calculation method you choose in Prayer times. Your local mosque may differ by a few minutes; you can adjust each prayer there.,"Waqtiyada waxaa lagu xisaabiyaa habka xiddigiska ee caadiga ah, iyadoo la raacayo habka xisaabta ee aad ka dooratay Waqtiyada salaadda. Masjidkaaga waxaa laga yaabaa inuu dhowr daqiiqo ka duwanaado; salaad kasta halkaas ayaad ka hagaajin kartaa.",,Settings > About,screenshots/so/16_about.png,
+about_oss,Open-source licences,Shatiyada furan (open-source),,Settings > About,screenshots/so/16_about.png,
+about_privacy,Privacy policy,Qaanuunka sirta,,Settings > About,screenshots/so/16_about.png,
+about_private,Private and offline,Sir iyo internet la'aan,,Settings > About,screenshots/so/16_about.png,
+about_private_body,"Every time is worked out on your phone. There is no account and no ads, and prayer times, the Athan and the Qibla work without internet. Quran Radio, crash reports, usage statistics and announcements use the internet; you can turn the last three off in Settings → Privacy & data.","Waqti kasta taleefankaaga ayaa lagu xisaabiyaa. Ma jiro akoon iyo xayeysiis, waqtiyada salaadda, aadaanka iyo qibladuna internet la'aan ayay shaqeeyaan. Raadiyaha Quraanka, warbixinnada cilladaha, tirakoobka isticmaalka iyo ogeysiisyada ayaa internet isticmaala; saddexda dambe waad ka dami kartaa Dejinta → Asturnaanta iyo xogta.",,Settings > About,screenshots/so/16_about.png,
+about_rate,Rate Salaad,Qiimee Salaad,,Settings > About,screenshots/so/16_about.png,
+about_rate_sub,On Google Play,Google Play,,Settings > About,screenshots/so/16_about.png,
+about_tagline,Prayer times and the call to prayer,Waqtiyada salaadda iyo aadaanka,,Settings > About,screenshots/so/16_about.png,
+about_terms,Terms of use,Shuruudaha isticmaalka,,Settings > About,screenshots/so/16_about.png,
+about_version,Version,Nooca,,Settings > About,screenshots/so/16_about.png,
+about_version_n,Version {v},Nooca {v},,Settings > About,screenshots/so/16_about.png,Keep exactly: {v}
+about_what,What it does,Waxa uu qabto,,Settings > About,screenshots/so/16_about.png,
+about_what_body,"Salaad shows the five daily prayer times for where you are, plays the Athan on time, points you to the Qibla, and can quiet your phone during prayer.","Salaad wuxuu kuu muujiyaa shanta waqti ee salaadda meesha aad joogto, aadaanka waqtigiisa ayuu kuu dhawaaqaa, qiblada ayuu kuu tilmaamaa, salaadda inta lagu jirona taleefankaaga wuu aamusin karaa.",,Settings > About,screenshots/so/16_about.png,
+athan_apply_all,Apply to all,Dhammaan u isticmaal,,Settings > Athan,screenshots/so/06_athan.png,
+athan_count_hint,The Athan plays for {n} of 5 prayers. Choose the sound for each one below.,Aadaanku wuxuu u dhawaaqayaa {n} ka mid ah 5-ta salaadood. Hoos ka dooro codka salaad kasta.,,Settings > Athan,screenshots/so/06_athan.png,Keep exactly: {n}
+athan_default,Default,Caadi,,Settings > Athan,screenshots/so/06_athan.png,
+athan_fade,Fade in,Si tartiib ah u kac,,Settings > Athan,screenshots/so/06_athan.png,
+athan_fade_sub,Starts softly and rises to your volume (about 3 seconds for a short Athan),Wuxuu ku bilaabmaa cod hoose kadibna wuu kordhaa (qiyaastii 3 ilbiriqsi aadaanka gaaban),,Settings > Athan,screenshots/so/06_athan.png,
+athan_fajr_adhan,Fajr adhan,Aadaanka Subaxa,,Settings > Athan,screenshots/so/06_athan.png,
+athan_fajr_version,Fajr version,Nooca Subaxa,,Settings > Athan,screenshots/so/06_athan.png,
+athan_for_all,{name} for every prayer,{name} salaad kasta,,Settings > Athan,screenshots/so/06_athan.png,Keep exactly: {name}
+athan_for_prayer,{prayer} Athan,Aadaanka {prayer},,Settings > Athan,screenshots/so/06_athan.png,Keep exactly: {prayer}
+athan_full,Full,Dhammaystiran,,Settings > Athan,screenshots/so/06_athan.png,
+athan_full_athan,Full Athan,Aadaan dhammaystiran,,Settings > Athan,screenshots/so/06_athan.png,
+athan_listening,Listening: {name},Waxaa la dhegeysanayaa: {name},,Settings > Athan,screenshots/so/06_athan.png,Keep exactly: {name}
+athan_next_when,Next prayer · {when},Salaadda xigta · {when},,Settings > Athan,screenshots/so/06_athan.png,Keep exactly: {when}
+athan_none_hint,No prayer plays the Athan yet. Pick Athan on a card below.,Weli salaad aadaan leh ma jirto. Kaararka hoose midkood ka dooro Aadaan.,,Settings > Athan,screenshots/so/06_athan.png,
+athan_passed,Passed today,Maanta way dhaaftay,,Settings > Athan,screenshots/so/06_athan.png,
+athan_preview_failed,Couldn't play the preview,Codka lama tijaabin karin,,Settings > Athan,screenshots/so/06_athan.png,
+athan_shia,(Shia adhan),(aadaanka Shiicada),,Settings > Athan,screenshots/so/06_athan.png,
+athan_short,Short,Gaaban,,Settings > Athan,screenshots/so/06_athan.png,
+athan_short_hint,"Only the first two takbeers, about 10 to 25 seconds.","Kaliya labada takbiir ee hore, qiyaastii 10 ilaa 25 ilbiriqsi.",,Settings > Athan,screenshots/so/06_athan.png,
+athan_turkish,Turkish adhan,Aadaan Turki ah,,Settings > Athan,screenshots/so/06_athan.png,
+athan_unnamed,Unnamed muezzin,Mu'addin aan magaciisa la sheegin,,Settings > Athan,screenshots/so/06_athan.png,
+athan_unnamed_paren,(muezzin not named),(mu'addinka magaciisa lama sheegin),,Settings > Athan,screenshots/so/06_athan.png,
+athan_volume,Athan volume,Codka aadaanka,,Settings > Athan,screenshots/so/06_athan.png,
+athan_volume_hint,On top of your phone's alarm volume.,Waxay ku xiran tahay codka alaarmiga taleefankaaga.,,Settings > Athan,screenshots/so/06_athan.png,
+common_back,Back,Dib u noqo,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_copied,Copied,Waa la koobiyeeyay,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_copy,Copy,Koobiyee,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_done,Done,Dhammaad,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_in_hm,in {h} h {m} min,{h} saac iyo {m} daqiiqo kadib,,Buttons and words used on many screens,screenshots/so/05_settings.png,Keep exactly: {h} {m}
+common_in_m,in {m} min,{m} daqiiqo kadib,,Buttons and words used on many screens,screenshots/so/05_settings.png,Keep exactly: {m}
+common_listen,Listen,Dhegeyso,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_min,{n} min,{n} daq,,Buttons and words used on many screens,screenshots/so/05_settings.png,Keep exactly: {n}
+common_minutes,"{n, plural, one{# minute} other{# minutes}}","{n, plural, one{# daqiiqo} other{# daqiiqo}}",,Buttons and words used on many screens,screenshots/so/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+common_off,Off,Dami,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_on,On,Shid,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_seconds_short,{n} s,{n} ilb,,Buttons and words used on many screens,screenshots/so/05_settings.png,Keep exactly: {n}
+common_share,Share,La wadaag,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_stop,Stop,Jooji,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+common_today,Today,Maanta,,Buttons and words used on many screens,screenshots/so/05_settings.png,
+compass_0,N,W,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_1,NE,WB,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_2,E,B,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_3,SE,KB,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_4,S,K,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_5,SW,KG,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_6,W,G,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+compass_7,NW,WG,,Qibla compass and Home shortcut,screenshots/so/04_qibla.png,Shown in capitals.
+credits_athan_title,Athan recordings,Codadka aadaanka,,Settings > About > Credits,screenshots/so/16_about.png,
+credits_count,"{n, plural, one{# recording.} other{# recordings.}}","{n, plural, one{# cod.} other{# cod.}}",,Settings > About > Credits,screenshots/so/16_about.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+credits_licence,Licence: {licence},Shatiga: {licence},,Settings > About > Credits,screenshots/so/16_about.png,Keep exactly: {licence}
+credits_meanings,"Meanings from QuranEnc.com, used exactly as published and kept up to date: {list}","Macnaha waxaa laga soo qaatay QuranEnc.com, sidii loo daabacay, waana la cusboonaysiiyaa: {list}",,Settings > About > Credits,screenshots/so/16_about.png,Keep exactly: {list}
+credits_quran,"Qur'an text: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Used exactly as published.","Qoraalka Quraanka: Tanzil Quran Text (Cuthmaani), tanzil.net, Creative Commons Attribution 3.0. Sidii loo daabacay ayaa loo isticmaalay.",,Settings > About > Credits,screenshots/so/16_about.png,
+credits_quran_title,Qur'an text and meanings,Qoraalka Quraanka iyo macnihiisa,,Settings > About > Credits,screenshots/so/16_about.png,
+credits_radio,"Quran Radio: live streams from MP3Quran.net (mp3quran.net), a free Quran audio library. Recitations belong to their reciters and MP3Quran.net.","Raadiyaha Quraanka: toos looga sii daayo MP3Quran.net (mp3quran.net), maktabad bilaash ah oo codadka Quraanka ah. Akhrintu waxay leeyihiin qurraaga iyo MP3Quran.net.",,Settings > About > Credits,screenshots/so/16_about.png,
+credits_shorts,The {n} short (takbeer) versions are clipped from these and share their licences.,"{n}-da nooc ee gaaban (takbiirka) waxaa laga gooyay kuwan, shatigoodana way wadaagaan.",,Settings > About > Credits,screenshots/so/16_about.png,Keep exactly: {n}
+daily_ayah,AYAH OF THE DAY,AAYADDA MAANTA,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Shown in capitals.
+daily_ayah_label,AYAH,AAYAD,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Shown in capitals.
+daily_dua,DUA OF THE DAY,DUCADA MAANTA,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Shown in capitals.
+daily_dua_label,DUA,DUCO,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Shown in capitals.
+daily_less,Show less,Wax yar tus,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_more,Show more,Wax badan tus,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_removed,Removed from saved,Waa laga saaray keydka,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_save,Save,Keydi,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_saved,Saved,Waa la keydiyay,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_saved_count,"{n, plural, =0{None yet} one{# saved} other{# saved}}","{n, plural, =0{Weli ma jiro} one{# la keydiyay} other{# la keydiyay}}",,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+daily_saved_empty,Nothing saved yet. Tap the bookmark on a card to keep it here.,Weli waxba lama keydin. Taabo calaamadda keydinta ee kaarka si uu halkan u yimaado.,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_saved_title,Saved verses,Aayadaha la keydiyay,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_share_image,Share as image,U wadaag sawir ahaan,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_source_meaning,Meaning: QuranEnc.com · {translator},Macnaha: QuranEnc.com · {translator},,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Keep exactly: {translator}
+daily_source_text,Qur'an text: Tanzil.net,Qoraalka Quraanka: Tanzil.net,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+daily_surah_ref,{surah} {ref},{surah} {ref},,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,Keep exactly: {ref} {surah}
+daily_unsave,Remove from saved,Ka saar keydka,,"Home, Ayah and Dua cards",screenshots/so/03_home_ayah_dua.png,
+date_month_year,{month} {year},{month} {year},,Date format,screenshots/so/02_home.png,Keep exactly: {month} {year}
+date_short_full,"{weekday}, {day} {month} {year}","{weekday}, {day} {month} {year}",,Date format,screenshots/so/02_home.png,Keep exactly: {day} {month} {weekday} {year}
+date_weekday_day_month,"{weekday}, {day} {month}","{weekday}, {day} {month}",,Date format,screenshots/so/02_home.png,Keep exactly: {day} {month} {weekday}
+day_1,Monday,Isniin,,Dates (everywhere),screenshots/so/02_home.png,
+day_2,Tuesday,Talaado,,Dates (everywhere),screenshots/so/02_home.png,
+day_3,Wednesday,Arbaco,,Dates (everywhere),screenshots/so/02_home.png,
+day_4,Thursday,Khamiis,,Dates (everywhere),screenshots/so/02_home.png,
+day_5,Friday,Jimco,,Dates (everywhere),screenshots/so/02_home.png,
+day_6,Saturday,Sabti,,Dates (everywhere),screenshots/so/02_home.png,
+day_7,Sunday,Axad,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_1,Mon,Isn,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_2,Tue,Tal,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_3,Wed,Arb,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_4,Thu,Kha,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_5,Fri,Jim,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_6,Sat,Sab,,Dates (everywhere),screenshots/so/02_home.png,
+day_short_7,Sun,Axd,,Dates (everywhere),screenshots/so/02_home.png,
+dur_h,{h} h,{h} saac,,"Durations (""1 h 5 min"")",screenshots/so/02_home.png,Keep exactly: {h}
+dur_hm,{h} h {m} min,{h} saac {m} daq,,"Durations (""1 h 5 min"")",screenshots/so/02_home.png,Keep exactly: {h} {m}
+dur_m,{m} min,{m} daq,,"Durations (""1 h 5 min"")",screenshots/so/02_home.png,Keep exactly: {m}
+greet_afternoon,Good afternoon,Galab wanaagsan,,"Home, greeting",screenshots/so/02_home.png,
+greet_dawn,Blessed dawn,Waabberi barakaysan,,"Home, greeting",screenshots/so/02_home.png,
+greet_evening,Good evening,Fiid wanaagsan,,"Home, greeting",screenshots/so/02_home.png,
+greet_night,Peaceful night,Habeen nabadeed,,"Home, greeting",screenshots/so/02_home.png,
+hero_at,at {time},{time},,"Home, top",screenshots/so/02_home.png,Keep exactly: {time}
+hero_duha,Duha time,Waqtiga Duxada,,"Home, top",screenshots/so/02_home.png,
+hero_next_tomorrow,{prayer} · tomorrow,{prayer} · berri,,"Home, top",screenshots/so/02_home.png,Keep exactly: {prayer}
+hero_now,now {prayer},hadda waa {prayer},,"Home, top",screenshots/so/02_home.png,Keep exactly: {prayer}
+hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,Keep exactly: {day} {month}
+hijri_full,{day} {month} {year} AH,{day} {month} {year} H,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,Keep exactly: {day} {month} {year}
+hijri_m1,Muharram,Muxarram,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m10,Shawwal,Shawwaal,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m11,Dhu al-Qi'dah,Dulqacda,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m12,Dhu al-Hijjah,Dulxijja,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m2,Safar,Safar,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m3,Rabi' al-Awwal,Rabiicul Awwal,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m4,Rabi' al-Thani,Rabiicul Aakhir,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m5,Jumada al-Ula,Jamaadul Awwal,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m6,Jumada al-Akhirah,Jamaadul Aakhir,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m7,Rajab,Rajab,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m8,Sha'ban,Shacbaan,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_m9,Ramadan,Ramadaan,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,
+hijri_year,{year} AH,{year} H,,"Hijri date (Home, Settings, widgets)",screenshots/so/02_home.png,Keep exactly: {year}
+home_athans,Athans,Aadaannada,,Home,screenshots/so/02_home.png,
+home_auto_silent,Auto-silent,Aamusin,,Home,screenshots/so/02_home.png,
+home_choose_muezzin,Choose a muezzin,Dooro mu'addin,,Home,screenshots/so/02_home.png,
+home_done,Done,Dhammaatay,,Home,screenshots/so/02_home.png,
+home_fasting_today,Fasting today,Soonka maanta,,Home,screenshots/so/02_home.png,
+home_makkah_hint,Times shown are for Makkah until you choose a location. Salaad works fully offline once set.,"Waqtiyadu waa kuwa Makka ilaa aad goobtaada doorato. Markaad dejiso, Salaad internet la'aan ayuu u shaqeeyaa.",,Home,screenshots/so/02_home.png,
+home_mode_notify,{prayer}: notification,{prayer}: ogeysiis,,Home,screenshots/so/02_home.png,Keep exactly: {prayer}
+home_mode_off,{prayer}: off,{prayer}: dansan,,Home,screenshots/so/02_home.png,Keep exactly: {prayer}
+home_month,Month,Bisha,,Home,screenshots/so/02_home.png,
+home_month_timetable,{month} timetable,Jadwalka {month},,Home,screenshots/so/02_home.png,Keep exactly: {month}
+home_next_in,{prayer} in,{prayer} waxaa ka harsan,,Home,screenshots/so/02_home.png,Keep exactly: {prayer}
+home_next_tomorrow_in,{prayer} tomorrow in,"{prayer} berri, waxaa ka harsan",,Home,screenshots/so/02_home.png,Keep exactly: {prayer}
+home_ramadan_day,Ramadan · Day {n},Ramadaan · Maalinta {n},,Home,screenshots/so/02_home.png,Keep exactly: {n}
+home_silent,Silent,Aamusin,,Home,screenshots/so/02_home.png,
+home_silent_off_toast,Auto-silent off,Aamusinta waa la damiyay,,Home,screenshots/so/02_home.png,
+home_silent_on_toast,Your phone will go quiet during prayers,Taleefankaagu wuu aamusi doonaa waqtiga salaadda,,Home,screenshots/so/02_home.png,
+home_suhoor_ends,Suhoor ends,Suxuurku wuxuu dhammaanayaa,,Home,screenshots/so/02_home.png,
+home_today_caps,TODAY,MAANTA,,Home,screenshots/so/02_home.png,Shown in capitals.
+home_use_location,Use my location,Isticmaal goobtayda,,Home,screenshots/so/02_home.png,
+lang_pick_sub,You can change it any time in Settings.,Mar kasta waad ka beddeli kartaa Dejinta.,,Language picker (first start) and Settings > Language,screenshots/so/../all/00_language_picker.png,
+lang_pick_title,Choose your language,Dooro luqaddaada,,Language picker (first start) and Settings > Language,screenshots/so/../all/00_language_picker.png,
+lang_welcome,"Welcome! Prayer times, the Athan and the Qibla.","Soo dhowow! Waqtiyada salaadda, aadaanka iyo qiblada.",,Language picker (first start) and Settings > Language,screenshots/so/../all/00_language_picker.png,
+list_alert,Alert: {mode},Digniin: {mode},,"Home, prayer list",screenshots/so/02_home.png,Keep exactly: {mode}
+loc_blocked,"Location is blocked. Allow it in app settings, or choose a city","Goobta waa la xannibay. Ka oggolow dejinta app-ka, ama dooro magaalo",,Choose location sheet,screenshots/so/05_settings.png,
+loc_choose_city,Choose your city to get accurate prayer times,Dooro magaaladaada si aad u hesho waqtiyo sax ah,,Choose location sheet,screenshots/so/05_settings.png,
+loc_finding,Finding your location…,Goobtaada ayaa la raadinayaa…,,Choose location sheet,screenshots/so/05_settings.png,
+loc_no_fix,Couldn't find your location. Pick your city instead,Goobtaada lama helin. Bal dooro magaaladaada,,Choose location sheet,screenshots/so/05_settings.png,
+loc_search,Search city or country,Raadi magaalo ama waddan,,Choose location sheet,screenshots/so/05_settings.png,
+loc_services_off,"Turn on location, or choose a city","Shid goobta (location), ama dooro magaalo",,Choose location sheet,screenshots/so/05_settings.png,
+loc_set,Location set: {place},Goobta waa la dejiyay: {place},,Choose location sheet,screenshots/so/05_settings.png,Keep exactly: {place}
+loc_use_current,Use my current location,Isticmaal goobtayda hadda,,Choose location sheet,screenshots/so/05_settings.png,
+method_dubai,Dubai (UAE),Dubai (Imaaraadka),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_dubai_region,United Arab Emirates,Imaaraadka Carabta,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_egyptian,Egyptian General Authority,Hay'adda Guud ee Masar,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_egyptian_region,"Africa, Syria, Lebanon, Malaysia","Afrika, Suuriya, Lubnaan, Malaysia",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_france,UOIF (France),UOIF (Faransiiska),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_france_region,France,Faransiiska,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_gulf,Gulf Region,Gobolka Khaliijka,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_gulf_region,"Bahrain, Oman","Baxrayn, Cumaan",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_isna,ISNA (North America),ISNA (Waqooyiga Ameerika),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_isna_region,"USA, Canada","Maraykan, Kanada",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_jafari,Shia Ithna Ashari (Qum),Shiicada Ithna Ashari (Qum),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_jafari_region,Shia communities,Bulshooyinka Shiicada,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_karachi,"University of Islamic Sciences, Karachi","Jaamacadda Cilmiga Islaamka, Karachi",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_karachi_region,"Pakistan, Bangladesh, India, Afghanistan","Pakistan, Bangaladesh, Hindiya, Afgaanistaan",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_kuwait,Kuwait,Kuwait,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_kuwait_region,Kuwait,Kuwait,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_muslimWorldLeague,Muslim World League,Ururka Caalamiga Muslimiinta (MWL),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_muslimWorldLeague_region,"Europe, Far East, parts of the Americas, East Africa","Yurub, Bariga Fog, qaybo Ameerika ah, Bariga Afrika",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_qatar,Qatar,Qatar,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_qatar_region,Qatar,Qatar,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_russia,Spiritual Administration of Russia,Maamulka Diinta ee Ruushka,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_russia_region,Russia,Ruushka,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_singapore,MUIS Singapore,MUIS Singapore,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_singapore_region,"Singapore, Malaysia, Indonesia","Singapore, Malaysia, Indonesia",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_tehran,"Institute of Geophysics, Tehran","Machadka Juqraafiga, Tehran",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_tehran_region,Iran,Iiraan,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_turkey,Diyanet (Turkey),Diyanet (Turkiga),,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_turkey_region,Turkey,Turkiga,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_ummAlQura,"Umm al-Qura, Makkah","Ummul Quraa, Makka",,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+method_ummAlQura_region,Saudi Arabia,Sacuudi Carabiya,,Settings > Prayer times > Calculation method,screenshots/so/07_prayer_times.png,
+mode_athan,Athan,Aadaan,,Settings > Athan (alert type),screenshots/so/06_athan.png,
+mode_notify,Notification,Ogeysiis,,Settings > Athan (alert type),screenshots/so/06_athan.png,
+mode_notify_short,Notify,Ogeysii,,Settings > Athan (alert type),screenshots/so/06_athan.png,
+month_1,January,Janaayo,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_10,October,Oktoobar,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_11,November,Nofembar,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_12,December,Desembar,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_2,February,Febraayo,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_3,March,Maarso,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_4,April,Abriil,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_5,May,Maajo,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_6,June,Juun,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_7,July,Luulyo,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_8,August,Agoosto,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_9,September,Sebtembar,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_1,Jan,Jan,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_10,Oct,Okt,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_11,Nov,Nof,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_12,Dec,Des,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_2,Feb,Feb,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_3,Mar,Mar,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_4,Apr,Abr,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_5,May,Maj,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_6,Jun,Jun,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_7,Jul,Luu,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_8,Aug,Ago,,Dates (everywhere),screenshots/so/12_timetable.png,
+month_short_9,Sep,Seb,,Dates (everywhere),screenshots/so/12_timetable.png,
+nav_qibla,Qibla,Qibla,,Bottom bar,screenshots/so/02_home.png,
+nav_settings,Settings,Dejinta,,Bottom bar,screenshots/so/02_home.png,
+nav_today,Today,Maanta,,Bottom bar,screenshots/so/02_home.png,
+next_prayer,Next prayer,Salaadda xigta,,"Home, next prayer",screenshots/so/02_home.png,
+next_prayer_tomorrow,Next prayer · tomorrow,Salaadda xigta · berri,,"Home, next prayer",screenshots/so/02_home.png,
+onb_alarms,Reliable alarms,Alaarm la isku halleyn karo,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_alarms_sub,"Lets the Athan sound on time, even when your phone is saving battery.","Aadaanku wuxuu u dhawaaqayaa waqtigiisa, xitaa marka taleefanku batari keydinayo.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_allow,Allow,Oggolow,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_almost,Almost ready,Waa dhowdahay,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_almost_body,Three quick steps so the Athan is accurate and always on time.,Saddex tallaabo oo degdeg ah si aadaanku u saxnaado oo mar walba waqtigiisa u yimaado.,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_change,Change,Beddel,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_choose_city,Choose city,Dooro magaalo,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_continue_makkah,Continue with Makkah,Ku sii wad Makka,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_finding,Finding you…,Waa lagu raadinayaa…,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_loc_denied,Location permission was declined. Choose your city instead.,Oggolaanshaha goobta waa la diiday. Bal dooro magaaladaada.,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_loc_nofix,Couldn't find your location. Choose your city instead.,Goobtaada lama helin. Bal dooro magaaladaada.,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_loc_off,"Location is off. Turn it on, or choose your city.","Goobtu (location) waa dansan tahay. Shid, ama dooro magaaladaada.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_loc_why,Needed to work out prayer times. It stays on this phone.,Waxaa loo baahan yahay si loo xisaabiyo waqtiyada salaadda. Taleefankan ayay ku jirtaa.,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_next,Next,Xiga,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_notif,Athan notifications,Ogeysiisyada aadaanka,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_notif_sub,Shows the Athan and a Stop button at prayer time.,Waqtiga salaadda waxaa soo baxaya aadaanka iyo badhanka Jooji.,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_ontime,"Every prayer, on time","Salaad kasta, waqtigeeda",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_ontime_body,"The Athan plays to the minute, even after a restart. Choose a full Athan or just the takbeer, and press a volume button to stop it.","Aadaanku daqiiqadiisa ayuu ku dhawaaqaa, xitaa marka taleefanka dib loo shido. Dooro aadaan dhammaystiran ama takbiirka oo kaliya, si aad u joojisona riix badhanka codka.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_qibla,Find the Qibla,Hel qiblada,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_qibla_body,"A steady compass that works upright or flat, and vibrates gently when you face the Kaaba.","Jiheeye deggan oo shaqeeya taleefanku haddii uu taagan yahay ama jiifo, oo si tartiib ah u gariira marka aad u jeesato Kacbada.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_recommended,Recommended,Lagu taliyay,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_review,Review,Eeg,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_salam,Assalamu alaikum,Assalaamu calaykum,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_setup,Set up,Dhis,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_skip,Skip,Ka bood,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_start,Get started,Bilow,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_use_gps,Use GPS,Isticmaal GPS,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_welcome_body,"Prayer times, the Athan and the Qibla.
+Accurate, private and fully offline.","Waqtiyada salaadda, aadaanka iyo qiblada.
+Sax ah, sir ah, internet la'aanna wuu shaqeeyaa.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_widgets,Home-screen widgets,Widgets-ka shaashadda hore,,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_widgets_body,"Many designs, from simple to richly decorated. Resize them and they adapt.","Naqshado badan, kuwo fudud iyo kuwo qurxoon. Weyneey ama yareey, way la qabsanayaan.",,Onboarding (first start),screenshots/so/01_onboarding.png,
+onb_your_location,Your location,Goobtaada,,Onboarding (first start),screenshots/so/01_onboarding.png,
+prayer_asr,Asr,Casar,,Prayer names (everywhere),screenshots/so/02_home.png,"Somali spelling ""Casar""."
+prayer_dhuhr,Dhuhr,Duhur,,Prayer names (everywhere),screenshots/so/02_home.png,"Somali spelling ""Duhur""."
+prayer_fajr,Fajr,Subax,,Prayer names (everywhere),screenshots/so/02_home.png,"Chosen ""Subax"": the everyday Somali name (owner's example ""Subax/Fajr"")."
+prayer_isha,Isha,Cishe,,Prayer names (everywhere),screenshots/so/02_home.png,"Somali spelling ""Cishe""."
+prayer_maghrib,Maghrib,Maqrib,,Prayer names (everywhere),screenshots/so/02_home.png,"Somali spelling ""Maqrib""."
+prayer_sunrise,Sunrise,Qorrax-soo-bax,,Prayer names (everywhere),screenshots/so/02_home.png,"""Qorrax-soo-bax"" (sunrise). Not a prayer; shown in the list."
+privacy_changes,Changes,Isbeddellada,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_changes_body,"If this policy changes, the new version will appear here with a new date.","Haddii qaanuunkan la beddelo, nuqulka cusub halkan ayuu ka soo bixi doonaa isagoo wata taariikh cusub.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_data,Your data on this phone,Xogtaada taleefankan ku jirta,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_data_body,"Your settings, including your location, are saved only on this phone. They are not copied to any cloud backup. When you move to a new phone with a cable or Wi-Fi transfer, Android can bring them along. Uninstalling the app or clearing its data removes them completely.","Dejintaada, oo ay ku jirto goobtaadu, waxay ku kaydsan yihiin taleefankan oo kaliya. Laguma koobiyeeyo kayd daruuraha (cloud) ah. Markaad u guurto taleefan cusub adigoo isticmaalaya fiilo ama Wi-Fi, Android wuu kuu soo raacin karaa. Haddii aad tirtirto app-ka ama aad nadiifiso xogtiisa, gebi ahaanba way tirtirmayaan.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_firebase,"Crash reports, statistics and announcements","Warbixinnada cilladaha, tirakoobka iyo ogeysiisyada",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_firebase_body,"Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data, and all three are on until you turn them off.
+Crash reports (Firebase Crashlytics): when the app crashes, a report is sent with what went wrong, the phone model, the Android and app version, free memory and storage, and a random installation ID. Reports are kept for 90 days.
+Usage statistics (Google Analytics for Firebase): which screens are opened and which features are used (for example, changing an Athan setting or playing Quran Radio), the app version, phone model, language and a random app ID. Google works out your country or region from your internet connection. The advertising ID is not collected, and the data is not used for ads. Statistics are kept for 2 months.
+Announcements (Firebase Cloud Messaging): Google gives the app a random token so that messages can reach you. You receive messages for everyone, for app updates and for your language.
+Salaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy.","Salaad wuxuu Google Firebase u isticmaalaa saddex shay. Mid kasta wuxuu leeyahay fure u gaar ah oo ku jira Dejinta → Asturnaanta iyo xogta, saddexduba way shidan yihiin ilaa aad damiso.
+Warbixinnada cilladaha (Firebase Crashlytics): marka app-ku xumaado, warbixin ayaa la diraa oo ka kooban waxa khaldamay, nooca taleefanka, nooca Android iyo app-ka, xusuusta iyo kaydka bannaan, iyo aqoonsi rakibid oo aan kala sooc lahayn (random). Warbixinnada waxaa la hayaa 90 maalmood.
+Tirakoobka isticmaalka (Google Analytics for Firebase): shaashadaha la furo iyo adeegyada la isticmaalo (tusaale ahaan, beddelidda dejinta aadaanka ama shidista Raadiyaha Quraanka), nooca app-ka, nooca taleefanka, luqadda, iyo aqoonsi app oo random ah. Google waxay dalkaaga ama gobolkaaga ka ogaataa xiriirka internetkaaga. Aqoonsiga xayeysiiska lama ururiyo, xogtana looma isticmaalo xayeysiis. Tirakoobka waxaa la hayaa 2 bilood.
+Ogeysiisyada (Firebase Cloud Messaging): Google waxay app-ka siisaa calaamad (token) random ah si farriimuhu kuu soo gaaraan. Waxaad heleysaa farriimaha qof walba, cusbooneysiinta app-ka iyo luqaddaada.
+Salaad weligiis ma diro magacaaga, goobtaada saxda ah, waqtiyada salaaddaada ama dejintaada. Google waxay xogtan u maamushaa horumariyaha iyadoo raacaysa shuruudaha Firebase; eeg firebase.google.com/support/privacy.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_links,Links to other websites,Xiriirinta bogag kale,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_links_body,"Some help links (for example, battery guides for your phone brand) open in your browser. Those websites have their own privacy policies.","Xiriirinta caawinta qaarkood (tusaale ahaan, hagaha batariga ee nooca taleefankaaga) waxay ka furmaan browser-kaaga. Bogaggaas waxay leeyihiin qaanuun sir oo iyaga u gaar ah.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_location,Location,Goobta,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_location_body,Your approximate location is used only to work out prayer times and the Qibla direction. It is stored on your phone and never sent anywhere. You can choose a city instead of sharing your location.,"Goobtaada qiyaasta ah waxaa loo isticmaalaa oo kaliya xisaabinta waqtiyada salaadda iyo jihada qiblada. Waxay ku kaydsan tahay taleefankaaga, meelna looma diro. Waxaad dooran kartaa magaalo halkii aad goobtaada wadaagi lahayd.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_permissions,Permissions,Oggolaanshaha,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_permissions_body,"Notifications: to show the Athan and its Stop button.
+Alarms & reminders: to play the Athan at the exact minute.
+Battery: so the phone does not delay the Athan while saving power.
+Do Not Disturb access (optional): to silence the phone during prayer.
+Location (optional): to find your prayer times automatically.
+Internet: for Quran Radio while it plays, and for crash reports, usage statistics and announcements when they are on.","Ogeysiisyada: si loo muujiyo aadaanka iyo badhankiisa Jooji.
+Alaarmiga iyo xasuusinta: si aadaanku daqiiqadiisa saxda ah ugu dhawaaqo.
+Batariga: si taleefanku uusan aadaanka u daahin marka uu tamar keydinayo.
+Oggolaanshaha Ha-i-dhibin (ikhtiyaari): si taleefanka loo aamusiyo inta salaadda lagu jiro.
+Goobta (ikhtiyaari): si waqtiyada salaaddaada si toos ah loo helo.
+Internetka: Raadiyaha Quraanka inta uu shidan yahay, iyo warbixinnada cilladaha, tirakoobka iyo ogeysiisyada marka ay shidan yihiin.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_play,Updates and ratings,Cusbooneysiinta iyo qiimeynta,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_play_body,"Salaad asks the Google Play Store app on your phone whether a newer version is available. From time to time it may also show Google Play's rating window. Google Play handles both. Salaad sends no personal data and never sees your rating. A rating or review you leave goes to Google, under Google's privacy policy.","Salaad wuxuu app-ka Google Play Store ee taleefankaaga weydiiyaa haddii nooc ka cusub la heli karo. Mararka qaarkood wuxuu kaloo tusi karaa daaqadda qiimeynta ee Google Play. Labadaba Google Play ayaa maamula. Salaad ma diro xog shakhsi ah, mana arko qiimeyntaada. Qiimeyn ama faallo aad dhaafto waxay tagtaa Google, iyadoo raacaysa qaanuunka sirta ee Google.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_radio,Quran Radio,Raadiyaha Quraanka,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_radio_body,"Quran Radio is optional and only connects when you press play. It streams live audio from MP3Quran.net (qurango.net). Like any website, their servers see your IP address while you listen. Salaad sends them nothing else: no name, no location, no identifiers. See MP3Quran.net for their privacy policy.","Raadiyaha Quraanka waa ikhtiyaari, wuxuuna xiriir sameeyaa marka aad riixdo shid oo kaliya. Wuxuu toos uga sii daayaa MP3Quran.net (qurango.net). Sida bog kasta, server-yadoodu waxay arkayaan IP-gaaga inta aad dhegeysanayso. Salaad wax kale uma diro: magac, goob iyo aqoonsi midna. Qaanuunka sirtooda ka eeg MP3Quran.net.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_short,In short,Kooban,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_short_body,"Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, it sends crash reports and usage statistics to Google Firebase, and it can receive announcements. You can turn each of these off in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline.","Salaad ma laha akoon iyo xayeysiis, weligiisna ma diro magacaaga, goobtaada ama dejinta salaaddaada. Si cilladaha loo hagaajiyo oo app-ka loo wanaajiyo, wuxuu Google Firebase u diraa warbixinnada cilladaha iyo tirakoobka isticmaalka, wuxuuna heli karaa ogeysiisyo. Mid kasta waad ka dami kartaa Dejinta → Asturnaanta iyo xogta. Waqtiyada salaadda, aadaanka, widgets-ka iyo qiblada gebi ahaanba internet la'aan ayay shaqeeyaan.",,Settings > About > Privacy policy,screenshots/so/16_about.png,
+privacy_updated,Last updated: 16 November 2026,Waxaa la cusbooneysiiyay: 16 Nofembar 2026,,Settings > About > Privacy policy,screenshots/so/16_about.png,
+qibla_calibrate,Move your phone in a figure-8 to calibrate,Taleefanka u dhaqaaji sida tirada 8 si aad u hagaajiso,,Qibla,screenshots/so/04_qibla.png,
+qibla_direction,Direction,Jihada,,Qibla,screenshots/so/04_qibla.png,
+qibla_distance,Distance to Makkah,Masaafada Makka,,Qibla,screenshots/so/04_qibla.png,
+qibla_facing,Facing the Qibla,Waxaad u jeeddaa qiblada,,Qibla,screenshots/so/04_qibla.png,
+qibla_hold_flat,Hold flat,Si siman u qabo,,Qibla,screenshots/so/04_qibla.png,
+qibla_hold_flat_hint,"Hold your phone flat, away from magnets and metal.","Taleefanka si siman u qabo, kana fogee birlabka iyo birta.",,Qibla,screenshots/so/04_qibla.png,
+qibla_km,{km} km,{km} km,,Qibla,screenshots/so/04_qibla.png,Keep exactly: {km}
+qibla_magnet,"Magnet or metal nearby: move away from speakers, laptops or a magnetic case","Birlab ama bir ayaa u dhow: ka fogee sameecadaha, laptop-ka ama galka birlabka leh",,Qibla,screenshots/so/04_qibla.png,
+qibla_makkah_hint,Showing Makkah until you set your city,Makka ayaa la muujinayaa ilaa aad magaaladaada dejiso,,Qibla,screenshots/so/04_qibla.png,
+qibla_no_compass,This phone has no compass,Taleefankan ma laha jiheeye (compass),,Qibla,screenshots/so/04_qibla.png,
+qibla_set_city,Set your city,Deji magaaladaada,,Qibla,screenshots/so/04_qibla.png,
+qibla_sun_ahead,Face the sun: the Qibla is straight ahead.,U jeeso qorraxda: qiblada waa toos hortaada.,,Qibla,screenshots/so/04_qibla.png,
+qibla_sun_down,"The sun is down. Find north (a known landmark or the local mosque), then turn {deg}° clockwise.","Qorraxdu way dhacday. Hel waqooyiga (calaamad la yaqaan ama masjidka xaafadda), kadib u wareeg {deg}° dhanka saacadda.",,Qibla,screenshots/so/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_left,"Face the sun, then turn {deg}° to the left.","U jeeso qorraxda, kadib {deg}° u leexo bidix.",,Qibla,screenshots/so/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_right,"Face the sun, then turn {deg}° to the right.","U jeeso qorraxda, kadib {deg}° u leexo midig.",,Qibla,screenshots/so/04_qibla.png,Keep exactly: {deg}
+qibla_true_north,"Direction from true north, worked out from your location.","Jihada laga bilaabo waqooyiga dhabta ah, waxaa laga xisaabiyay goobtaada.",,Qibla,screenshots/so/04_qibla.png,
+qibla_turn_left,Turn left,U leexo bidix,,Qibla,screenshots/so/04_qibla.png,
+qibla_turn_right,Turn right,U leexo midig,,Qibla,screenshots/so/04_qibla.png,
+radio_247,24/7,24/7,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_allow_notif,Allow notifications to see the radio player in your notification bar,Oggolow ogeysiisyada si aad raadiyaha uga aragto meesha ogeysiisyada,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_choose,Choose a reciter,Dooro qaari,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_choose_sub,"Live recitation, 24/7. Tap to play.","Akhris toos ah, 24/7. Riix si aad u shiddo.",,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_connecting,CONNECTING,XIRIIR…,,"Home, Quran Radio card",screenshots/so/02_home.png,Shown in capitals.
+radio_footer,"Live recitation, day and night","Akhris toos ah, habeen iyo maalin",,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_live,LIVE,TOOS,,"Home, Quran Radio card",screenshots/so/02_home.png,Shown in capitals.
+radio_main,Main radio,Raadiyaha guud,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_offline,OFFLINE,INTERNET MA JIRO,,"Home, Quran Radio card",screenshots/so/02_home.png,Shown in capitals.
+radio_paused_athan,PAUSED FOR ATHAN,HAKAD · AADAAN,,"Home, Quran Radio card",screenshots/so/02_home.png,Shown in capitals.
+radio_play,Play radio,Shid raadiyaha,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_pure,"Pure recitation, live around the clock.","Akhris saafi ah, toos ah habeen iyo maalin.",,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_resumes,Starts again by itself after the Athan,Aadaanka kadib si toos ah ayuu dib u bilaabmayaa,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_retry,Couldn't connect · tap ▶ to try again,Xiriir lama samayn karo · riix ▶ si aad mar kale u isku daydo,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_start_failed,Couldn't start the radio,Raadiyaha lama shidi karin,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_stop,Stop radio,Jooji raadiyaha,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_style_hafs,Hafs · Murattal,Xafs · Murattal,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_style_khalaf,Khalaf from Hamzah,Khalaf ka yimid Xamsa,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_style_many,Many reciters,Qurraa badan,,"Home, Quran Radio card",screenshots/so/02_home.png,
+radio_style_soosi,Al-Soosi from Abu Amr,Al-Suusi ka yimid Abuu Camr,,"Home, Quran Radio card",screenshots/so/02_home.png,
+region_egypt,Egypt,Masar,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_iran,Iran,Iiraan,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_kuwait,Kuwait,Kuwait,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_palestine,Palestine,Falastiin,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_qatar,Qatar,Qatar,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_saudi_arabia,Saudi Arabia,Sacuudi Carabiya,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_turkey,Turkey,Turkiga,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+region_unspecified,Unspecified,Lama sheegin,,Settings > Athan (recording country),screenshots/so/06_athan.png,
+rel_ago,{t} ago,{t} ka hor,,Settings > Reliability,screenshots/so/14_reliability.png,Keep exactly: {t}
+rel_alarms,Alarms & reminders,Alaarmiga iyo xasuusinta,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_alarms_body,Lets the Athan start at the exact minute.,Aadaanku wuxuu ku bilaabmaa daqiiqadiisa saxda ah.,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_battery,Unrestricted battery,Batari aan xaddidnayn,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_battery_body,"Stops Android from delaying the Athan in deep sleep. Tap Fix, then choose Allow.","Android kama celiyo inuu aadaanka daahiyo marka uu hurdo qoto dheer ku jiro. Riix Hagaaji, kadib dooro Oggolow.",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_dnd,Do Not Disturb access,Oggolaanshaha Ha-i-dhibin,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_dnd_body,Needed to fully silence the phone during prayer (vibrate works without it).,Waxaa loo baahan yahay si taleefanka gebi ahaanba loogu aamusiyo salaadda (gariirku la'aanteed wuu shaqeeyaa).,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_fix,Fix,Hagaaji,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_guide,Didn't hear it? Step-by-step guide for {brand},Ma maqlin? Hage tallaabo-tallaabo ah oo {brand},,Settings > Reliability,screenshots/so/14_reliability.png,Keep exactly: {brand}
+rel_in,in {t},{t} kadib,,Settings > Reliability,screenshots/so/14_reliability.png,Keep exactly: {t}
+rel_intro,"Android can pause apps to save battery. Fix the items below so the Athan always plays on time, even with the screen off.","Android wuu hakin karaa app-yada si uu batari u keydiyo. Hagaaji waxyaabaha hoose si aadaanku mar walba waqtigiisa ugu dhawaaqo, xitaa marka shaashaddu damisan tahay.",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_issues,"{n, plural, one{# setting could delay or block it} other{# settings could delay or block it}}","{n, plural, one{# dejin ayaa daahin ama joojin karta} other{# dejin ayaa daahin ama joojin kara}}",,Settings > Reliability,screenshots/so/14_reliability.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+rel_keep,Keep the Athan running,Aadaanka ha sii shaqeeyo,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_keep_body,"Stops your phone from closing Salaad, even after swiping it away or restarting. Shows a quiet ""Next prayer"" notification with a countdown. To hide it, long-press it and turn off ""Next prayer"".","Taleefankaaga ka celiya inuu xiro Salaad, xitaa haddii aad iska saarto ama aad dib u shiddo. Wuxuu muujiyaa ogeysiis aamusan oo ""Salaadda xigta"" oo leh tirinta. Si aad u qariso, ku hay farta oo dami ""Salaadda xigta"".",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_keep_off,Background service off,Adeegga gadaasha waa la damiyay,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_keep_on,The Athan will stay running,Aadaanku wuu sii shaqeyn doonaa,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_lock_now,Lock your phone now,Hadda xir taleefankaaga,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_make_reliable,Make the Athan reliable,Aadaanka ka dhig mid la isku halleyn karo,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_max,Maximum reliability,Kalsooni buuxda,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_max_off,"Off: no alarm icon, but deep sleep or battery savers can delay the Athan by a few minutes. Turn it on for the exact second.","Dansan: calaamadda alaarmiga ma jirto, laakiin hurdada qoto dheer ama keydiyeyaasha batariga waxay aadaanka u daahin karaan dhowr daqiiqo. Shid si uu ilbiriqsigiisa saxda ah u yimaado.",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_max_on,"On (recommended). The Athan is scheduled like an alarm clock, so it starts at the exact second, even in deep sleep and with battery savers. A small alarm icon shows in the status bar.","Shidan (waa lagu talinayaa). Aadaanka waxaa loo dejiyaa sida saacad alaarm ah, sidaas darteed wuxuu ku bilaabmaa ilbiriqsigiisa saxda ah, xitaa hurdo qoto dheer iyo keydiyeyaasha batariga. Calaamad yar oo alaarm ah ayaa ka muuqata baarka sare.",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_notif,Notifications,Ogeysiisyada,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_notif_body,Needed to show the Athan and its Stop button.,Waxaa loo baahan yahay si loo muujiyo aadaanka iyo badhankiisa Jooji.,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_open_url,Open {url} in your browser,Ka fur {url} browser-kaaga,,Settings > Reliability,screenshots/so/14_reliability.png,Keep exactly: {url}
+rel_playing,Playing,Wuu dhawaaqayaa,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_playing_now,"Playing now? If not, turn on Maximum reliability.","Ma dhawaaqayaa hadda? Haddii kale, shid Kalsooni buuxda.",,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_test,Test the Athan,Tijaabi aadaanka,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_test_short,Test,Tijaabi,,Settings > Reliability,screenshots/so/14_reliability.png,
+rel_title,Reliable Athan,Aadaan la isku halleyn karo,,Settings > Reliability,screenshots/so/14_reliability.png,
+set_12h_short,12-hour,12-saac,,Settings,screenshots/so/05_settings.png,
+set_24h,24-hour clock,Saacadda 24-ka,,Settings,screenshots/so/05_settings.png,
+set_24h_short,24-hour,24-saac,,Settings,screenshots/so/05_settings.png,
+set_about,About,Ku saabsan,,Settings,screenshots/so/05_settings.png,
+set_about_value,"Privacy, terms, credits","Sirta, shuruudaha, codadka",,Settings,screenshots/so/05_settings.png,
+set_alerts,Reminders & notification,Xasuusinta iyo ogeysiiska,,Settings,screenshots/so/05_settings.png,
+set_all_good,All good,Wax walba waa hagaagsan yihiin,,Settings,screenshots/so/05_settings.png,
+set_appearance,Appearance & widgets,Muuqaalka iyo widgets-ka,,Settings,screenshots/so/05_settings.png,
+set_asr_hanafi,Hanafi,Xanafi,,Settings,screenshots/so/05_settings.png,
+set_asr_hanafi_hint,"Hanafi: Asr starts when a shadow is twice its length (South Asia, Turkey, Central Asia). About an hour later.","Xanafi: Casarku wuxuu bilaabmaa marka hooska shay uu labanlaabo dhererkiisa (Koonfurta Aasiya, Turkiga, Bartamaha Aasiya). Qiyaastii saac kadib.",,Settings,screenshots/so/05_settings.png,
+set_asr_hanafi_short,Hanafi Asr,Casar Xanafi,,Settings,screenshots/so/05_settings.png,
+set_asr_standard,Standard,Caadi,,Settings,screenshots/so/05_settings.png,
+set_asr_standard_hint,"Standard: Asr starts when a shadow equals its length (Shafi'i, Maliki, Hanbali).","Caadi: Casarku wuxuu bilaabmaa marka hooska shay uu la egyahay dhererkiisa (Shaafici, Maaliki, Xanbali).",,Settings,screenshots/so/05_settings.png,
+set_asr_standard_short,Standard Asr,Casar caadi,,Settings,screenshots/so/05_settings.png,
+set_asr_time,Asr time,Waqtiga Casarka,,Settings,screenshots/so/05_settings.png,
+set_athan,Athan,Aadaanka,,Settings,screenshots/so/05_settings.png,
+set_athan_none,No Athan,Aadaan ma jiro,,Settings,screenshots/so/05_settings.png,
+set_athan_value,"{n, plural, one{For # prayer} other{For # prayers}} · volume {vol}%","{n, plural, one{# salaad} other{# salaadood}} · cod {vol}%",,Settings,screenshots/so/05_settings.png,"Keep exactly: {n} {vol} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_auto_colour,Auto colour,Midab toos ah,,Settings,screenshots/so/05_settings.png,
+set_auto_colour_sub,"Changes with each prayer: dawn, day, afternoon, sunset, night","Wuu isbeddelaa salaad kasta: waabberi, maalin, galab, qorrax-dhac, habeen",,Settings,screenshots/so/05_settings.png,
+set_auto_location,Update automatically,Si toos ah u cusboonaysii,,Settings,screenshots/so/05_settings.png,
+set_auto_location_sub,Refresh your location when you open the app,Goobtaada cusboonaysii marka aad furto app-ka,,Settings,screenshots/so/05_settings.png,
+set_before_imsak,"{n, plural, one{# minute before Imsak} other{# minutes before Imsak}}",{n} daqiiqo ka hor Imsaakta,,Settings,screenshots/so/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_daily,Ayah & Dua of the Day,Aayadda iyo Ducada Maanta,,Settings,screenshots/so/05_settings.png,
+set_daily_hint,"Qur'an text from Tanzil.net and meanings from QuranEnc.com, both used exactly as published. The lists were approved by the app owner.","Qoraalka Quraanka waxaa laga soo qaatay Tanzil.net, macnahana QuranEnc.com, labaduba sidii loo daabacay. Liisaska waxaa ansixiyay milkiilaha app-ka.",,Settings,screenshots/so/05_settings.png,
+set_daily_off,Hidden,Qarsoon,,Settings,screenshots/so/05_settings.png,
+set_daily_on,On the home page,Bogga hore,,Settings,screenshots/so/05_settings.png,
+set_daily_show,Show on the home page,Ku muuji bogga hore,,Settings,screenshots/so/05_settings.png,
+set_daily_show_sub,"One ayah and one du'a from the Qur'an each day, the same for everyone, offline.","Maalin kasta hal aayad iyo hal duco oo Quraanka ah, isku mid qof walba, internet la'aan.",,Settings,screenshots/so/05_settings.png,
+set_data,Privacy & data,Asturnaanta iyo xogta,,Settings,screenshots/so/05_settings.png,
+set_data_all_off,All off,Dhammaan way dansan yihiin,,Settings,screenshots/so/05_settings.png,
+set_data_all_on,All on,Dhammaan way shidan yihiin,,Settings,screenshots/so/05_settings.png,
+set_data_crash,Send crash reports,Dir warbixinnada cilladaha,,Settings,screenshots/so/05_settings.png,
+set_data_crash_sub,"If Salaad crashes, a report goes to the developer through Firebase Crashlytics (Google): what went wrong, phone model, Android and app version. No name or location.","Haddii Salaad uu xumaado (crash), warbixin ayaa loo diraa horumariyaha iyadoo loo marayo Firebase Crashlytics (Google): waxa khaldamay, nooca taleefanka, nooca Android iyo app-ka. Magac iyo goob midna lama diro.",,Settings,screenshots/so/05_settings.png,
+set_data_hint,"Prayer times, the Athan and the Qibla never need the internet. These switches only change what Salaad sends or receives while you are online.","Waqtiyada salaadda, aadaanka iyo qiblada weligood uma baahna internet. Furayaashan waxay beddelaan oo kaliya waxa Salaad diro ama helo marka aad internet ku xiran tahay.",,Settings,screenshots/so/05_settings.png,
+set_data_news,Announcements,Ogeysiisyada guud,,Settings,screenshots/so/05_settings.png,
+set_data_news_sub,"Occasional messages such as Eid, the start of Ramadan and important updates, in your language.","Farriimo mararka qaarkood ah sida Ciidda, bilowga Ramadaanka iyo cusbooneysiin muhiim ah, luqaddaada.",,Settings,screenshots/so/05_settings.png,
+set_data_some_on,{n} of 3 on,{n} ka mid ah 3 way shidan yihiin,,Settings,screenshots/so/05_settings.png,Keep exactly: {n}
+set_data_usage,Share usage statistics,La wadaag tirakoobka isticmaalka,,Settings,screenshots/so/05_settings.png,
+set_data_usage_sub,"Which screens and features are used, through Google Analytics for Firebase, so the most used parts get better. No name, exact location or advertising ID.","Shaashadaha iyo adeegyada la isticmaalo, iyadoo loo marayo Google Analytics for Firebase, si qaybaha ugu badan ee la isticmaalo loo hagaajiyo. Magac, goob sax ah iyo aqoonsi xayeysiis midna lama diro.",,Settings,screenshots/so/05_settings.png,
+set_days_word,"{n, plural, one{day} other{days}}","{n, plural, one{maalin} other{maalmood}}",,Settings,screenshots/so/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_digits,Numbers,Tirooyinka,,Settings,screenshots/so/05_settings.png,
+set_digits_arabic,Arabic-Indic digits (٠١٢٣),Tirooyinka Carabiga (٠١٢٣),,Settings,screenshots/so/05_settings.png,
+set_digits_arabic_sub,Off: 0123,Dansan: 0123,,Settings,screenshots/so/05_settings.png,
+set_far_north,Far north or south,Waqooyi ama koonfur fog,,Settings,screenshots/so/05_settings.png,
+set_finetune,Fine-tune (minutes),Hagaajin (daqiiqado),,Settings,screenshots/so/05_settings.png,
+set_footer,Works offline · no account · no ads,Internet la'aan · akoon la'aan · xayeysiis la'aan,,Settings,screenshots/so/05_settings.png,
+set_full_on,Full effects are on. Choose Lite if the app feels slow.,Muuqaalka buuxa waa shidan yahay. Dooro Fudud haddii app-ku gaabis yahay.,,Settings,screenshots/so/05_settings.png,
+set_group_more,More,Wax kale,,Settings,screenshots/so/05_settings.png,
+set_group_most,Most used,Kuwa ugu badan,,Settings,screenshots/so/05_settings.png,
+set_haptics,Vibrate on taps,Gariir marka la taabto,,Settings,screenshots/so/05_settings.png,
+set_highlat,High-latitude rule,Xeerka meelaha fog,,Settings,screenshots/so/05_settings.png,
+set_highlat_7th,One-seventh of the night,Toddobaad meel habeenka,,Settings,screenshots/so/05_settings.png,
+set_highlat_7th_sub,Common in the UK and Scandinavia,Caan ka ah UK iyo Iskandineefiya,,Settings,screenshots/so/05_settings.png,
+set_highlat_angle,Twilight angle,Xagalka iftiinka,,Settings,screenshots/so/05_settings.png,
+set_highlat_angle_sub,Follows the method's twilight angles,Wuxuu raacaa xagallada habka xisaabta,,Settings,screenshots/so/05_settings.png,
+set_highlat_mid,Middle of the night,Bartamaha habeenka,,Settings,screenshots/so/05_settings.png,
+set_highlat_mid_sub,Recommended for most places,Lagu taliyay inta badan meelaha,,Settings,screenshots/so/05_settings.png,
+set_hijri,Hijri date,Taariikhda Hijriga,,Settings,screenshots/so/05_settings.png,
+set_hijri_applies,"Applies everywhere: home, Ramadan, widgets, the notification and the timetable.","Meel kasta ayay khusaysaa: bogga hore, Ramadaan, widgets-ka, ogeysiiska iyo jadwalka.",,Settings,screenshots/so/05_settings.png,
+set_hijri_calculated,Calculated date: {date}.,Taariikhda la xisaabiyay: {date}.,,Settings,screenshots/so/05_settings.png,Keep exactly: {date}
+set_hijri_earlier,One day earlier,Hal maalin ka hor,,Settings,screenshots/so/05_settings.png,
+set_hijri_hint,"This is the calculated date. If your local moon sighting says otherwise, move it a day earlier or later.","Tani waa taariikhda la xisaabiyay. Haddii muuqashada bisha ee deegaankaagu ay ka duwan tahay, hal maalin hore ama dambe u dhaqaaji.",,Settings,screenshots/so/05_settings.png,
+set_hijri_later,One day later,Hal maalin ka dib,,Settings,screenshots/so/05_settings.png,
+set_hijri_reset,Reset to calculated date,Ku celi taariikhda la xisaabiyay,,Settings,screenshots/so/05_settings.png,
+set_iftar,Iftar,Afurka,,Settings,screenshots/so/05_settings.png,
+set_iftar_alert,Iftar alert at Maghrib,Digniinta afurka Maqribka,,Settings,screenshots/so/05_settings.png,
+set_iftar_alert_sub,A reminder at Maghrib,Xasuusin waqtiga Maqribka,,Settings,screenshots/so/05_settings.png,
+set_imsak_hint,"Imsak, when eating stops, is 10 minutes before Fajr.","Imsaakta, marka cuntada la joojiyo, waa 10 daqiiqo ka hor Subaxa.",,Settings,screenshots/so/05_settings.png,
+set_isha120,Longer Isha in Ramadan,Cishe dheer Ramadaanka,,Settings,screenshots/so/05_settings.png,
+set_isha120_sub,"Isha 2 hours after Maghrib, as in Makkah","Cishuhu waa 2 saac Maqribka kadib, sida Makka",,Settings,screenshots/so/05_settings.png,
+set_language,Language,Luqadda,,Settings,screenshots/so/05_settings.png,
+set_language_hint,"Changes the app, notifications and widgets right away. Prayer names in Arabic, the Athan and Qur'an text never change.","App-ka, ogeysiisyada iyo widgets-ka isla markiiba way isbeddelaan. Magacyada salaadda ee Carabiga, aadaanka iyo qoraalka Quraanka marna isma beddelaan.",,Settings,screenshots/so/05_settings.png,
+set_language_phone,Use phone language,Isticmaal luqadda taleefanka,,Settings,screenshots/so/05_settings.png,
+set_language_phone_sub,Your phone is set to {lang},Taleefankaagu wuxuu ku jiraa {lang},,Settings,screenshots/so/05_settings.png,Keep exactly: {lang}
+set_lite_on,"Lite is on: no blur, glows or background patterns, for a smoother app and longer battery.","Fudud waa shidan yahay: ma jiro bararaq, iftiin iyo naqshado gadaal ah, si app-ku u fududaado oo batariguna u dheeraado.",,Settings,screenshots/so/05_settings.png,
+set_lite_on_auto,"Lite is on (your phone was detected as a budget phone): no blur, glows or background patterns, for a smoother app and longer battery.","Fudud waa shidan yahay (taleefankaaga waxaa loo aqoonsaday mid jaban): ma jiro bararaq, iftiin iyo naqshado gadaal ah, si app-ku u fududaado oo batariguna u dheeraado.",,Settings,screenshots/so/05_settings.png,
+set_location,Location,Goobta,,Settings,screenshots/so/05_settings.png,
+set_location_hint,Prayer times and the Qibla are worked out for this place.,Waqtiyada salaadda iyo qiblada waxaa loo xisaabiyaa meeshan.,,Settings,screenshots/so/05_settings.png,
+set_location_makkah,Using Makkah until you choose,Makka ayaa la isticmaalayaa ilaa aad doorato,,Settings,screenshots/so/05_settings.png,
+set_location_not_set,Not set,Lama dejin,,Settings,screenshots/so/05_settings.png,
+set_location_set,Set your location,Deji goobtaada,,Settings,screenshots/so/05_settings.png,
+set_method,Calculation method,Habka xisaabta,,Settings,screenshots/so/05_settings.png,
+set_method_hint,Pick the method your local mosque uses. Most people never need to change anything below.,Dooro habka uu isticmaalo masjidka xaafaddaadu. Dadka badankiisu weligood uma baahna inay wax ka beddelaan waxa hoose.,,Settings,screenshots/so/05_settings.png,
+set_minutes_before,"{n, plural, one{# minute before} other{# minutes before}}",{n} daqiiqo ka hor,,Settings,screenshots/so/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_perf_auto,Auto,Toos,,Settings,screenshots/so/05_settings.png,
+set_perf_full,Full,Buuxa,,Settings,screenshots/so/05_settings.png,
+set_perf_lite,Lite,Fudud,,Settings,screenshots/so/05_settings.png,
+set_performance,Performance,Waxqabadka,,Settings,screenshots/so/05_settings.png,
+set_prayer_colour,{prayer} colour,Midabka {prayer},,Settings,screenshots/so/05_settings.png,Keep exactly: {prayer}
+set_ramadan,Ramadan,Ramadaan,,Settings,screenshots/so/05_settings.png,
+set_ramadan_alerts,Ramadan alerts,Digniinaha Ramadaanka,,Settings,screenshots/so/05_settings.png,
+set_ramadan_always,Always on,Mar walba shidan,,Settings,screenshots/so/05_settings.png,
+set_ramadan_always_hint,"On every day, for example for voluntary fasts.","Maalin kasta shidan, tusaale ahaan soonka sunnada.",,Settings,screenshots/so/05_settings.png,
+set_ramadan_always_short,Always,Mar walba,,Settings,screenshots/so/05_settings.png,
+set_ramadan_auto,Automatic · Suhoor and Iftar,Toos · Suxuur iyo Afur,,Settings,screenshots/so/05_settings.png,
+set_ramadan_auto_hint,"Turns on by itself during Ramadan, using the Hijri calendar.","Wuxuu iskiis u shidmaa Ramadaanka, isagoo isticmaalaya kalandarka Hijriga.",,Settings,screenshots/so/05_settings.png,
+set_ramadan_automatic,Automatic,Toos,,Settings,screenshots/so/05_settings.png,
+set_ramadan_off_hint,No Suhoor or Iftar alerts.,Digniino Suxuur iyo Afur ma jiraan.,,Settings,screenshots/so/05_settings.png,
+set_reliability,Reliability,Kalsoonida,,Settings,screenshots/so/05_settings.png,
+set_reliability_hint,"These make sure the Athan plays on time, even when your phone is asleep or restarted.","Kuwani waxay hubiyaan in aadaanku waqtigiisa yimaado, xitaa marka taleefanku hurdo ama dib loo shido.",,Settings,screenshots/so/05_settings.png,
+set_reliable,Reliable,La isku halleyn karo,,Settings,screenshots/so/05_settings.png,
+set_reminder,Reminder before prayer,Xasuusin salaadda ka hor,,Settings,screenshots/so/05_settings.png,
+set_reminder_before,{n} min before,{n} daq ka hor,,Settings,screenshots/so/05_settings.png,Keep exactly: {n}
+set_reminder_none,No reminder,Xasuusin ma jirto,,Settings,screenshots/so/05_settings.png,
+set_silent,Silent during prayer,Aamusinta salaadda,,Settings,screenshots/so/05_settings.png,
+set_silent_delay,Start after the Athan (min),Bilow aadaanka kadib (daq),,Settings,screenshots/so/05_settings.png,
+set_silent_how,How,Sida,,Settings,screenshots/so/05_settings.png,
+set_silent_how_long,For how long,Muddo intee le'eg,,Settings,screenshots/so/05_settings.png,
+set_silent_mode,Silent,Aamusin,,Settings,screenshots/so/05_settings.png,
+set_silent_on,On · {n} min,Shidan · {n} daq,,Settings,screenshots/so/05_settings.png,Keep exactly: {n}
+set_silent_sub,Your ringer comes back on by itself afterwards,Codka taleefanku si toos ah ayuu dib ugu soo noqdaa kadib,,Settings,screenshots/so/05_settings.png,
+set_silent_title,Quiet my phone at prayer time,Taleefankayga aamusi waqtiga salaadda,,Settings,screenshots/so/05_settings.png,
+set_sticky,Sticky notification,Ogeysiis joogto ah,,Settings,screenshots/so/05_settings.png,
+set_sticky_hint,Also keeps the Athan running on phones that close apps in the background.,Sidoo kale wuxuu aadaanka ku hayaa shaqo taleefannada xira app-yada gadaal ka socda.,,Settings,screenshots/so/05_settings.png,
+set_sticky_off,sticky off,joogto: dansan,,Settings,screenshots/so/05_settings.png,
+set_sticky_on,sticky on,joogto: shidan,,Settings,screenshots/so/05_settings.png,
+set_sticky_sub,"City, live countdown and today's times. The status-bar icon counts down in the last hour.","Magaalada, tirinta tooska ah iyo waqtiyada maanta. Calaamadda baarka sare waxay tirisaa saacadda ugu dambeysa.",,Settings,screenshots/so/05_settings.png,
+set_sticky_title,Show next prayer in notifications,Salaadda xigta ku muuji ogeysiisyada,,Settings,screenshots/so/05_settings.png,
+set_suhoor,Suhoor,Suxuur,,Settings,screenshots/so/05_settings.png,
+set_suhoor_reminder,Suhoor reminder,Xasuusinta suxuurka,,Settings,screenshots/so/05_settings.png,
+set_tap_change,Tap to change,Taabo si aad u beddesho,,Settings,screenshots/so/05_settings.png,
+set_theme_dark,Dark,Mugdi,,Settings,screenshots/so/05_settings.png,
+set_theme_light,Light,Iftiin,,Settings,screenshots/so/05_settings.png,
+set_theme_system,System theme,Midabka taleefanka,,Settings,screenshots/so/05_settings.png,
+set_theme_system_short,System,Taleefanka,,Settings,screenshots/so/05_settings.png,
+set_tile_colour,Tile widget colour,Midabka widget-ka Tile,,Settings,screenshots/so/05_settings.png,
+set_times,Prayer times,Waqtiyada salaadda,,Settings,screenshots/so/05_settings.png,
+set_timetable,Monthly timetable,Jadwalka bisha,,Settings,screenshots/so/05_settings.png,
+set_timetable_value,Every prayer time this month,Waqti kasta oo salaadda bishan,,Settings,screenshots/so/05_settings.png,
+set_title,Settings,Dejinta,,Settings,screenshots/so/05_settings.png,
+set_to_fix,{n} to fix,{n} in la hagaajiyo,,Settings,screenshots/so/05_settings.png,Keep exactly: {n}
+set_travel,Travel mode,Habka safarka,,Settings,screenshots/so/05_settings.png,
+set_travel_sub,"Notices when you arrive in a new city, without using GPS in the background","Wuu ogaadaa marka aad timaado magaalo cusub, adigoon GPS gadaal ka isticmaalin",,Settings,screenshots/so/05_settings.png,
+set_vibrate,Vibrate,Gariir,,Settings,screenshots/so/05_settings.png,
+set_when_silent,Play when phone is on silent,Dhawaaq marka taleefanku aamusan yahay,,Settings,screenshots/so/05_settings.png,
+set_when_silent_sub,Otherwise you get a quiet notification,Haddii kale waxaad heli doontaa ogeysiis aamusan,,Settings,screenshots/so/05_settings.png,
+set_widget_hint,"To add a widget: long-press your home screen, tap Widgets, then find Salaad. Every design can be resized.","Si aad widget ugu darto: farta ku hay shaashadda hore, taabo Widgets, kadib raadi Salaad. Naqshad kasta waa la weyneyn karaa.",,Settings,screenshots/so/05_settings.png,
+shell_location_updated,Location updated to {place},Goobta waxaa loo cusboonaysiiyay {place},,Pop-up messages,screenshots/so/02_home.png,Keep exactly: {place}
+shell_travel,You travelled: times updated for your new location,Waad safartay: waqtiyada waxaa loo cusboonaysiiyay goobtaada cusub,,Pop-up messages,screenshots/so/02_home.png,
+terms_alarms,Alarms and your phone,Alaarmiga iyo taleefankaaga,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_alarms_body,"Salaad does its best to play the Athan on time, but your phone's battery saving, settings or system updates can delay or block alarms. Use the Reliability checklist to reduce this. Salaad is not responsible for a missed or late Athan.","Salaad wuxuu ku dadaalaa inuu aadaanka waqtigiisa ku dhawaaqo, laakiin keydinta batariga, dejinta ama cusboonaysiinta nidaamka taleefankaagu waxay daahin karaan ama joojin karaan alaarmiga. Isticmaal liiska Kalsoonida si aad tan u yareyso. Salaad mas'uul kama aha aadaan lumay ama daahay.",,Settings > About > Terms,screenshots/so/16_about.png,
+terms_changes,Changes,Isbeddellada,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_changes_body,These terms may be updated. The new version will appear here with a new date.,Shuruudahan waa la cusboonaysiin karaa. Nuqulka cusub halkan ayuu ka soo bixi doonaa isagoo wata taariikh cusub.,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_recordings,Recordings,Codadka,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_recordings_body,The Athan recordings belong to their owners and are used under the licences listed in Recording credits & licences.,"Codadka aadaanka waxaa iska leh milkiilayaashooda, waxaana loo isticmaalaa shatiyada ku qoran Codadka iyo shatiyadooda.",,Settings > About > Terms,screenshots/so/16_about.png,
+terms_times,Prayer times,Waqtiyada salaadda,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_times_body,"Times are calculated astronomically and may differ from your local mosque or authority. Please check with your local mosque when in doubt, and adjust the times in Settings if needed.","Waqtiyada waxaa lagu xisaabiyaa xiddigis ahaan, waxaana laga yaabaa inay ka duwanaadaan masjidkaaga ama hay'adda deegaankaaga. Fadlan la hubi masjidkaaga haddii aad shaki qabto, haddii loo baahdana waqtiyada ka hagaaji Dejinta.",,Settings > About > Terms,screenshots/so/16_about.png,
+terms_updated,Last updated: 7 November 2026,Waxaa la cusbooneysiiyay: 7 Nofembar 2026,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_using,Using Salaad,Isticmaalka Salaad,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_using_body,Salaad is provided to help you keep track of prayer times. By using it you agree to these terms.,"Salaad waxaa loo sameeyay inuu kaa caawiyo la socodka waqtiyada salaadda. Markaad isticmaasho, waxaad oggolaatay shuruudahan.",,Settings > About > Terms,screenshots/so/16_about.png,
+terms_warranty,No warranty,Dammaanad la'aan,,Settings > About > Terms,screenshots/so/16_about.png,
+terms_warranty_body,"The app is provided ""as is"", without warranties of any kind, to the extent the law allows.","App-ka waxaa la bixiyaa ""sida uu yahay"", dammaanad nooc kasta ah la'aan, ilaa inta sharcigu oggol yahay.",,Settings > About > Terms,screenshots/so/16_about.png,
+tile_amber,Amber,Cambar,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_graphite,Graphite,Garaafit,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_midnight,Midnight,Saqdhexe,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_ocean,Ocean,Badweyn,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_plum,Plum,Khudrad,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_sand,Sand,Ciid,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+tile_sunset,Sunset,Qorrax-dhac,,Settings > Appearance (widget colours),screenshots/so/15_appearance.png,
+time_am,AM,sn,,Time format,screenshots/so/02_home.png,Shown in capitals.
+time_ampm,{time} {ampm},{time} {ampm},,Time format,screenshots/so/02_home.png,Keep exactly: {ampm} {time}
+time_pm,PM,gn,,Time format,screenshots/so/02_home.png,Shown in capitals.
+tt_next,Next month,Bisha xigta,,Monthly timetable,screenshots/so/12_timetable.png,
+tt_prev,Previous month,Bishii hore,,Monthly timetable,screenshots/so/12_timetable.png,
+tt_rise,Rise,Qorrax,,Monthly timetable,screenshots/so/12_timetable.png,
+upd_ready,A new version of Salaad is ready,Nooc cusub oo Salaad ah ayaa diyaar ah,,Several screens,,
+upd_restart,Restart,Dib u bilow,,Several screens,,
+view_dial,Dial,Saacad,,"Home, prayer list views",screenshots/so/02_home.png,
+view_grid,Grid,Shabakad,,"Home, prayer list views",screenshots/so/02_home.png,
+view_label,{name} view,Muuqaalka {name},,"Home, prayer list views",screenshots/so/02_home.png,Keep exactly: {name}
+view_list,List,Liis,,"Home, prayer list views",screenshots/so/02_home.png,
+view_next_caps,NEXT,XIGA,,"Home, prayer list views",screenshots/so/02_home.png,Shown in capitals.
+view_now_caps,NOW,HADDA,,"Home, prayer list views",screenshots/so/02_home.png,Shown in capitals.
+view_now_started,now · started {t},hadda · wuxuu bilaabmay {t},,"Home, prayer list views",screenshots/so/02_home.png,Keep exactly: {t}
+view_swipe,{name}  ·  swipe for more,{name}  ·  dhinac u jiid wax kale,,"Home, prayer list views",screenshots/so/02_home.png,Keep exactly: {name}
+view_timeline,Timeline,Xariiq waqti,,"Home, prayer list views",screenshots/so/02_home.png,
+native:n_ch_athan,Athan,Aadaanka,,Android > App info > Notifications (category names),,
+native:n_ch_athan_desc,Shown while the Athan is playing,Wuxuu muuqdaa inta aadaanku socdo,,Android > App info > Notifications (category names),,
+native:n_ch_prayer,Prayer time,Waqtiga salaadda,,Android > App info > Notifications (category names),,
+native:n_ch_prayer_desc,Notification-only alerts at prayer time,Ogeysiis kaliya waqtiga salaadda,,Android > App info > Notifications (category names),,
+native:n_ch_reminder,Upcoming prayer,Salaadda soo socota,,Android > App info > Notifications (category names),,
+native:n_ch_reminder_desc,A heads-up a few minutes before each prayer,Xasuusin dhowr daqiiqo ka hor salaad kasta,,Android > App info > Notifications (category names),,
+native:n_ch_status,Status,Xaaladda,,Android > App info > Notifications (category names),,
+native:n_ch_status_desc,Silent mode and location updates,Aamusinta iyo cusboonaysiinta goobta,,Android > App info > Notifications (category names),,
+native:n_ch_next,Next prayer,Salaadda xigta,,Android > App info > Notifications (category names),,
+native:n_ch_next_desc,Your city and the time left until the next prayer. Also keeps the Athan running. You can hide it here; the Athan keeps running.,Magaaladaada iyo waqtiga ka harsan salaadda xigta. Sidoo kale aadaanka ayuu shaqo ku hayaa. Halkan waad ka qarin kartaa; aadaanku wuu sii shaqeynayaa.,,Android > App info > Notifications (category names),,
+native:n_ch_ramadan,Ramadan (Suhoor and Iftar),Ramadaan (Suxuur iyo Afur),,Android > App info > Notifications (category names),,
+native:n_ch_ramadan_desc,"Suhoor reminder before Imsak and Iftar at Maghrib, during Ramadan.","Xasuusinta suxuurka Imsaakta ka hor iyo afurka Maqribka, Ramadaanka.",,Android > App info > Notifications (category names),,
+native:n_ch_radio,Quran Radio,Raadiyaha Quraanka,,Android > App info > Notifications (category names),,
+native:n_ch_radio_desc,Playback controls while Quran Radio is streaming,Badhamada xakamaynta inta Raadiyaha Quraanku socdo,,Android > App info > Notifications (category names),,
+native:n_time_for,It's time for %1$s,Waa waqtigii %1$s,,Notifications,,Keep exactly: %1$s
+native:n_test_passed,Test passed: the Athan works ✓,Tijaabadu way guulaysatay: aadaanku wuu shaqeeyaa ✓,,Notifications,,
+native:n_preview,Athan preview,Tijaabinta aadaanka,,Notifications,,
+native:n_test_text,Prayers will sound on time. Press a volume button to stop.,Salaadaha waqtigooda ayay u dhawaaqi doonaan. Riix badhanka codka si aad u joojiso.,,Notifications,,
+native:n_preview_text,Tap Stop to end the preview,Taabo Jooji si aad u dhammeyso tijaabinta,,Notifications,,
+native:n_stop_hint,Press a volume button to stop,Riix badhanka codka si aad u joojiso,,Notifications,,
+native:n_stop,Stop,Jooji,,Notifications,,
+native:n_reminder_text,Prepare for prayer · time for wudu,Isu diyaari salaadda · waa waqtiga weysada,,Notifications,,
+native:n_suhoor_text,Imsak at %1$s · time for your pre-dawn meal,Imsaakta %1$s · waa waqtiga suxuurka,,Notifications,,Keep exactly: %1$s
+native:n_iftar_title,Time to break your fast,Waa waqtigii afurka,,Notifications,,
+native:n_iftar_text,It's Maghrib. Iftar time.,Waa Maqribkii. Waa waqtiga afurka.,,Notifications,,
+native:n_silent_title,Phone quieted for prayer,Taleefanka waa la aamusiyay salaadda awgeed,,Notifications,,
+native:n_silent_text,Ringer comes back at %1$s,Codku wuxuu soo noqonayaa %1$s,,Notifications,,Keep exactly: %1$s
+native:n_left,%1$s left,%1$s ayaa ka harsan,,Notifications,,Keep exactly: %1$s
+native:n_athan_active,Athan is active,Aadaanku wuu shaqeynayaa,,Notifications,,
+native:n_to,To %1$s,Ilaa %1$s,,Notifications,,Keep exactly: %1$s
+native:n_radio_connecting_to,◌ Connecting to %1$s…,◌ Waxaa lagu xirayaa %1$s…,,Notifications,,Keep exactly: %1$s
+native:n_radio_paused_line,❚❚ %1$s · paused for the Athan,❚❚ %1$s · waa hakad inta aadaanku socdo,,Notifications,,Keep exactly: %1$s
+native:n_radio_playing_line,▶ Now playing: %1$s · Live,▶ Hadda waxaa socda: %1$s · Toos,,Notifications,,Keep exactly: %1$s
+native:n_radio_stop,Stop radio,Jooji raadiyaha,,Notifications,,
+native:n_radio_connecting,Connecting…,Xiriir…,,Notifications,,
+native:n_radio_paused,Paused for the Athan · resumes after,Hakad aadaanka awgeed · kadib wuu sii socdaa,,Notifications,,
+native:n_radio_live,Live · Quran Radio,Toos · Raadiyaha Quraanka,,Notifications,,
+native:n_loc_title,Prayer times updated,Waqtiyada salaadda waa la cusboonaysiiyay,,Notifications,,
+native:n_loc_text,You've travelled. Times now follow your new location.,Waad safartay. Waqtiyadu hadda waxay raacayaan goobtaada cusub.,,Notifications,,
+native:n_dur_m,%1$s min,%1$s daq,,Notifications,,Keep exactly: %1$s
+native:n_dur_h,%1$s hr,%1$s saac,,Notifications,,Keep exactly: %1$s
+native:n_dur_hm,%1$s hr %2$s min,%1$s saac %2$s daq,,Notifications,,Keep exactly: %1$s %2$s
+native:n_hijri,%1$s AH,%1$s H,,Notifications,,Keep exactly: %1$s
+native:w_to,To %1$s,Ilaa %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_next,Next: %1$s,Xigta: %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_at,at %1$s,%1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_tomorrow,%1$s · tmrw,%1$s · berri,,Home-screen widgets,,Keep exactly: %1$s
+native:w_open,Open Salaad,Fur Salaad,,Home-screen widgets,,
+native:w_here,Current location,Goobta hadda,,Home-screen widgets,,
+native:w_sun_line,Sunrise %1$s · Sunset %2$s,Qorrax-soo-bax %1$s · Qorrax-dhac %2$s,,Home-screen widgets,,Keep exactly: %1$s %2$s
+native:w_now,now,hadda,,Home-screen widgets,,
+native:w_lt1,<1 min,<1 daq,,Home-screen widgets,,
+native:rw_live,Live,Toos,,Quran Radio widget,,
+native:rw_connecting,Connecting…,Xiriir…,,Quran Radio widget,,
+native:rw_paused,Paused for the Athan,Hakad aadaanka awgeed,,Quran Radio widget,,
+native:rw_offline,Offline · tap ▶ to retry,Internet ma jiro · riix ▶ mar kale,,Quran Radio widget,,
+native:rw_idle,Quran Radio · 24/7,Raadiyaha Quraanka · 24/7,,Quran Radio widget,,
+native:rw_stop_desc,Stop Quran Radio,Jooji Raadiyaha Quraanka,,Quran Radio widget,,
+native:rw_play_desc,Play %1$s,Shid %1$s,,Quran Radio widget,,Keep exactly: %1$s
+native:n_ch_news,Announcements,Ogeysiisyada guud,,Android > App info > Notifications (category names),,
+native:n_ch_news_desc,"Eid, Ramadan and important app updates","Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka",,Android > App info > Notifications (category names),,
+native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,Caadi: salaadaha maanta iyo tirin toos ah. Weyneey wax badan.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,Mixraab: salaadda xigta oo ku jirta qaanso dahab ah. Weyneey maalinta oo dhan.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,Moosayk: salaadaha oo ah xiddigo zellige ah. Weyneey wax badan.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,Tirin: waqtiga ka harsan salaadda xigta. Weyneey si aad u aragto waqtigeeda iyo magaceeda Carabiga.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,Fanuus: fanuus cambar qurxoon oo leh salaadda xigta iyo waqtiyada maanta.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,"Samada: cirka habeenka oo xiddigo leh, bil dhalaalaysa iyo tirin toos ah.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",Xariiq: qoraal fudud oo hufan oo dul sabbaynaya sawirka gadaasha.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,Kaabsool: qaab deggan oo leh salaadda xigta iyo tirinta.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.","Tile: tirinta salaadda xigta. 1x1, 2x2, ama ballaari si aad u aragto dhammaan waqtiyada. Midabkeeda ka dooro Dejinta, Muuqaalka.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.","Orbit: saacad wareeg ah oo 24 saac ah. Salaadaha waa dhibco, qaansaduna way buuxsantaa marka salaaddu soo dhowaato.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,Shamsa: xiddig siddeed gees leh oo tirin leh. Ballaari si aad u aragto waqtiyada maanta.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,Kalandar: bog maalinle ah oo leh taariikhda Hijriga iyo salaadda xigta. Dheeree jadwalka oo dhan.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.","Hilaal: bil raacaysa maalinta Hijriga ee caawa, oo tirinta cirka habeenka ku jirta. Ballaari taariikhda Hijriga.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.","Horizon: qubbad cir ah oo leh waddada qorraxda. Qorraxdu maalintii ayay ku socotaa, bishuna habeenkii.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.","Godka shinnida: lix-geesle. Mid tirin leh, saf lix salaadood marka la ballaariyo, god shinni marka la weyneeyo.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.","Raadiyaha Quraanka: akhris toos ah, 24/7. Ka shid, jooji oo beddel qaariga shaashadda hore.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_daily_desc,"A verse and a dua for today, offline","Aayad iyo duco maanta, internet la'aan",,Widget picker (long-press the home screen > Widgets),,
+native:n_reminder_title#one,%2$s in %1$s minute,%2$s %1$s daqiiqo kadib,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
+native:n_reminder_title#other,%2$s in %1$s minutes,%2$s %1$s daqiiqo kadib,,Notifications,,"Keep exactly: %1$s %2$s Number form ""other""."
+native:n_suhoor_title#one,Suhoor ends in %1$s minute,Suxuurku wuxuu dhammaanayaa %1$s daqiiqo kadib,,Notifications,,"Keep exactly: %1$s Number form ""one""."
+native:n_suhoor_title#other,Suhoor ends in %1$s minutes,Suxuurku wuxuu dhammaanayaa %1$s daqiiqo kadib,,Notifications,,"Keep exactly: %1$s Number form ""other""."

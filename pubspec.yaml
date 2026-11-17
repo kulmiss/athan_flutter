@@ -1,0 +1,48 @@
+name: athan
+description: "Athan: prayer times, Athan, Qibla and widgets. Offline-first, built for low-end Android."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# Deliberately tiny dependency set: every plugin adds startup cost and APK size.
+# Prayer maths, Hijri, Qibla, alarms, widgets, compass and haptics are all
+# implemented in-house (lib/core + android/app/src/main/kotlin).
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0   # lightweight, compile-safe state
+  hive_ce: ^2.0.0            # maintained Hive fork: instant key-value storage
+  hive_ce_flutter: ^2.0.0
+  geolocator: ^14.0.0        # one-shot coarse location only
+  in_app_update: ^5.0.0        # Google Play in-app update (platform/store.dart)
+  in_app_review: ^2.0.12       # Google Play rating window (platform/store.dart)
+  firebase_core: ^5.1.0        # Firebase (platform/telemetry.dart); off without google-services.json
+  firebase_analytics: ^13.0.1  # usage statistics (switch in Settings → Privacy & data)
+  firebase_crashlytics: ^6.0.1 # crash reports (switch)
+  firebase_messaging: ^17.0.1  # announcements (switch)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/brand/
+    - assets/i18n/
+    - assets/fonts/
+
+# Run: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 24
+  adaptive_icon_background: "assets/icon/app_icon_background.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/app_icon_monochrome.png"

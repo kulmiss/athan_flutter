@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ornamental frame: double border, scalloped crown arch, star corners. Stretched to the widget. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="200dp" android:height="240dp" android:viewportWidth="200" android:viewportHeight="240">
+    <path android:fillColor="#1FFFB14D" android:pathData="M100,40 m-90,0 a90,70 0 1,0 180,0 a90,70 0 1,0 -180,0" />
+    <path android:strokeColor="#CCFFC872" android:strokeWidth="1.4" android:fillColor="#00000000"
+        android:pathData="M6,30 Q6,6 30,6 L170,6 Q194,6 194,30 L194,210 Q194,234 170,234 L30,234 Q6,234 6,210 Z" />
+    <path android:strokeColor="#66FFC872" android:strokeWidth="0.6" android:fillColor="#00000000"
+        android:pathData="M12,34 Q12,12 34,12 L166,12 Q188,12 188,34 L188,206 Q188,228 166,228 L34,228 Q12,228 12,206 Z" />
+    <path android:strokeColor="#99FFC872" android:strokeWidth="0.9" android:fillColor="#00000000"
+        android:pathData="M40,12 Q55,28 70,14 Q85,30 100,10 Q115,30 130,14 Q145,28 160,12" />
+    <path android:fillColor="#FFFFC872" android:pathData="M12.00,6.00 L12.99,9.60 L16.24,7.76 L14.40,11.01 L18.00,12.00 L14.40,12.99 L16.24,16.24 L12.99,14.40 L12.00,18.00 L11.01,14.40 L7.76,16.24 L9.60,12.99 L6.00,12.00 L9.60,11.01 L7.76,7.76 L11.01,9.60 Z M188.00,6.00 L188.99,9.60 L192.24,7.76 L190.40,11.01 L194.00,12.00 L190.40,12.99 L192.24,16.24 L188.99,14.40 L188.00,18.00 L187.01,14.40 L183.76,16.24 L185.60,12.99 L182.00,12.00 L185.60,11.01 L183.76,7.76 L187.01,9.60 Z M12.00,222.00 L12.99,225.60 L16.24,223.76 L14.40,227.01 L18.00,228.00 L14.40,228.99 L16.24,232.24 L12.99,230.40 L12.00,234.00 L11.01,230.40 L7.76,232.24 L9.60,228.99 L6.00,228.00 L9.60,227.01 L7.76,223.76 L11.01,225.60 Z M188.00,222.00 L188.99,225.60 L192.24,223.76 L190.40,227.01 L194.00,228.00 L190.40,228.99 L192.24,232.24 L188.99,230.40 L188.00,234.00 L187.01,230.40 L183.76,232.24 L185.60,228.99 L182.00,228.00 L185.60,227.01 L183.76,223.76 L187.01,225.60 Z" />
+    <path android:fillColor="#FFFFE0A8" android:pathData="M100.00,5.50 L100.77,8.15 L103.18,6.82 L101.85,9.23 L104.50,10.00 L101.85,10.77 L103.18,13.18 L100.77,11.85 L100.00,14.50 L99.23,11.85 L96.82,13.18 L98.15,10.77 L95.50,10.00 L98.15,9.23 L96.82,6.82 L99.23,8.15 Z" />
+</vector>

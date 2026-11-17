@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shamsa widget: eight-point star (two squares), gold rim, deep emerald face,
+     and a thin inner star line. Shown with fitCenter so it stays a true star at any size. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="@color/shamsa_rim" android:pathData="M50.00,1.00 L64.35,15.35 L84.65,15.35 L84.65,35.65 L99.00,50.00 L84.65,64.35 L84.65,84.65 L64.35,84.65 L50.00,99.00 L35.65,84.65 L15.35,84.65 L15.35,64.35 L1.00,50.00 L15.35,35.65 L15.35,15.35 L35.65,15.35 Z" />
+    <path android:fillColor="@color/shamsa_fill" android:pathData="M50.00,5.50 L63.03,18.53 L81.47,18.53 L81.47,36.97 L94.50,50.00 L81.47,63.03 L81.47,81.47 L63.03,81.47 L50.00,94.50 L36.97,81.47 L18.53,81.47 L18.53,63.03 L5.50,50.00 L18.53,36.97 L18.53,18.53 L36.97,18.53 Z" />
+    <path android:strokeColor="@color/shamsa_rim" android:strokeAlpha="0.45" android:strokeWidth="0.6"
+        android:fillColor="#00000000" android:pathData="M50,21 A29,29 0 1,1 49.99,21 Z" />
+</vector>

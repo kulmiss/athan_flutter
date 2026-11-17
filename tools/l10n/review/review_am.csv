@@ -1,0 +1,634 @@
+﻿key,english,translation,correction,where it appears,screenshot,notes
+about_credits,Recording credits & licences,የቅጂዎች ምንጭ እና ፈቃዶች,,Settings > About,screenshots/am/16_about.png,
+about_how,How times are calculated,ሰዓቶቹ እንዴት እንደሚሰሉ,,Settings > About,screenshots/am/16_about.png,
+about_how_body,Times use the standard astronomical method with the calculation method you choose in Prayer times. Your local mosque may differ by a few minutes; you can adjust each prayer there.,ሰዓቶቹ በተለመደው የሥነ ፈለክ ዘዴ እና «የሶላት ሰዓቶች» ውስጥ በመረጡት የስሌት ዘዴ ይሰላሉ። የአካባቢዎ መስጂድ በጥቂት ደቂቃዎች ሊለይ ይችላል፤ እያንዳንዱን ሶላት እዚያ ማስተካከል ይችላሉ።,,Settings > About,screenshots/am/16_about.png,
+about_oss,Open-source licences,የክፍት ምንጭ ፈቃዶች,,Settings > About,screenshots/am/16_about.png,
+about_privacy,Privacy policy,የግላዊነት ፖሊሲ,,Settings > About,screenshots/am/16_about.png,
+about_private,Private and offline,ግላዊ እና ያለ ኢንተርኔት,,Settings > About,screenshots/am/16_about.png,
+about_private_body,"Every time is worked out on your phone. There is no account and no ads, and prayer times, the Athan and the Qibla work without internet. Quran Radio, crash reports, usage statistics and announcements use the internet; you can turn the last three off in Settings → Privacy & data.",ሁሉም ሰዓቶች በስልክዎ ላይ ይሰላሉ። መለያ እና ማስታወቂያ የለም፣ የሶላት ሰዓቶች፣ አዛን እና ቂብላም ያለ ኢንተርኔት ይሰራሉ። የቁርኣን ሬዲዮ፣ የብልሽት ሪፖርቶች፣ የአጠቃቀም ስታቲስቲክስ እና ዜና ኢንተርኔት ይጠቀማሉ፤ የመጨረሻዎቹን ሦስቱን በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ።,,Settings > About,screenshots/am/16_about.png,
+about_rate,Rate Salaad,Salaadን ይገምግሙ,,Settings > About,screenshots/am/16_about.png,
+about_rate_sub,On Google Play,በGoogle Play,,Settings > About,screenshots/am/16_about.png,
+about_tagline,Prayer times and the call to prayer,የሶላት ሰዓቶች እና አዛን,,Settings > About,screenshots/am/16_about.png,
+about_terms,Terms of use,የአጠቃቀም ደንቦች,,Settings > About,screenshots/am/16_about.png,
+about_version,Version,ስሪት,,Settings > About,screenshots/am/16_about.png,
+about_version_n,Version {v},ስሪት {v},,Settings > About,screenshots/am/16_about.png,Keep exactly: {v}
+about_what,What it does,ምን ይሰራል,,Settings > About,screenshots/am/16_about.png,
+about_what_body,"Salaad shows the five daily prayer times for where you are, plays the Athan on time, points you to the Qibla, and can quiet your phone during prayer.",Salaad ባሉበት ቦታ የአምስቱን ዕለታዊ ሶላቶች ሰዓት ያሳያል፣ አዛንን በሰዓቱ ያሰማል፣ ወደ ቂብላ ያመለክታል፣ በሶላት ጊዜም ስልክዎን ጸጥ ማድረግ ይችላል።,,Settings > About,screenshots/am/16_about.png,
+athan_apply_all,Apply to all,ለሁሉም ተጠቀም,,Settings > Athan,screenshots/am/06_athan.png,
+athan_count_hint,The Athan plays for {n} of 5 prayers. Choose the sound for each one below.,አዛኑ ከ5 ሶላቶች ለ{n}ዱ ይሰማል። ለእያንዳንዱ ድምፁን ከታች ይምረጡ።,,Settings > Athan,screenshots/am/06_athan.png,Keep exactly: {n}
+athan_default,Default,ነባሪ,,Settings > Athan,screenshots/am/06_athan.png,
+athan_fade,Fade in,ቀስ ብሎ ይጀምር,,Settings > Athan,screenshots/am/06_athan.png,
+athan_fade_sub,Starts softly and rises to your volume (about 3 seconds for a short Athan),በዝቅተኛ ድምፅ ጀምሮ ወደ ድምፅዎ ከፍ ይላል (ለአጭር አዛን 3 ሰከንድ ያህል),,Settings > Athan,screenshots/am/06_athan.png,
+athan_fajr_adhan,Fajr adhan,የሱብሒ አዛን,,Settings > Athan,screenshots/am/06_athan.png,
+athan_fajr_version,Fajr version,የሱብሒ ዓይነት,,Settings > Athan,screenshots/am/06_athan.png,
+athan_for_all,{name} for every prayer,{name} ለሁሉም ሶላቶች,,Settings > Athan,screenshots/am/06_athan.png,Keep exactly: {name}
+athan_for_prayer,{prayer} Athan,የ{prayer} አዛን,,Settings > Athan,screenshots/am/06_athan.png,Keep exactly: {prayer}
+athan_full,Full,ሙሉ,,Settings > Athan,screenshots/am/06_athan.png,
+athan_full_athan,Full Athan,ሙሉ አዛን,,Settings > Athan,screenshots/am/06_athan.png,
+athan_listening,Listening: {name},እየተደመጠ ነው፦ {name},,Settings > Athan,screenshots/am/06_athan.png,Keep exactly: {name}
+athan_next_when,Next prayer · {when},ቀጣዩ ሶላት · {when},,Settings > Athan,screenshots/am/06_athan.png,Keep exactly: {when}
+athan_none_hint,No prayer plays the Athan yet. Pick Athan on a card below.,እስካሁን አዛን የሚሰማበት ሶላት የለም። ከታች ካሉት ካርዶች «አዛን» ይምረጡ።,,Settings > Athan,screenshots/am/06_athan.png,
+athan_passed,Passed today,ዛሬ አልፏል,,Settings > Athan,screenshots/am/06_athan.png,
+athan_preview_failed,Couldn't play the preview,ቅድመ ዕይታውን ማጫወት አልተቻለም,,Settings > Athan,screenshots/am/06_athan.png,
+athan_shia,(Shia adhan),(የሺዓ አዛን),,Settings > Athan,screenshots/am/06_athan.png,
+athan_short,Short,አጭር,,Settings > Athan,screenshots/am/06_athan.png,
+athan_short_hint,"Only the first two takbeers, about 10 to 25 seconds.",የመጀመሪያዎቹ ሁለት ተክቢሮች ብቻ፣ ከ10 እስከ 25 ሰከንድ ያህል።,,Settings > Athan,screenshots/am/06_athan.png,
+athan_turkish,Turkish adhan,የቱርክ አዛን,,Settings > Athan,screenshots/am/06_athan.png,
+athan_unnamed,Unnamed muezzin,ስሙ ያልተጠቀሰ ሙአዚን,,Settings > Athan,screenshots/am/06_athan.png,
+athan_unnamed_paren,(muezzin not named),(የሙአዚኑ ስም አልተጠቀሰም),,Settings > Athan,screenshots/am/06_athan.png,
+athan_volume,Athan volume,የአዛን ድምፅ,,Settings > Athan,screenshots/am/06_athan.png,
+athan_volume_hint,On top of your phone's alarm volume.,በስልክዎ የማንቂያ ድምፅ ላይ ይመሰረታል።,,Settings > Athan,screenshots/am/06_athan.png,
+common_back,Back,ተመለስ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_copied,Copied,ተቀድቷል,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_copy,Copy,ቅዳ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_done,Done,ተጠናቀቀ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_in_hm,in {h} h {m} min,በ{h} ሰዓት ከ{m} ደቂቃ ውስጥ,,Buttons and words used on many screens,screenshots/am/05_settings.png,Keep exactly: {h} {m}
+common_in_m,in {m} min,በ{m} ደቂቃ ውስጥ,,Buttons and words used on many screens,screenshots/am/05_settings.png,Keep exactly: {m}
+common_listen,Listen,አዳምጥ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_min,{n} min,{n} ደቂ,,Buttons and words used on many screens,screenshots/am/05_settings.png,Keep exactly: {n}
+common_minutes,"{n, plural, one{# minute} other{# minutes}}","{n, plural, one{# ደቂቃ} other{# ደቂቃ}}",,Buttons and words used on many screens,screenshots/am/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+common_off,Off,ጠፍቷል,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_on,On,በርቷል,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_seconds_short,{n} s,{n} ሰ,,Buttons and words used on many screens,screenshots/am/05_settings.png,Keep exactly: {n}
+common_share,Share,አጋራ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_stop,Stop,አቁም,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+common_today,Today,ዛሬ,,Buttons and words used on many screens,screenshots/am/05_settings.png,
+compass_0,N,ሰ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_1,NE,ሰ/ምሥ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_2,E,ምሥ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_3,SE,ደ/ምሥ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_4,S,ደ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_5,SW,ደ/ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_6,W,ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+compass_7,NW,ሰ/ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
+credits_athan_title,Athan recordings,የአዛን ቅጂዎች,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_count,"{n, plural, one{# recording.} other{# recordings.}}","{n, plural, one{# ቅጂ።} other{# ቅጂዎች።}}",,Settings > About > Credits,screenshots/am/16_about.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+credits_licence,Licence: {licence},ፈቃድ፦ {licence},,Settings > About > Credits,screenshots/am/16_about.png,Keep exactly: {licence}
+credits_meanings,"Meanings from QuranEnc.com, used exactly as published and kept up to date: {list}",ትርጉሞቹ ከQuranEnc.com፣ እንደታተሙ ያለምንም ለውጥ እና በየጊዜው እየተዘመኑ፦ {list},,Settings > About > Credits,screenshots/am/16_about.png,Keep exactly: {list}
+credits_quran,"Qur'an text: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Used exactly as published.",የቁርኣን ጽሑፍ፦ Tanzil Quran Text (ዑሥማኒ)፣ tanzil.net፣ Creative Commons Attribution 3.0። እንደታተመ ያለምንም ለውጥ ጥቅም ላይ ውሏል።,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_quran_title,Qur'an text and meanings,የቁርኣን ጽሑፍ እና ትርጉም,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_radio,"Quran Radio: live streams from MP3Quran.net (mp3quran.net), a free Quran audio library. Recitations belong to their reciters and MP3Quran.net.",የቁርኣን ሬዲዮ፦ ከMP3Quran.net (mp3quran.net) በቀጥታ የሚተላለፍ፣ ነፃ የቁርኣን ድምፅ ቤተ መጻሕፍት። ቂርኣቶቹ የቃሪኦቹ እና የMP3Quran.net ናቸው።,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_shorts,The {n} short (takbeer) versions are clipped from these and share their licences.,{n}ዱ አጫጭር (የተክቢር) ዓይነቶች ከእነዚህ የተቆረጡ ሲሆኑ ፈቃዳቸውን ይጋራሉ።,,Settings > About > Credits,screenshots/am/16_about.png,Keep exactly: {n}
+daily_ayah,AYAH OF THE DAY,የዕለቱ አንቀጽ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Shown in capitals.
+daily_ayah_label,AYAH,አንቀጽ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Shown in capitals.
+daily_dua,DUA OF THE DAY,የዕለቱ ዱዓ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Shown in capitals.
+daily_dua_label,DUA,ዱዓ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Shown in capitals.
+daily_less,Show less,ያነሰ አሳይ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_more,Show more,ተጨማሪ አሳይ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_removed,Removed from saved,ከተቀመጡት ተወግዷል,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_save,Save,አስቀምጥ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_saved,Saved,ተቀምጧል,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_saved_count,"{n, plural, =0{None yet} one{# saved} other{# saved}}","{n, plural, =0{እስካሁን የለም} one{# ተቀምጧል} other{# ተቀምጠዋል}}",,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+daily_saved_empty,Nothing saved yet. Tap the bookmark on a card to keep it here.,እስካሁን ምንም አልተቀመጠም። እዚህ እንዲታይ በካርዱ ላይ ያለውን የማስቀመጫ ምልክት ይንኩ።,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_saved_title,Saved verses,የተቀመጡ አንቀጾች,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_share_image,Share as image,እንደ ምስል አጋራ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_source_meaning,Meaning: QuranEnc.com · {translator},ትርጉም፦ QuranEnc.com · {translator},,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Keep exactly: {translator}
+daily_source_text,Qur'an text: Tanzil.net,የቁርኣን ጽሑፍ፦ Tanzil.net,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+daily_surah_ref,{surah} {ref},{surah} {ref},,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,Keep exactly: {ref} {surah}
+daily_unsave,Remove from saved,ከተቀመጡት አስወግድ,,"Home, Ayah and Dua cards",screenshots/am/03_home_ayah_dua.png,
+date_month_year,{month} {year},{month} {year},,Date format,screenshots/am/02_home.png,Keep exactly: {month} {year}
+date_short_full,"{weekday}, {day} {month} {year}",{weekday}፣ {month} {day} {year},,Date format,screenshots/am/02_home.png,Keep exactly: {day} {month} {weekday} {year}
+date_weekday_day_month,"{weekday}, {day} {month}",{weekday}፣ {month} {day},,Date format,screenshots/am/02_home.png,Keep exactly: {day} {month} {weekday}
+day_1,Monday,ሰኞ,,Dates (everywhere),screenshots/am/02_home.png,
+day_2,Tuesday,ማክሰኞ,,Dates (everywhere),screenshots/am/02_home.png,
+day_3,Wednesday,ረቡዕ,,Dates (everywhere),screenshots/am/02_home.png,
+day_4,Thursday,ሐሙስ,,Dates (everywhere),screenshots/am/02_home.png,
+day_5,Friday,ጁምዓ,,Dates (everywhere),screenshots/am/02_home.png,
+day_6,Saturday,ቅዳሜ,,Dates (everywhere),screenshots/am/02_home.png,
+day_7,Sunday,እሑድ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_1,Mon,ሰኞ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_2,Tue,ማክ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_3,Wed,ረቡ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_4,Thu,ሐሙ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_5,Fri,ጁም,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_6,Sat,ቅዳ,,Dates (everywhere),screenshots/am/02_home.png,
+day_short_7,Sun,እሑ,,Dates (everywhere),screenshots/am/02_home.png,
+dur_h,{h} h,{h} ሰዓት,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {h}
+dur_hm,{h} h {m} min,{h} ሰዓት {m} ደቂ,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {h} {m}
+dur_m,{m} min,{m} ደቂ,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {m}
+greet_afternoon,Good afternoon,እንደምን ዋሉ,,"Home, greeting",screenshots/am/02_home.png,
+greet_dawn,Blessed dawn,የተባረከ ንጋት,,"Home, greeting",screenshots/am/02_home.png,
+greet_evening,Good evening,እንደምን አመሹ,,"Home, greeting",screenshots/am/02_home.png,
+greet_night,Peaceful night,ሰላማዊ ሌሊት,,"Home, greeting",screenshots/am/02_home.png,
+hero_at,at {time},{time} ላይ,,"Home, top",screenshots/am/02_home.png,Keep exactly: {time}
+hero_duha,Duha time,የዱሓ ሰዓት,,"Home, top",screenshots/am/02_home.png,
+hero_next_tomorrow,{prayer} · tomorrow,{prayer} · ነገ,,"Home, top",screenshots/am/02_home.png,Keep exactly: {prayer}
+hero_now,now {prayer},አሁን {prayer},,"Home, top",screenshots/am/02_home.png,Keep exactly: {prayer}
+hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {day} {month}
+hijri_full,{day} {month} {year} AH,{day} {month} {year} ሂ.,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {day} {month} {year}
+hijri_m1,Muharram,ሙሐረም,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m10,Shawwal,ሸዋል,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m11,Dhu al-Qi'dah,ዙል ቂዕዳ,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m12,Dhu al-Hijjah,ዙል ሒጃ,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m2,Safar,ሰፈር,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m3,Rabi' al-Awwal,ረቢዑል አወል,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m4,Rabi' al-Thani,ረቢዑል አኺር,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m5,Jumada al-Ula,ጀማደል ኡላ,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m6,Jumada al-Akhirah,ጀማደል አኺራ,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m7,Rajab,ረጀብ,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m8,Sha'ban,ሻዕባን,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_m9,Ramadan,ረመዳን,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
+hijri_year,{year} AH,{year} ሂ.,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {year}
+home_athans,Athans,አዛኖች,,Home,screenshots/am/02_home.png,
+home_auto_silent,Auto-silent,ጸጥታ,,Home,screenshots/am/02_home.png,
+home_choose_muezzin,Choose a muezzin,ሙአዚን ይምረጡ,,Home,screenshots/am/02_home.png,
+home_done,Done,አልፏል,,Home,screenshots/am/02_home.png,
+home_fasting_today,Fasting today,የዛሬ ጾም,,Home,screenshots/am/02_home.png,
+home_makkah_hint,Times shown are for Makkah until you choose a location. Salaad works fully offline once set.,ቦታዎን እስኪመርጡ ድረስ የሚታዩት የመካ ሰዓቶች ናቸው። ከተዘጋጀ በኋላ Salaad ያለ ኢንተርኔት ሙሉ በሙሉ ይሰራል።,,Home,screenshots/am/02_home.png,
+home_mode_notify,{prayer}: notification,{prayer}፦ ማሳወቂያ,,Home,screenshots/am/02_home.png,Keep exactly: {prayer}
+home_mode_off,{prayer}: off,{prayer}፦ ጠፍቷል,,Home,screenshots/am/02_home.png,Keep exactly: {prayer}
+home_month,Month,ወር,,Home,screenshots/am/02_home.png,
+home_month_timetable,{month} timetable,የ{month} መርሐ ግብር,,Home,screenshots/am/02_home.png,Keep exactly: {month}
+home_next_in,{prayer} in,{prayer} ለመድረስ,,Home,screenshots/am/02_home.png,Keep exactly: {prayer}
+home_next_tomorrow_in,{prayer} tomorrow in,{prayer} ነገ፣ ለመድረስ,,Home,screenshots/am/02_home.png,Keep exactly: {prayer}
+home_ramadan_day,Ramadan · Day {n},ረመዳን · ቀን {n},,Home,screenshots/am/02_home.png,Keep exactly: {n}
+home_silent,Silent,ጸጥታ,,Home,screenshots/am/02_home.png,
+home_silent_off_toast,Auto-silent off,ራስ-ሰር ጸጥታ ጠፍቷል,,Home,screenshots/am/02_home.png,
+home_silent_on_toast,Your phone will go quiet during prayers,በሶላት ጊዜ ስልክዎ ጸጥ ይላል,,Home,screenshots/am/02_home.png,
+home_suhoor_ends,Suhoor ends,ሱሑር የሚያበቃው,,Home,screenshots/am/02_home.png,
+home_today_caps,TODAY,ዛሬ,,Home,screenshots/am/02_home.png,Shown in capitals.
+home_use_location,Use my location,ቦታዬን ተጠቀም,,Home,screenshots/am/02_home.png,
+lang_pick_sub,You can change it any time in Settings.,በማንኛውም ጊዜ ከቅንብሮች መቀየር ይችላሉ።,,Language picker (first start) and Settings > Language,screenshots/am/../all/00_language_picker.png,
+lang_pick_title,Choose your language,ቋንቋዎን ይምረጡ,,Language picker (first start) and Settings > Language,screenshots/am/../all/00_language_picker.png,
+lang_welcome,"Welcome! Prayer times, the Athan and the Qibla.",እንኳን ደህና መጡ! የሶላት ሰዓቶች፣ አዛን እና ቂብላ።,,Language picker (first start) and Settings > Language,screenshots/am/../all/00_language_picker.png,
+list_alert,Alert: {mode},ማንቂያ፦ {mode},,"Home, prayer list",screenshots/am/02_home.png,Keep exactly: {mode}
+loc_blocked,"Location is blocked. Allow it in app settings, or choose a city",ቦታ ታግዷል። ከመተግበሪያው ቅንብሮች ይፍቀዱ ወይም ከተማ ይምረጡ,,Choose location sheet,screenshots/am/05_settings.png,
+loc_choose_city,Choose your city to get accurate prayer times,ትክክለኛ የሶላት ሰዓቶችን ለማግኘት ከተማዎን ይምረጡ,,Choose location sheet,screenshots/am/05_settings.png,
+loc_finding,Finding your location…,ቦታዎ እየተፈለገ ነው…,,Choose location sheet,screenshots/am/05_settings.png,
+loc_no_fix,Couldn't find your location. Pick your city instead,ቦታዎን ማግኘት አልተቻለም። በምትኩ ከተማዎን ይምረጡ,,Choose location sheet,screenshots/am/05_settings.png,
+loc_search,Search city or country,ከተማ ወይም አገር ይፈልጉ,,Choose location sheet,screenshots/am/05_settings.png,
+loc_services_off,"Turn on location, or choose a city",ቦታ (location) ያብሩ፣ ወይም ከተማ ይምረጡ,,Choose location sheet,screenshots/am/05_settings.png,
+loc_set,Location set: {place},ቦታ ተዘጋጅቷል፦ {place},,Choose location sheet,screenshots/am/05_settings.png,Keep exactly: {place}
+loc_use_current,Use my current location,የአሁኑን ቦታዬን ተጠቀም,,Choose location sheet,screenshots/am/05_settings.png,
+method_dubai,Dubai (UAE),ዱባይ (ኤምሬትስ),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_dubai_region,United Arab Emirates,የተባበሩት አረብ ኤምሬትስ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_egyptian,Egyptian General Authority,የግብፅ አጠቃላይ ባለሥልጣን,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_egyptian_region,"Africa, Syria, Lebanon, Malaysia",አፍሪካ፣ ሶሪያ፣ ሊባኖስ፣ ማሌዢያ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_france,UOIF (France),UOIF (ፈረንሳይ),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_france_region,France,ፈረንሳይ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_gulf,Gulf Region,የባሕረ ሰላጤው አካባቢ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_gulf_region,"Bahrain, Oman",ባሕሬን፣ ኦማን,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_isna,ISNA (North America),ISNA (ሰሜን አሜሪካ),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_isna_region,"USA, Canada",አሜሪካ፣ ካናዳ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_jafari,Shia Ithna Ashari (Qum),ሺዓ ኢስና አሸሪያ (ቁም),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_jafari_region,Shia communities,የሺዓ ማኅበረሰቦች,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_karachi,"University of Islamic Sciences, Karachi",የእስልምና ሳይንስ ዩኒቨርሲቲ፣ ካራቺ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_karachi_region,"Pakistan, Bangladesh, India, Afghanistan",ፓኪስታን፣ ባንግላዲሽ፣ ሕንድ፣ አፍጋኒስታን,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_kuwait,Kuwait,ኩዌት,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_kuwait_region,Kuwait,ኩዌት,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_muslimWorldLeague,Muslim World League,የዓለም ሙስሊሞች ሊግ (MWL),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_muslimWorldLeague_region,"Europe, Far East, parts of the Americas, East Africa",አውሮፓ፣ ሩቅ ምሥራቅ፣ የአሜሪካ ክፍሎች፣ ምሥራቅ አፍሪካ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_qatar,Qatar,ቀጣር,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_qatar_region,Qatar,ቀጣር,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_russia,Spiritual Administration of Russia,የሩሲያ የሃይማኖት አስተዳደር,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_russia_region,Russia,ሩሲያ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_singapore,MUIS Singapore,MUIS ሲንጋፖር,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_singapore_region,"Singapore, Malaysia, Indonesia",ሲንጋፖር፣ ማሌዢያ፣ ኢንዶኔዢያ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_tehran,"Institute of Geophysics, Tehran",የጂኦፊዚክስ ተቋም፣ ቴህራን,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_tehran_region,Iran,ኢራን,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_turkey,Diyanet (Turkey),ዲያኔት (ቱርክ),,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_turkey_region,Turkey,ቱርክ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_ummAlQura,"Umm al-Qura, Makkah",ኡሙል ቁራ፣ መካ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+method_ummAlQura_region,Saudi Arabia,ሳዑዲ ዓረቢያ,,Settings > Prayer times > Calculation method,screenshots/am/07_prayer_times.png,
+mode_athan,Athan,አዛን,,Settings > Athan (alert type),screenshots/am/06_athan.png,
+mode_notify,Notification,ማሳወቂያ,,Settings > Athan (alert type),screenshots/am/06_athan.png,
+mode_notify_short,Notify,አሳውቅ,,Settings > Athan (alert type),screenshots/am/06_athan.png,
+month_1,January,ጃንዩወሪ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_10,October,ኦክቶበር,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_11,November,ኖቬምበር,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_12,December,ዲሴምበር,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_2,February,ፌብሩወሪ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_3,March,ማርች,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_4,April,ኤፕሪል,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_5,May,ሜይ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_6,June,ጁን,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_7,July,ጁላይ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_8,August,ኦገስት,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_9,September,ሴፕቴምበር,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_1,Jan,ጃንዩ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_10,Oct,ኦክቶ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_11,Nov,ኖቬም,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_12,Dec,ዲሴም,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_2,Feb,ፌብሩ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_3,Mar,ማርች,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_4,Apr,ኤፕሪ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_5,May,ሜይ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_6,Jun,ጁን,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_7,Jul,ጁላይ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_8,Aug,ኦገስ,,Dates (everywhere),screenshots/am/12_timetable.png,
+month_short_9,Sep,ሴፕቴ,,Dates (everywhere),screenshots/am/12_timetable.png,
+nav_qibla,Qibla,ቂብላ,,Bottom bar,screenshots/am/02_home.png,
+nav_settings,Settings,ቅንብሮች,,Bottom bar,screenshots/am/02_home.png,
+nav_today,Today,ዛሬ,,Bottom bar,screenshots/am/02_home.png,
+next_prayer,Next prayer,ቀጣይ ሶላት,,"Home, next prayer",screenshots/am/02_home.png,
+next_prayer_tomorrow,Next prayer · tomorrow,ቀጣይ ሶላት · ነገ,,"Home, next prayer",screenshots/am/02_home.png,
+onb_alarms,Reliable alarms,አስተማማኝ ማንቂያዎች,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_alarms_sub,"Lets the Athan sound on time, even when your phone is saving battery.",ስልክዎ ባትሪ በሚቆጥብበት ጊዜም አዛኑ በሰዓቱ እንዲሰማ ያደርጋል።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_allow,Allow,ፍቀድ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_almost,Almost ready,ሊጨርሱ ነው,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_almost_body,Three quick steps so the Athan is accurate and always on time.,አዛኑ ትክክለኛ እና ሁልጊዜ በሰዓቱ እንዲሆን ሶስት ፈጣን ደረጃዎች።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_change,Change,ቀይር,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_choose_city,Choose city,ከተማ ምረጥ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_continue_makkah,Continue with Makkah,በመካ ቀጥል,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_finding,Finding you…,እየፈለግንዎ ነው…,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_loc_denied,Location permission was declined. Choose your city instead.,የቦታ ፈቃድ ተከልክሏል። በምትኩ ከተማዎን ይምረጡ።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_loc_nofix,Couldn't find your location. Choose your city instead.,ቦታዎን ማግኘት አልተቻለም። በምትኩ ከተማዎን ይምረጡ።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_loc_off,"Location is off. Turn it on, or choose your city.",ቦታ (location) ጠፍቷል። ያብሩት ወይም ከተማዎን ይምረጡ።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_loc_why,Needed to work out prayer times. It stays on this phone.,የሶላት ሰዓቶችን ለማስላት ያስፈልጋል። በዚህ ስልክ ላይ ብቻ ይቆያል።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_next,Next,ቀጣይ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_notif,Athan notifications,የአዛን ማሳወቂያዎች,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_notif_sub,Shows the Athan and a Stop button at prayer time.,በሶላት ሰዓት አዛኑን እና «አቁም» የሚለውን ቁልፍ ያሳያል።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_ontime,"Every prayer, on time",እያንዳንዱ ሶላት በሰዓቱ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_ontime_body,"The Athan plays to the minute, even after a restart. Choose a full Athan or just the takbeer, and press a volume button to stop it.",ስልኩ እንደገና ቢነሳም አዛኑ በደቂቃው ይሰማል። ሙሉ አዛን ወይም ተክቢሩን ብቻ ይምረጡ፤ ለማቆም የድምፅ ቁልፍ ይጫኑ።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_qibla,Find the Qibla,ቂብላን ያግኙ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_qibla_body,"A steady compass that works upright or flat, and vibrates gently when you face the Kaaba.",ስልኩ ቆሞም ሆነ ተኝቶ የሚሰራ የተረጋጋ ኮምፓስ፤ ወደ ካዕባ ሲዞሩ በቀስታ ይንቀጠቀጣል።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_recommended,Recommended,የሚመከር,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_review,Review,ይመልከቱ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_salam,Assalamu alaikum,አሰላሙ ዐለይኩም,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_setup,Set up,አዘጋጅ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_skip,Skip,ዝለል,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_start,Get started,ጀምር,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_use_gps,Use GPS,GPS ተጠቀም,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_welcome_body,"Prayer times, the Athan and the Qibla.
+Accurate, private and fully offline.","የሶላት ሰዓቶች፣ አዛን እና ቂብላ።
+ትክክለኛ፣ ግላዊ እና ያለ ኢንተርኔት የሚሰራ።",,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_widgets,Home-screen widgets,የመነሻ ገጽ ዊጀቶች,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_widgets_body,"Many designs, from simple to richly decorated. Resize them and they adapt.",ከቀላል እስከ ያጌጠ ብዙ ዲዛይኖች። መጠናቸውን ሲቀይሩ ራሳቸውን ያስተካክላሉ።,,Onboarding (first start),screenshots/am/01_onboarding.png,
+onb_your_location,Your location,ቦታዎ,,Onboarding (first start),screenshots/am/01_onboarding.png,
+prayer_asr,Asr,ዐስር,,Prayer names (everywhere),screenshots/am/02_home.png,ዐስር (Asr). Alternative spelling: አስር. Please confirm.
+prayer_dhuhr,Dhuhr,ዙህር,,Prayer names (everywhere),screenshots/am/02_home.png,ዙህር (Zuhr). Alternative spelling: ዙሁር. Please confirm.
+prayer_fajr,Fajr,ሱብሒ,,Prayer names (everywhere),screenshots/am/02_home.png,ሱብሒ (Subhi): name used by Ethiopian Muslims for Fajr. Alternative: ፈጅር. Please confirm.
+prayer_isha,Isha,ዒሻእ,,Prayer names (everywhere),screenshots/am/02_home.png,ዒሻእ (Isha). Alternative spelling: ኢሻ. Please confirm.
+prayer_maghrib,Maghrib,መግሪብ,,Prayer names (everywhere),screenshots/am/02_home.png,መግሪብ (Maghrib). Please confirm.
+prayer_sunrise,Sunrise,ፀሐይ መውጫ,,Prayer names (everywhere),screenshots/am/02_home.png,ፀሐይ መውጫ = sunrise. Please confirm.
+privacy_changes,Changes,ለውጦች,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_changes_body,"If this policy changes, the new version will appear here with a new date.",ይህ ፖሊሲ ከተቀየረ፣ አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_data,Your data on this phone,በዚህ ስልክ ላይ ያለው መረጃዎ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_data_body,"Your settings, including your location, are saved only on this phone. They are not copied to any cloud backup. When you move to a new phone with a cable or Wi-Fi transfer, Android can bring them along. Uninstalling the app or clearing its data removes them completely.",ቅንብሮችዎ፣ ቦታዎን ጨምሮ፣ በዚህ ስልክ ላይ ብቻ ይቀመጣሉ። ወደ ምንም የደመና (cloud) ምትኬ አይገለበጡም። በገመድ ወይም በWi-Fi ወደ አዲስ ስልክ ሲዛወሩ Android ሊያመጣቸው ይችላል። መተግበሪያውን ማራገፍ ወይም መረጃውን ማጽዳት ሙሉ በሙሉ ያጠፋቸዋል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_firebase,"Crash reports, statistics and announcements",የብልሽት ሪፖርቶች፣ ስታቲስቲክስ እና ዜና,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_firebase_body,"Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data, and all three are on until you turn them off.
+Crash reports (Firebase Crashlytics): when the app crashes, a report is sent with what went wrong, the phone model, the Android and app version, free memory and storage, and a random installation ID. Reports are kept for 90 days.
+Usage statistics (Google Analytics for Firebase): which screens are opened and which features are used (for example, changing an Athan setting or playing Quran Radio), the app version, phone model, language and a random app ID. Google works out your country or region from your internet connection. The advertising ID is not collected, and the data is not used for ads. Statistics are kept for 2 months.
+Announcements (Firebase Cloud Messaging): Google gives the app a random token so that messages can reach you. You receive messages for everyone, for app updates and for your language.
+Salaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy.","Salaad Google Firebaseን ለሦስት ነገሮች ይጠቀማል። እያንዳንዳቸው በቅንብሮች → ግላዊነት እና መረጃ ውስጥ የራሳቸው ማብሪያ አላቸው፣ እርስዎ እስኪያጠፏቸው ድረስ ሦስቱም በርተዋል።
+የብልሽት ሪፖርቶች (Firebase Crashlytics)፦ መተግበሪያው ሲበላሽ ምን እንደተበላሸ፣ የስልክ ሞዴል፣ የAndroid እና የመተግበሪያው ስሪት፣ ነፃ ማህደረ ትውስታ እና ማከማቻ እንዲሁም በዘፈቀደ የተፈጠረ የጭነት መለያ የያዘ ሪፖርት ይላካል። ሪፖርቶች ለ90 ቀናት ይቀመጣሉ።
+የአጠቃቀም ስታቲስቲክስ (Google Analytics for Firebase)፦ የሚከፈቱ ገጾች እና የሚጠቀሙ ባህሪያት (ለምሳሌ የአዛን ቅንብር መቀየር ወይም የቁርኣን ሬዲዮ ማጫወት)፣ የመተግበሪያው ስሪት፣ የስልክ ሞዴል፣ ቋንቋ እና በዘፈቀደ የተፈጠረ የመተግበሪያ መለያ። Google አገርዎን ወይም ክልልዎን ከኢንተርኔት ግንኙነትዎ ይገምታል። የማስታወቂያ መለያ አይሰበሰብም፣ መረጃውም ለማስታወቂያ አይውልም። ስታቲስቲክስ ለ2 ወራት ይቀመጣል።
+ዜና እና ማሳሰቢያዎች (Firebase Cloud Messaging)፦ መልዕክቶች እንዲደርሱዎ Google ለመተግበሪያው በዘፈቀደ የተፈጠረ ቶከን ይሰጣል። ለሁሉም ሰው፣ ለመተግበሪያ ዝማኔዎች እና ለቋንቋዎ የሚላኩ መልዕክቶች ይደርሱዎታል።
+Salaad ስምዎን፣ ትክክለኛ ቦታዎን፣ የሶላት ሰዓቶችዎን ወይም ቅንብሮችዎን ፈጽሞ አይልክም። Google ይህን መረጃ ለገንቢው በFirebase ውሎች መሠረት ያስተናግዳል፤ firebase.google.com/support/privacyን ይመልከቱ።",,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_links,Links to other websites,ወደ ሌሎች ድረ ገጾች የሚወስዱ አገናኞች,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_links_body,"Some help links (for example, battery guides for your phone brand) open in your browser. Those websites have their own privacy policies.",አንዳንድ የእገዛ አገናኞች (ለምሳሌ ለስልክዎ ዓይነት የባትሪ መመሪያዎች) በአሳሽዎ ይከፈታሉ። እነዚያ ድረ ገጾች የራሳቸው የግላዊነት ፖሊሲ አላቸው።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_location,Location,ቦታ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_location_body,Your approximate location is used only to work out prayer times and the Qibla direction. It is stored on your phone and never sent anywhere. You can choose a city instead of sharing your location.,ግምታዊ ቦታዎ የሶላት ሰዓቶችን እና የቂብላን አቅጣጫ ለማስላት ብቻ ያገለግላል። በስልክዎ ላይ ይቀመጣል፣ ወደ የትም አይላክም። ቦታዎን ከማጋራት ይልቅ ከተማ መምረጥ ይችላሉ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_permissions,Permissions,ፈቃዶች,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_permissions_body,"Notifications: to show the Athan and its Stop button.
+Alarms & reminders: to play the Athan at the exact minute.
+Battery: so the phone does not delay the Athan while saving power.
+Do Not Disturb access (optional): to silence the phone during prayer.
+Location (optional): to find your prayer times automatically.
+Internet: for Quran Radio while it plays, and for crash reports, usage statistics and announcements when they are on.","ማሳወቂያዎች፦ አዛኑን እና የ«አቁም» ቁልፉን ለማሳየት።
+ማንቂያዎች እና አስታዋሾች፦ አዛኑን በትክክለኛው ደቂቃ ለማሰማት።
+ባትሪ፦ ስልኩ ኃይል ሲቆጥብ አዛኑን እንዳያዘገይ።
+የ«አትረብሽ» ፈቃድ (አማራጭ)፦ በሶላት ጊዜ ስልኩን ጸጥ ለማድረግ።
+ቦታ (አማራጭ)፦ የሶላት ሰዓቶችዎን በራስ-ሰር ለማግኘት።
+ኢንተርኔት፦ ለቁርኣን ሬዲዮ በሚጫወትበት ጊዜ፣ እንዲሁም ለብልሽት ሪፖርቶች፣ ለስታቲስቲክስ እና ለዜና ሲበሩ።",,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_play,Updates and ratings,ዝማኔዎች እና ደረጃ አሰጣጥ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_play_body,"Salaad asks the Google Play Store app on your phone whether a newer version is available. From time to time it may also show Google Play's rating window. Google Play handles both. Salaad sends no personal data and never sees your rating. A rating or review you leave goes to Google, under Google's privacy policy.",Salaad በስልክዎ ላይ ያለውን የGoogle Play Store መተግበሪያ አዲስ ስሪት መኖሩን ይጠይቃል። አልፎ አልፎ የGoogle Play የደረጃ መስጫ መስኮትንም ሊያሳይ ይችላል። ሁለቱንም Google Play ያስተናግዳል። Salaad ምንም የግል መረጃ አይልክም፣ የሰጡትን ደረጃም ፈጽሞ አያይም። የሚሰጡት ደረጃ ወይም አስተያየት በGoogle የግላዊነት ፖሊሲ መሠረት ወደ Google ይሄዳል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_radio,Quran Radio,የቁርኣን ሬዲዮ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_radio_body,"Quran Radio is optional and only connects when you press play. It streams live audio from MP3Quran.net (qurango.net). Like any website, their servers see your IP address while you listen. Salaad sends them nothing else: no name, no location, no identifiers. See MP3Quran.net for their privacy policy.",የቁርኣን ሬዲዮ አማራጭ ነው፤ «አጫውት»ን ሲጫኑ ብቻ ይገናኛል። ከMP3Quran.net (qurango.net) በቀጥታ ድምፅ ያስተላልፋል። እንደ ማንኛውም ድረ ገጽ፣ ሲያዳምጡ የእነሱ ሰርቨሮች የIP አድራሻዎን ያያሉ። Salaad ሌላ ምንም አይልክም፦ ስም፣ ቦታ ወይም መለያ የለም። የግላዊነት ፖሊሲያቸውን በMP3Quran.net ይመልከቱ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_short,In short,ባጭሩ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_short_body,"Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, it sends crash reports and usage statistics to Google Firebase, and it can receive announcements. You can turn each of these off in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline.",Salaad መለያ እና ማስታወቂያ የለውም፣ ስምዎን፣ ቦታዎን ወይም የሶላት ቅንብሮችዎን ፈጽሞ አይልክም። ስህተቶችን ለማስተካከል እና መተግበሪያውን ለማሻሻል የብልሽት ሪፖርቶችን እና የአጠቃቀም ስታቲስቲክስን ወደ Google Firebase ይልካል፣ ዜና እና ማሳሰቢያዎችንም ሊቀበል ይችላል። እያንዳንዳቸውን በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ። የሶላት ሰዓቶች፣ አዛን፣ ዊጀቶች እና ቂብላ ሙሉ በሙሉ ያለ ኢንተርኔት ይሰራሉ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_updated,Last updated: 16 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 16 2026,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+qibla_calibrate,Move your phone in a figure-8 to calibrate,ለማስተካከል ስልክዎን በ8 ቅርጽ ያንቀሳቅሱ,,Qibla,screenshots/am/04_qibla.png,
+qibla_direction,Direction,አቅጣጫ,,Qibla,screenshots/am/04_qibla.png,
+qibla_distance,Distance to Makkah,እስከ መካ ያለው ርቀት,,Qibla,screenshots/am/04_qibla.png,
+qibla_facing,Facing the Qibla,ወደ ቂብላ ዞረዋል,,Qibla,screenshots/am/04_qibla.png,
+qibla_hold_flat,Hold flat,ደልድለው ይያዙ,,Qibla,screenshots/am/04_qibla.png,
+qibla_hold_flat_hint,"Hold your phone flat, away from magnets and metal.",ስልክዎን ደልድለው ይያዙ፤ ከማግኔት እና ከብረት ያርቁት።,,Qibla,screenshots/am/04_qibla.png,
+qibla_km,{km} km,{km} ኪ.ሜ,,Qibla,screenshots/am/04_qibla.png,Keep exactly: {km}
+qibla_magnet,"Magnet or metal nearby: move away from speakers, laptops or a magnetic case",ማግኔት ወይም ብረት ቅርብ ነው፦ ከስፒከሮች፣ ከላፕቶፕ ወይም ከማግኔት ሽፋን ይራቁ,,Qibla,screenshots/am/04_qibla.png,
+qibla_makkah_hint,Showing Makkah until you set your city,ከተማዎን እስኪያዘጋጁ ድረስ መካን እያሳየን ነው,,Qibla,screenshots/am/04_qibla.png,
+qibla_no_compass,This phone has no compass,ይህ ስልክ ኮምፓስ የለውም,,Qibla,screenshots/am/04_qibla.png,
+qibla_set_city,Set your city,ከተማዎን ያዘጋጁ,,Qibla,screenshots/am/04_qibla.png,
+qibla_sun_ahead,Face the sun: the Qibla is straight ahead.,ወደ ፀሐይ ይዙሩ፦ ቂብላ በቀጥታ ፊት ለፊትዎ ነው።,,Qibla,screenshots/am/04_qibla.png,
+qibla_sun_down,"The sun is down. Find north (a known landmark or the local mosque), then turn {deg}° clockwise.",ፀሐይ ጠልቃለች። ሰሜንን ያግኙ (የታወቀ ምልክት ወይም የአካባቢው መስጂድ)፣ ከዚያ በሰዓት አቅጣጫ {deg}° ይዙሩ።,,Qibla,screenshots/am/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_left,"Face the sun, then turn {deg}° to the left.",ወደ ፀሐይ ይዙሩ፣ ከዚያ ወደ ግራ {deg}° ይዙሩ።,,Qibla,screenshots/am/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_right,"Face the sun, then turn {deg}° to the right.",ወደ ፀሐይ ይዙሩ፣ ከዚያ ወደ ቀኝ {deg}° ይዙሩ።,,Qibla,screenshots/am/04_qibla.png,Keep exactly: {deg}
+qibla_true_north,"Direction from true north, worked out from your location.",ከእውነተኛው ሰሜን የሚለካ አቅጣጫ፣ ከቦታዎ የተሰላ።,,Qibla,screenshots/am/04_qibla.png,
+qibla_turn_left,Turn left,ወደ ግራ ይዙሩ,,Qibla,screenshots/am/04_qibla.png,
+qibla_turn_right,Turn right,ወደ ቀኝ ይዙሩ,,Qibla,screenshots/am/04_qibla.png,
+radio_247,24/7,24/7,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_allow_notif,Allow notifications to see the radio player in your notification bar,የሬዲዮ ማጫወቻውን በማሳወቂያ አሞሌ ለማየት ማሳወቂያዎችን ይፍቀዱ,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_choose,Choose a reciter,ቃሪእ ይምረጡ,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_choose_sub,"Live recitation, 24/7. Tap to play.",የቀጥታ ቂርኣት፣ 24/7። ለማጫወት ይንኩ።,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_connecting,CONNECTING,በመገናኘት ላይ,,"Home, Quran Radio card",screenshots/am/02_home.png,Shown in capitals.
+radio_footer,"Live recitation, day and night",የቀጥታ ቂርኣት፣ ቀንም ሌሊትም,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_live,LIVE,ቀጥታ,,"Home, Quran Radio card",screenshots/am/02_home.png,Shown in capitals.
+radio_main,Main radio,ዋና ሬዲዮ,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_offline,OFFLINE,ከመስመር ውጭ,,"Home, Quran Radio card",screenshots/am/02_home.png,Shown in capitals.
+radio_paused_athan,PAUSED FOR ATHAN,ለአዛን ቆሟል,,"Home, Quran Radio card",screenshots/am/02_home.png,Shown in capitals.
+radio_play,Play radio,ሬዲዮ አጫውት,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_pure,"Pure recitation, live around the clock.",ንጹሕ ቂርኣት፣ ቀንም ሌሊትም በቀጥታ።,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_resumes,Starts again by itself after the Athan,ከአዛኑ በኋላ በራሱ ይቀጥላል,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_retry,Couldn't connect · tap ▶ to try again,መገናኘት አልተቻለም · እንደገና ለመሞከር ▶ ይንኩ,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_start_failed,Couldn't start the radio,ሬዲዮውን ማስጀመር አልተቻለም,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_stop,Stop radio,ሬዲዮ አቁም,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_style_hafs,Hafs · Murattal,ሐፍስ · ሙረተል,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_style_khalaf,Khalaf from Hamzah,ኸለፍ ከሐምዛ,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_style_many,Many reciters,ብዙ ቃሪኦች,,"Home, Quran Radio card",screenshots/am/02_home.png,
+radio_style_soosi,Al-Soosi from Abu Amr,አሱሲ ከአቡ ዐምር,,"Home, Quran Radio card",screenshots/am/02_home.png,
+region_egypt,Egypt,ግብፅ,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_iran,Iran,ኢራን,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_kuwait,Kuwait,ኩዌት,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_palestine,Palestine,ፍልስጤም,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_qatar,Qatar,ቀጣር,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_saudi_arabia,Saudi Arabia,ሳዑዲ ዓረቢያ,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_turkey,Turkey,ቱርክ,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+region_unspecified,Unspecified,ያልተገለጸ,,Settings > Athan (recording country),screenshots/am/06_athan.png,
+rel_ago,{t} ago,ከ{t} በፊት,,Settings > Reliability,screenshots/am/14_reliability.png,Keep exactly: {t}
+rel_alarms,Alarms & reminders,ማንቂያዎች እና አስታዋሾች,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_alarms_body,Lets the Athan start at the exact minute.,አዛኑ በትክክለኛው ደቂቃ እንዲጀምር ያደርጋል።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_battery,Unrestricted battery,ገደብ የሌለው ባትሪ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_battery_body,"Stops Android from delaying the Athan in deep sleep. Tap Fix, then choose Allow.",Android በጥልቅ እንቅልፍ ጊዜ አዛኑን እንዳያዘገይ ያደርጋል። «አስተካክል»ን ይንኩ፣ ከዚያ «ፍቀድ»ን ይምረጡ።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_dnd,Do Not Disturb access,የ«አትረብሽ» ፈቃድ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_dnd_body,Needed to fully silence the phone during prayer (vibrate works without it).,በሶላት ጊዜ ስልኩን ሙሉ በሙሉ ጸጥ ለማድረግ ያስፈልጋል (ንዝረት ያለ እሱ ይሰራል)።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_fix,Fix,አስተካክል,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_guide,Didn't hear it? Step-by-step guide for {brand},አልሰሙትም? ለ{brand} ደረጃ በደረጃ መመሪያ,,Settings > Reliability,screenshots/am/14_reliability.png,Keep exactly: {brand}
+rel_in,in {t},በ{t} ውስጥ,,Settings > Reliability,screenshots/am/14_reliability.png,Keep exactly: {t}
+rel_intro,"Android can pause apps to save battery. Fix the items below so the Athan always plays on time, even with the screen off.",Android ባትሪ ለመቆጠብ መተግበሪያዎችን ሊያቆም ይችላል። ማያው ጠፍቶም አዛኑ ሁልጊዜ በሰዓቱ እንዲሰማ ከታች ያሉትን ያስተካክሉ።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_issues,"{n, plural, one{# setting could delay or block it} other{# settings could delay or block it}}","{n, plural, one{# ቅንብር ሊያዘገየው ወይም ሊያግደው ይችላል} other{# ቅንብሮች ሊያዘገዩት ወይም ሊያግዱት ይችላሉ}}",,Settings > Reliability,screenshots/am/14_reliability.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+rel_keep,Keep the Athan running,አዛኑ እንደሰራ ይቆይ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_keep_body,"Stops your phone from closing Salaad, even after swiping it away or restarting. Shows a quiet ""Next prayer"" notification with a countdown. To hide it, long-press it and turn off ""Next prayer"".",ቢያንሸራትቱትም ሆነ ስልኩ እንደገና ቢነሳም ስልክዎ Salaadን እንዳይዘጋ ያደርጋል። ቆጠራ ያለው ጸጥ ያለ «ቀጣይ ሶላት» ማሳወቂያ ያሳያል። ለመደበቅ ተጭነው ይያዙትና «ቀጣይ ሶላት»ን ያጥፉ።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_keep_off,Background service off,የጀርባ አገልግሎት ጠፍቷል,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_keep_on,The Athan will stay running,አዛኑ እንደሰራ ይቆያል,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_lock_now,Lock your phone now,አሁን ስልክዎን ይቆልፉ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_make_reliable,Make the Athan reliable,አዛኑን አስተማማኝ ያድርጉ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_max,Maximum reliability,ከፍተኛ አስተማማኝነት,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_max_off,"Off: no alarm icon, but deep sleep or battery savers can delay the Athan by a few minutes. Turn it on for the exact second.",ጠፍቷል፦ የማንቂያ ምልክት የለም፣ ነገር ግን ጥልቅ እንቅልፍ ወይም የባትሪ ቆጣቢዎች አዛኑን በጥቂት ደቂቃዎች ሊያዘገዩት ይችላሉ። በትክክለኛው ሰከንድ እንዲሆን ያብሩት።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_max_on,"On (recommended). The Athan is scheduled like an alarm clock, so it starts at the exact second, even in deep sleep and with battery savers. A small alarm icon shows in the status bar.",በርቷል (የሚመከር)። አዛኑ እንደ ማንቂያ ሰዓት ይዘጋጃል፤ ስለዚህ በጥልቅ እንቅልፍ እና በባትሪ ቆጣቢዎች ጊዜም በትክክለኛው ሰከንድ ይጀምራል። ትንሽ የማንቂያ ምልክት በሁኔታ አሞሌ ላይ ይታያል።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_notif,Notifications,ማሳወቂያዎች,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_notif_body,Needed to show the Athan and its Stop button.,አዛኑን እና የ«አቁም» ቁልፉን ለማሳየት ያስፈልጋል።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_open_url,Open {url} in your browser,{url}ን በአሳሽዎ ይክፈቱ,,Settings > Reliability,screenshots/am/14_reliability.png,Keep exactly: {url}
+rel_playing,Playing,እየተጫወተ ነው,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_playing_now,"Playing now? If not, turn on Maximum reliability.",አሁን እየተጫወተ ነው? ካልሆነ «ከፍተኛ አስተማማኝነት»ን ያብሩ።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_test,Test the Athan,አዛኑን ይሞክሩ,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_test_short,Test,ሞክር,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_title,Reliable Athan,አስተማማኝ አዛን,,Settings > Reliability,screenshots/am/14_reliability.png,
+set_12h_short,12-hour,12 ሰዓት,,Settings,screenshots/am/05_settings.png,
+set_24h,24-hour clock,የ24 ሰዓት አቆጣጠር,,Settings,screenshots/am/05_settings.png,
+set_24h_short,24-hour,24 ሰዓት,,Settings,screenshots/am/05_settings.png,
+set_about,About,ስለ መተግበሪያው,,Settings,screenshots/am/05_settings.png,
+set_about_value,"Privacy, terms, credits",ግላዊነት፣ ደንቦች፣ ምንጮች,,Settings,screenshots/am/05_settings.png,
+set_alerts,Reminders & notification,አስታዋሾች እና ማሳወቂያ,,Settings,screenshots/am/05_settings.png,
+set_all_good,All good,ሁሉም ደህና ነው,,Settings,screenshots/am/05_settings.png,
+set_appearance,Appearance & widgets,ገጽታ እና ዊጀቶች,,Settings,screenshots/am/05_settings.png,
+set_asr_hanafi,Hanafi,ሐነፊ,,Settings,screenshots/am/05_settings.png,
+set_asr_hanafi_hint,"Hanafi: Asr starts when a shadow is twice its length (South Asia, Turkey, Central Asia). About an hour later.",ሐነፊ፦ ዐስር የሚጀምረው የነገር ጥላ የራሱን ርዝመት እጥፍ ሲሆን ነው (ደቡብ እስያ፣ ቱርክ፣ መካከለኛው እስያ)። አንድ ሰዓት ያህል ዘግይቶ።,,Settings,screenshots/am/05_settings.png,
+set_asr_hanafi_short,Hanafi Asr,ሐነፊ ዐስር,,Settings,screenshots/am/05_settings.png,
+set_asr_standard,Standard,መደበኛ,,Settings,screenshots/am/05_settings.png,
+set_asr_standard_hint,"Standard: Asr starts when a shadow equals its length (Shafi'i, Maliki, Hanbali).",መደበኛ፦ ዐስር የሚጀምረው የነገር ጥላ ከርዝመቱ ጋር እኩል ሲሆን ነው (ሻፊዒ፣ ማሊኪ፣ ሐንበሊ)።,,Settings,screenshots/am/05_settings.png,
+set_asr_standard_short,Standard Asr,መደበኛ ዐስር,,Settings,screenshots/am/05_settings.png,
+set_asr_time,Asr time,የዐስር ሰዓት,,Settings,screenshots/am/05_settings.png,
+set_athan,Athan,አዛን,,Settings,screenshots/am/05_settings.png,
+set_athan_none,No Athan,አዛን የለም,,Settings,screenshots/am/05_settings.png,
+set_athan_value,"{n, plural, one{For # prayer} other{For # prayers}} · volume {vol}%","{n, plural, one{ለ# ሶላት} other{ለ# ሶላቶች}} · ድምፅ {vol}%",,Settings,screenshots/am/05_settings.png,"Keep exactly: {n} {vol} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_auto_colour,Auto colour,ራስ-ሰር ቀለም,,Settings,screenshots/am/05_settings.png,
+set_auto_colour_sub,"Changes with each prayer: dawn, day, afternoon, sunset, night",በእያንዳንዱ ሶላት ይቀየራል፦ ንጋት፣ ቀን፣ ከሰዓት፣ ጀምበር ስትጠልቅ፣ ሌሊት,,Settings,screenshots/am/05_settings.png,
+set_auto_location,Update automatically,በራስ-ሰር አዘምን,,Settings,screenshots/am/05_settings.png,
+set_auto_location_sub,Refresh your location when you open the app,መተግበሪያውን ሲከፍቱ ቦታዎን ያዘምኑ,,Settings,screenshots/am/05_settings.png,
+set_before_imsak,"{n, plural, one{# minute before Imsak} other{# minutes before Imsak}}","{n, plural, one{ከኢምሳክ # ደቂቃ በፊት} other{ከኢምሳክ # ደቂቃ በፊት}}",,Settings,screenshots/am/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_daily,Ayah & Dua of the Day,የዕለቱ አንቀጽ እና ዱዓ,,Settings,screenshots/am/05_settings.png,
+set_daily_hint,"Qur'an text from Tanzil.net and meanings from QuranEnc.com, both used exactly as published. The lists were approved by the app owner.",የቁርኣን ጽሑፍ ከTanzil.net፣ ትርጉሙ ከQuranEnc.com፣ ሁለቱም እንደታተሙ ያለምንም ለውጥ። ዝርዝሮቹ በመተግበሪያው ባለቤት ጸድቀዋል።,,Settings,screenshots/am/05_settings.png,
+set_daily_off,Hidden,ተደብቋል,,Settings,screenshots/am/05_settings.png,
+set_daily_on,On the home page,በመነሻ ገጽ ላይ,,Settings,screenshots/am/05_settings.png,
+set_daily_show,Show on the home page,በመነሻ ገጽ ላይ አሳይ,,Settings,screenshots/am/05_settings.png,
+set_daily_show_sub,"One ayah and one du'a from the Qur'an each day, the same for everyone, offline.",በየቀኑ ከቁርኣን አንድ አንቀጽ እና አንድ ዱዓ፣ ለሁሉም ተመሳሳይ፣ ያለ ኢንተርኔት።,,Settings,screenshots/am/05_settings.png,
+set_data,Privacy & data,ግላዊነት እና መረጃ,,Settings,screenshots/am/05_settings.png,
+set_data_all_off,All off,ሁሉም ጠፍተዋል,,Settings,screenshots/am/05_settings.png,
+set_data_all_on,All on,ሁሉም በርተዋል,,Settings,screenshots/am/05_settings.png,
+set_data_crash,Send crash reports,የብልሽት ሪፖርቶችን ላክ,,Settings,screenshots/am/05_settings.png,
+set_data_crash_sub,"If Salaad crashes, a report goes to the developer through Firebase Crashlytics (Google): what went wrong, phone model, Android and app version. No name or location.",Salaad ከተበላሸ፣ ሪፖርት በFirebase Crashlytics (Google) በኩል ለገንቢው ይላካል፦ ምን እንደተበላሸ፣ የስልክ ሞዴል፣ የAndroid እና የመተግበሪያው ስሪት። ስም ወይም ቦታ አይላክም።,,Settings,screenshots/am/05_settings.png,
+set_data_hint,"Prayer times, the Athan and the Qibla never need the internet. These switches only change what Salaad sends or receives while you are online.",የሶላት ሰዓቶች፣ አዛን እና ቂብላ ኢንተርኔት ፈጽሞ አያስፈልጋቸውም። እነዚህ ማብሪያዎች የሚቀይሩት Salaad በመስመር ላይ ሲሆኑ የሚልከውን ወይም የሚቀበለውን ብቻ ነው።,,Settings,screenshots/am/05_settings.png,
+set_data_news,Announcements,ዜና እና ማሳሰቢያዎች,,Settings,screenshots/am/05_settings.png,
+set_data_news_sub,"Occasional messages such as Eid, the start of Ramadan and important updates, in your language.",አልፎ አልፎ የሚላኩ መልዕክቶች፣ ለምሳሌ ዒድ፣ የረመዳን መጀመሪያ እና አስፈላጊ ዝማኔዎች፣ በቋንቋዎ።,,Settings,screenshots/am/05_settings.png,
+set_data_some_on,{n} of 3 on,ከ3 {n} በርተዋል,,Settings,screenshots/am/05_settings.png,Keep exactly: {n}
+set_data_usage,Share usage statistics,የአጠቃቀም ስታቲስቲክስ አጋራ,,Settings,screenshots/am/05_settings.png,
+set_data_usage_sub,"Which screens and features are used, through Google Analytics for Firebase, so the most used parts get better. No name, exact location or advertising ID.",የትኞቹ ገጾች እና ባህሪያት እንደሚጠቀሙ፣ በGoogle Analytics for Firebase በኩል፣ በብዛት የሚጠቀሙት ክፍሎች እንዲሻሻሉ። ስም፣ ትክክለኛ ቦታ ወይም የማስታወቂያ መለያ አይላክም።,,Settings,screenshots/am/05_settings.png,
+set_days_word,"{n, plural, one{day} other{days}}","{n, plural, one{ቀን} other{ቀናት}}",,Settings,screenshots/am/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_digits,Numbers,ቁጥሮች,,Settings,screenshots/am/05_settings.png,
+set_digits_arabic,Arabic-Indic digits (٠١٢٣),የዓረብኛ ቁጥሮች (٠١٢٣),,Settings,screenshots/am/05_settings.png,
+set_digits_arabic_sub,Off: 0123,ሲጠፋ፦ 0123,,Settings,screenshots/am/05_settings.png,
+set_far_north,Far north or south,ሩቅ ሰሜን ወይም ደቡብ,,Settings,screenshots/am/05_settings.png,
+set_finetune,Fine-tune (minutes),ማስተካከያ (በደቂቃ),,Settings,screenshots/am/05_settings.png,
+set_footer,Works offline · no account · no ads,ያለ ኢንተርኔት · ያለ መለያ · ያለ ማስታወቂያ,,Settings,screenshots/am/05_settings.png,
+set_full_on,Full effects are on. Choose Lite if the app feels slow.,ሙሉ ውጤቶች በርተዋል። መተግበሪያው ቀርፋፋ ከሆነ «ቀላል»ን ይምረጡ።,,Settings,screenshots/am/05_settings.png,
+set_group_more,More,ተጨማሪ,,Settings,screenshots/am/05_settings.png,
+set_group_most,Most used,በብዛት የሚጠቀሙት,,Settings,screenshots/am/05_settings.png,
+set_haptics,Vibrate on taps,ሲነኩ ይንቀጥቀጥ,,Settings,screenshots/am/05_settings.png,
+set_highlat,High-latitude rule,የሩቅ ኬክሮስ ደንብ,,Settings,screenshots/am/05_settings.png,
+set_highlat_7th,One-seventh of the night,የሌሊቱ አንድ ሰባተኛ,,Settings,screenshots/am/05_settings.png,
+set_highlat_7th_sub,Common in the UK and Scandinavia,በዩኬ እና በስካንዲኔቪያ የተለመደ,,Settings,screenshots/am/05_settings.png,
+set_highlat_angle,Twilight angle,የንጋት ብርሃን ማዕዘን,,Settings,screenshots/am/05_settings.png,
+set_highlat_angle_sub,Follows the method's twilight angles,የስሌት ዘዴውን ማዕዘኖች ይከተላል,,Settings,screenshots/am/05_settings.png,
+set_highlat_mid,Middle of the night,የሌሊቱ እኩሌታ,,Settings,screenshots/am/05_settings.png,
+set_highlat_mid_sub,Recommended for most places,ለአብዛኞቹ ቦታዎች የሚመከር,,Settings,screenshots/am/05_settings.png,
+set_hijri,Hijri date,የሂጅራ ቀን,,Settings,screenshots/am/05_settings.png,
+set_hijri_applies,"Applies everywhere: home, Ramadan, widgets, the notification and the timetable.",በሁሉም ቦታ ይሰራል፦ መነሻ ገጽ፣ ረመዳን፣ ዊጀቶች፣ ማሳወቂያ እና መርሐ ግብር።,,Settings,screenshots/am/05_settings.png,
+set_hijri_calculated,Calculated date: {date}.,የተሰላው ቀን፦ {date}።,,Settings,screenshots/am/05_settings.png,Keep exactly: {date}
+set_hijri_earlier,One day earlier,አንድ ቀን ቀደም,,Settings,screenshots/am/05_settings.png,
+set_hijri_hint,"This is the calculated date. If your local moon sighting says otherwise, move it a day earlier or later.",ይህ የተሰላው ቀን ነው። የአካባቢዎ የጨረቃ ዕይታ የተለየ ከሆነ አንድ ቀን ወደፊት ወይም ወደኋላ ያድርጉት።,,Settings,screenshots/am/05_settings.png,
+set_hijri_later,One day later,አንድ ቀን ዘግይ,,Settings,screenshots/am/05_settings.png,
+set_hijri_reset,Reset to calculated date,ወደ ተሰላው ቀን መልስ,,Settings,screenshots/am/05_settings.png,
+set_iftar,Iftar,ኢፍጣር,,Settings,screenshots/am/05_settings.png,
+set_iftar_alert,Iftar alert at Maghrib,በመግሪብ የኢፍጣር ማንቂያ,,Settings,screenshots/am/05_settings.png,
+set_iftar_alert_sub,A reminder at Maghrib,በመግሪብ ሰዓት አስታዋሽ,,Settings,screenshots/am/05_settings.png,
+set_imsak_hint,"Imsak, when eating stops, is 10 minutes before Fajr.",ኢምሳክ፣ መብላት የሚቆምበት ጊዜ፣ ከሱብሒ 10 ደቂቃ በፊት ነው።,,Settings,screenshots/am/05_settings.png,
+set_isha120,Longer Isha in Ramadan,በረመዳን ረዘም ያለ ዒሻእ,,Settings,screenshots/am/05_settings.png,
+set_isha120_sub,"Isha 2 hours after Maghrib, as in Makkah",ዒሻእ ከመግሪብ 2 ሰዓት በኋላ፣ እንደ መካ,,Settings,screenshots/am/05_settings.png,
+set_language,Language,ቋንቋ,,Settings,screenshots/am/05_settings.png,
+set_language_hint,"Changes the app, notifications and widgets right away. Prayer names in Arabic, the Athan and Qur'an text never change.",መተግበሪያው፣ ማሳወቂያዎቹ እና ዊጀቶቹ ወዲያውኑ ይቀየራሉ። የሶላት ስሞች በዓረብኛ፣ አዛን እና የቁርኣን ጽሑፍ ፈጽሞ አይቀየሩም።,,Settings,screenshots/am/05_settings.png,
+set_language_phone,Use phone language,የስልኩን ቋንቋ ተጠቀም,,Settings,screenshots/am/05_settings.png,
+set_language_phone_sub,Your phone is set to {lang},ስልክዎ በ{lang} ተዘጋጅቷል,,Settings,screenshots/am/05_settings.png,Keep exactly: {lang}
+set_lite_on,"Lite is on: no blur, glows or background patterns, for a smoother app and longer battery.",«ቀላል» በርቷል፦ ብዥታ፣ ብርሃን እና የጀርባ ንድፍ የለም፤ መተግበሪያው እንዲቀልል እና ባትሪው እንዲቆይ።,,Settings,screenshots/am/05_settings.png,
+set_lite_on_auto,"Lite is on (your phone was detected as a budget phone): no blur, glows or background patterns, for a smoother app and longer battery.",«ቀላል» በርቷል (ስልክዎ ዝቅተኛ ዋጋ እንዳለው ታውቋል)፦ ብዥታ፣ ብርሃን እና የጀርባ ንድፍ የለም፤ መተግበሪያው እንዲቀልል እና ባትሪው እንዲቆይ።,,Settings,screenshots/am/05_settings.png,
+set_location,Location,ቦታ,,Settings,screenshots/am/05_settings.png,
+set_location_hint,Prayer times and the Qibla are worked out for this place.,የሶላት ሰዓቶች እና ቂብላ ለዚህ ቦታ ይሰላሉ።,,Settings,screenshots/am/05_settings.png,
+set_location_makkah,Using Makkah until you choose,እስኪመርጡ ድረስ መካን እየተጠቀምን ነው,,Settings,screenshots/am/05_settings.png,
+set_location_not_set,Not set,አልተዘጋጀም,,Settings,screenshots/am/05_settings.png,
+set_location_set,Set your location,ቦታዎን ያዘጋጁ,,Settings,screenshots/am/05_settings.png,
+set_method,Calculation method,የስሌት ዘዴ,,Settings,screenshots/am/05_settings.png,
+set_method_hint,Pick the method your local mosque uses. Most people never need to change anything below.,የአካባቢዎ መስጂድ የሚጠቀመውን ዘዴ ይምረጡ። አብዛኛው ሰው ከታች ያለውን ምንም መቀየር አያስፈልገውም።,,Settings,screenshots/am/05_settings.png,
+set_minutes_before,"{n, plural, one{# minute before} other{# minutes before}}","{n, plural, one{# ደቂቃ በፊት} other{# ደቂቃ በፊት}}",,Settings,screenshots/am/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_perf_auto,Auto,ራስ-ሰር,,Settings,screenshots/am/05_settings.png,
+set_perf_full,Full,ሙሉ,,Settings,screenshots/am/05_settings.png,
+set_perf_lite,Lite,ቀላል,,Settings,screenshots/am/05_settings.png,
+set_performance,Performance,አፈጻጸም,,Settings,screenshots/am/05_settings.png,
+set_prayer_colour,{prayer} colour,የ{prayer} ቀለም,,Settings,screenshots/am/05_settings.png,Keep exactly: {prayer}
+set_ramadan,Ramadan,ረመዳን,,Settings,screenshots/am/05_settings.png,
+set_ramadan_alerts,Ramadan alerts,የረመዳን ማንቂያዎች,,Settings,screenshots/am/05_settings.png,
+set_ramadan_always,Always on,ሁልጊዜ በርቷል,,Settings,screenshots/am/05_settings.png,
+set_ramadan_always_hint,"On every day, for example for voluntary fasts.",በየቀኑ በርቷል፣ ለምሳሌ ለሱና ጾም።,,Settings,screenshots/am/05_settings.png,
+set_ramadan_always_short,Always,ሁልጊዜ,,Settings,screenshots/am/05_settings.png,
+set_ramadan_auto,Automatic · Suhoor and Iftar,ራስ-ሰር · ሱሑር እና ኢፍጣር,,Settings,screenshots/am/05_settings.png,
+set_ramadan_auto_hint,"Turns on by itself during Ramadan, using the Hijri calendar.",በሂጅራ ቀን መቁጠሪያ መሰረት በረመዳን በራሱ ይበራል።,,Settings,screenshots/am/05_settings.png,
+set_ramadan_automatic,Automatic,ራስ-ሰር,,Settings,screenshots/am/05_settings.png,
+set_ramadan_off_hint,No Suhoor or Iftar alerts.,የሱሑር ወይም የኢፍጣር ማንቂያ የለም።,,Settings,screenshots/am/05_settings.png,
+set_reliability,Reliability,አስተማማኝነት,,Settings,screenshots/am/05_settings.png,
+set_reliability_hint,"These make sure the Athan plays on time, even when your phone is asleep or restarted.",ስልክዎ ተኝቶም ሆነ እንደገና ተነስቶ አዛኑ በሰዓቱ እንዲሰማ እነዚህ ያረጋግጣሉ።,,Settings,screenshots/am/05_settings.png,
+set_reliable,Reliable,አስተማማኝ,,Settings,screenshots/am/05_settings.png,
+set_reminder,Reminder before prayer,ከሶላት በፊት አስታዋሽ,,Settings,screenshots/am/05_settings.png,
+set_reminder_before,{n} min before,{n} ደቂ በፊት,,Settings,screenshots/am/05_settings.png,Keep exactly: {n}
+set_reminder_none,No reminder,አስታዋሽ የለም,,Settings,screenshots/am/05_settings.png,
+set_silent,Silent during prayer,በሶላት ጊዜ ጸጥታ,,Settings,screenshots/am/05_settings.png,
+set_silent_delay,Start after the Athan (min),ከአዛኑ በኋላ ጀምር (ደቂ),,Settings,screenshots/am/05_settings.png,
+set_silent_how,How,እንዴት,,Settings,screenshots/am/05_settings.png,
+set_silent_how_long,For how long,ለምን ያህል ጊዜ,,Settings,screenshots/am/05_settings.png,
+set_silent_mode,Silent,ጸጥ,,Settings,screenshots/am/05_settings.png,
+set_silent_on,On · {n} min,በርቷል · {n} ደቂ,,Settings,screenshots/am/05_settings.png,Keep exactly: {n}
+set_silent_sub,Your ringer comes back on by itself afterwards,ከዚያ በኋላ የጥሪ ድምፅ በራሱ ይመለሳል,,Settings,screenshots/am/05_settings.png,
+set_silent_title,Quiet my phone at prayer time,በሶላት ሰዓት ስልኬን ጸጥ አድርግ,,Settings,screenshots/am/05_settings.png,
+set_sticky,Sticky notification,ቋሚ ማሳወቂያ,,Settings,screenshots/am/05_settings.png,
+set_sticky_hint,Also keeps the Athan running on phones that close apps in the background.,በጀርባ ያሉ መተግበሪያዎችን በሚዘጉ ስልኮች ላይም አዛኑ እንዲሰራ ያደርጋል።,,Settings,screenshots/am/05_settings.png,
+set_sticky_off,sticky off,ቋሚው ጠፍቷል,,Settings,screenshots/am/05_settings.png,
+set_sticky_on,sticky on,ቋሚው በርቷል,,Settings,screenshots/am/05_settings.png,
+set_sticky_sub,"City, live countdown and today's times. The status-bar icon counts down in the last hour.",ከተማ፣ የቀጥታ ቆጠራ እና የዛሬ ሰዓቶች። የሁኔታ አሞሌው ምልክት በመጨረሻው ሰዓት ወደኋላ ይቆጥራል።,,Settings,screenshots/am/05_settings.png,
+set_sticky_title,Show next prayer in notifications,ቀጣዩን ሶላት በማሳወቂያዎች አሳይ,,Settings,screenshots/am/05_settings.png,
+set_suhoor,Suhoor,ሱሑር,,Settings,screenshots/am/05_settings.png,
+set_suhoor_reminder,Suhoor reminder,የሱሑር አስታዋሽ,,Settings,screenshots/am/05_settings.png,
+set_tap_change,Tap to change,ለመቀየር ይንኩ,,Settings,screenshots/am/05_settings.png,
+set_theme_dark,Dark,ጨለማ,,Settings,screenshots/am/05_settings.png,
+set_theme_light,Light,ብሩህ,,Settings,screenshots/am/05_settings.png,
+set_theme_system,System theme,የስልኩ ገጽታ,,Settings,screenshots/am/05_settings.png,
+set_theme_system_short,System,ስልክ,,Settings,screenshots/am/05_settings.png,
+set_tile_colour,Tile widget colour,የTile ዊጀት ቀለም,,Settings,screenshots/am/05_settings.png,
+set_times,Prayer times,የሶላት ሰዓቶች,,Settings,screenshots/am/05_settings.png,
+set_timetable,Monthly timetable,ወርሃዊ መርሐ ግብር,,Settings,screenshots/am/05_settings.png,
+set_timetable_value,Every prayer time this month,የዚህ ወር ሁሉም የሶላት ሰዓቶች,,Settings,screenshots/am/05_settings.png,
+set_title,Settings,ቅንብሮች,,Settings,screenshots/am/05_settings.png,
+set_to_fix,{n} to fix,{n} የሚስተካከሉ,,Settings,screenshots/am/05_settings.png,Keep exactly: {n}
+set_travel,Travel mode,የጉዞ ሁነታ,,Settings,screenshots/am/05_settings.png,
+set_travel_sub,"Notices when you arrive in a new city, without using GPS in the background",በጀርባ GPS ሳይጠቀም ወደ አዲስ ከተማ ሲደርሱ ያውቃል,,Settings,screenshots/am/05_settings.png,
+set_vibrate,Vibrate,ንዝረት,,Settings,screenshots/am/05_settings.png,
+set_when_silent,Play when phone is on silent,ስልኩ ጸጥ ቢሆንም አሰማ,,Settings,screenshots/am/05_settings.png,
+set_when_silent_sub,Otherwise you get a quiet notification,ካልሆነ ጸጥ ያለ ማሳወቂያ ይደርስዎታል,,Settings,screenshots/am/05_settings.png,
+set_widget_hint,"To add a widget: long-press your home screen, tap Widgets, then find Salaad. Every design can be resized.",ዊጀት ለመጨመር፦ የመነሻ ገጹን ተጭነው ይያዙ፣ «ዊጀቶች»ን ይንኩ፣ ከዚያ Salaadን ይፈልጉ። እያንዳንዱን ዲዛይን መጠኑን መቀየር ይችላሉ።,,Settings,screenshots/am/05_settings.png,
+shell_location_updated,Location updated to {place},ቦታ ወደ {place} ተዘምኗል,,Pop-up messages,screenshots/am/02_home.png,Keep exactly: {place}
+shell_travel,You travelled: times updated for your new location,ተጉዘዋል፦ ሰዓቶቹ ለአዲሱ ቦታዎ ተዘምነዋል,,Pop-up messages,screenshots/am/02_home.png,
+terms_alarms,Alarms and your phone,ማንቂያዎች እና ስልክዎ,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_alarms_body,"Salaad does its best to play the Athan on time, but your phone's battery saving, settings or system updates can delay or block alarms. Use the Reliability checklist to reduce this. Salaad is not responsible for a missed or late Athan.",Salaad አዛኑን በሰዓቱ ለማሰማት የተቻለውን ያደርጋል፤ ነገር ግን የስልክዎ ባትሪ ቆጣቢ፣ ቅንብሮች ወይም የሲስተም ዝማኔዎች ማንቂያዎችን ሊያዘገዩ ወይም ሊያግዱ ይችላሉ። ይህን ለመቀነስ የ«አስተማማኝነት» ዝርዝሩን ይጠቀሙ። Salaad ላመለጠ ወይም ለዘገየ አዛን ኃላፊነት አይወስድም።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_changes,Changes,ለውጦች,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_changes_body,These terms may be updated. The new version will appear here with a new date.,እነዚህ ደንቦች ሊዘምኑ ይችላሉ። አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_recordings,Recordings,ቅጂዎች,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_recordings_body,The Athan recordings belong to their owners and are used under the licences listed in Recording credits & licences.,የአዛን ቅጂዎቹ የባለቤቶቻቸው ናቸው፤ በ«የቅጂዎች ምንጭ እና ፈቃዶች» በተዘረዘሩት ፈቃዶች መሰረት ይጠቀሙባቸዋል።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_times,Prayer times,የሶላት ሰዓቶች,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_times_body,"Times are calculated astronomically and may differ from your local mosque or authority. Please check with your local mosque when in doubt, and adjust the times in Settings if needed.",ሰዓቶቹ በሥነ ፈለክ ይሰላሉ፤ ከአካባቢዎ መስጂድ ወይም ባለሥልጣን ሊለዩ ይችላሉ። ጥርጣሬ ካለዎት መስጂድዎን ይጠይቁ፤ ካስፈለገም ሰዓቶቹን ከቅንብሮች ያስተካክሉ።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_updated,Last updated: 7 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 7 2026,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_using,Using Salaad,Salaadን መጠቀም,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_using_body,Salaad is provided to help you keep track of prayer times. By using it you agree to these terms.,Salaad የሶላት ሰዓቶችን እንዲከታተሉ ለማገዝ የቀረበ ነው። ሲጠቀሙበት በእነዚህ ደንቦች ይስማማሉ።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_warranty,No warranty,ዋስትና የለም,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_warranty_body,"The app is provided ""as is"", without warranties of any kind, to the extent the law allows.",መተግበሪያው «እንዳለ»፣ ሕጉ በሚፈቅደው መጠን ምንም ዓይነት ዋስትና ሳይኖረው ይቀርባል።,,Settings > About > Terms,screenshots/am/16_about.png,
+tile_amber,Amber,አምበር,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_graphite,Graphite,ግራፋይት,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_midnight,Midnight,እኩለ ሌሊት,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_ocean,Ocean,ውቅያኖስ,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_plum,Plum,ፕለም,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_sand,Sand,አሸዋ,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+tile_sunset,Sunset,ጀምበር,,Settings > Appearance (widget colours),screenshots/am/15_appearance.png,
+time_am,AM,ጥዋት,,Time format,screenshots/am/02_home.png,Shown in capitals.
+time_ampm,{time} {ampm},{time} {ampm},,Time format,screenshots/am/02_home.png,Keep exactly: {ampm} {time}
+time_pm,PM,ከሰዓት,,Time format,screenshots/am/02_home.png,Shown in capitals.
+tt_next,Next month,ቀጣይ ወር,,Monthly timetable,screenshots/am/12_timetable.png,
+tt_prev,Previous month,ያለፈው ወር,,Monthly timetable,screenshots/am/12_timetable.png,
+tt_rise,Rise,መውጫ,,Monthly timetable,screenshots/am/12_timetable.png,
+upd_ready,A new version of Salaad is ready,አዲስ የSalaad ስሪት ዝግጁ ነው,,Several screens,,
+upd_restart,Restart,እንደገና ያስጀምሩ,,Several screens,,
+view_dial,Dial,ሰዓት,,"Home, prayer list views",screenshots/am/02_home.png,
+view_grid,Grid,ፍርግርግ,,"Home, prayer list views",screenshots/am/02_home.png,
+view_label,{name} view,የ{name} ዕይታ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {name}
+view_list,List,ዝርዝር,,"Home, prayer list views",screenshots/am/02_home.png,
+view_next_caps,NEXT,ቀጣይ,,"Home, prayer list views",screenshots/am/02_home.png,Shown in capitals.
+view_now_caps,NOW,አሁን,,"Home, prayer list views",screenshots/am/02_home.png,Shown in capitals.
+view_now_started,now · started {t},አሁን · {t} ጀመረ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {t}
+view_swipe,{name}  ·  swipe for more,{name}  ·  ለተጨማሪ ያንሸራትቱ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {name}
+view_timeline,Timeline,የጊዜ መስመር,,"Home, prayer list views",screenshots/am/02_home.png,
+native:n_ch_athan,Athan,አዛን,,Android > App info > Notifications (category names),,
+native:n_ch_athan_desc,Shown while the Athan is playing,አዛኑ ሲሰማ ይታያል,,Android > App info > Notifications (category names),,
+native:n_ch_prayer,Prayer time,የሶላት ሰዓት,,Android > App info > Notifications (category names),,
+native:n_ch_prayer_desc,Notification-only alerts at prayer time,በሶላት ሰዓት ማሳወቂያ ብቻ,,Android > App info > Notifications (category names),,
+native:n_ch_reminder,Upcoming prayer,የሚመጣ ሶላት,,Android > App info > Notifications (category names),,
+native:n_ch_reminder_desc,A heads-up a few minutes before each prayer,ከእያንዳንዱ ሶላት ጥቂት ደቂቃዎች በፊት ማስታወሻ,,Android > App info > Notifications (category names),,
+native:n_ch_status,Status,ሁኔታ,,Android > App info > Notifications (category names),,
+native:n_ch_status_desc,Silent mode and location updates,የጸጥታ ሁነታ እና የቦታ ዝማኔዎች,,Android > App info > Notifications (category names),,
+native:n_ch_next,Next prayer,ቀጣይ ሶላት,,Android > App info > Notifications (category names),,
+native:n_ch_next_desc,Your city and the time left until the next prayer. Also keeps the Athan running. You can hide it here; the Athan keeps running.,ከተማዎ እና እስከ ቀጣዩ ሶላት የቀረው ጊዜ። አዛኑም እንዲሰራ ያደርጋል። እዚህ መደበቅ ይችላሉ፤ አዛኑ መስራቱን ይቀጥላል።,,Android > App info > Notifications (category names),,
+native:n_ch_ramadan,Ramadan (Suhoor and Iftar),ረመዳን (ሱሑር እና ኢፍጣር),,Android > App info > Notifications (category names),,
+native:n_ch_ramadan_desc,"Suhoor reminder before Imsak and Iftar at Maghrib, during Ramadan.",በረመዳን፦ ከኢምሳክ በፊት የሱሑር አስታዋሽ እና በመግሪብ ኢፍጣር።,,Android > App info > Notifications (category names),,
+native:n_ch_radio,Quran Radio,የቁርኣን ሬዲዮ,,Android > App info > Notifications (category names),,
+native:n_ch_radio_desc,Playback controls while Quran Radio is streaming,የቁርኣን ሬዲዮ ሲተላለፍ የመቆጣጠሪያ ቁልፎች,,Android > App info > Notifications (category names),,
+native:n_time_for,It's time for %1$s,የ%1$s ሰዓት ደርሷል,,Notifications,,Keep exactly: %1$s
+native:n_test_passed,Test passed: the Athan works ✓,ሙከራው ተሳክቷል፦ አዛኑ ይሰራል ✓,,Notifications,,
+native:n_preview,Athan preview,የአዛን ቅድመ ዕይታ,,Notifications,,
+native:n_test_text,Prayers will sound on time. Press a volume button to stop.,ሶላቶች በሰዓታቸው ይሰማሉ። ለማቆም የድምፅ ቁልፍ ይጫኑ።,,Notifications,,
+native:n_preview_text,Tap Stop to end the preview,ቅድመ ዕይታውን ለመጨረስ «አቁም»ን ይንኩ,,Notifications,,
+native:n_stop_hint,Press a volume button to stop,ለማቆም የድምፅ ቁልፍ ይጫኑ,,Notifications,,
+native:n_stop,Stop,አቁም,,Notifications,,
+native:n_reminder_text,Prepare for prayer · time for wudu,ለሶላት ተዘጋጁ · የውዱእ ሰዓት,,Notifications,,
+native:n_suhoor_text,Imsak at %1$s · time for your pre-dawn meal,ኢምሳክ %1$s ላይ · የሱሑር ሰዓት,,Notifications,,Keep exactly: %1$s
+native:n_iftar_title,Time to break your fast,የማፍጠሪያ ሰዓት ደርሷል,,Notifications,,
+native:n_iftar_text,It's Maghrib. Iftar time.,መግሪብ ደርሷል። የኢፍጣር ሰዓት ነው።,,Notifications,,
+native:n_silent_title,Phone quieted for prayer,ስልኩ ለሶላት ጸጥ ተደርጓል,,Notifications,,
+native:n_silent_text,Ringer comes back at %1$s,የጥሪ ድምፅ %1$s ላይ ይመለሳል,,Notifications,,Keep exactly: %1$s
+native:n_left,%1$s left,%1$s ቀርቷል,,Notifications,,Keep exactly: %1$s
+native:n_athan_active,Athan is active,አዛኑ እየሰራ ነው,,Notifications,,
+native:n_to,To %1$s,እስከ %1$s,,Notifications,,Keep exactly: %1$s
+native:n_radio_connecting_to,◌ Connecting to %1$s…,◌ ከ%1$s ጋር በመገናኘት ላይ…,,Notifications,,Keep exactly: %1$s
+native:n_radio_paused_line,❚❚ %1$s · paused for the Athan,❚❚ %1$s · ለአዛን ቆሟል,,Notifications,,Keep exactly: %1$s
+native:n_radio_playing_line,▶ Now playing: %1$s · Live,▶ አሁን እየተጫወተ፦ %1$s · ቀጥታ,,Notifications,,Keep exactly: %1$s
+native:n_radio_stop,Stop radio,ሬዲዮ አቁም,,Notifications,,
+native:n_radio_connecting,Connecting…,በመገናኘት ላይ…,,Notifications,,
+native:n_radio_paused,Paused for the Athan · resumes after,ለአዛን ቆሟል · በኋላ ይቀጥላል,,Notifications,,
+native:n_radio_live,Live · Quran Radio,ቀጥታ · የቁርኣን ሬዲዮ,,Notifications,,
+native:n_loc_title,Prayer times updated,የሶላት ሰዓቶች ተዘምነዋል,,Notifications,,
+native:n_loc_text,You've travelled. Times now follow your new location.,ተጉዘዋል። ሰዓቶቹ አሁን አዲሱን ቦታዎን ይከተላሉ።,,Notifications,,
+native:n_dur_m,%1$s min,%1$s ደቂ,,Notifications,,Keep exactly: %1$s
+native:n_dur_h,%1$s hr,%1$s ሰዓት,,Notifications,,Keep exactly: %1$s
+native:n_dur_hm,%1$s hr %2$s min,%1$s ሰዓት %2$s ደቂ,,Notifications,,Keep exactly: %1$s %2$s
+native:n_hijri,%1$s AH,%1$s ሂ.,,Notifications,,Keep exactly: %1$s
+native:w_to,To %1$s,እስከ %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_next,Next: %1$s,ቀጣይ፦ %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_at,at %1$s,%1$s ላይ,,Home-screen widgets,,Keep exactly: %1$s
+native:w_tomorrow,%1$s · tmrw,%1$s · ነገ,,Home-screen widgets,,Keep exactly: %1$s
+native:w_open,Open Salaad,Salaadን ክፈት,,Home-screen widgets,,
+native:w_here,Current location,የአሁኑ ቦታ,,Home-screen widgets,,
+native:w_sun_line,Sunrise %1$s · Sunset %2$s,ፀሐይ መውጫ %1$s · መግቢያ %2$s,,Home-screen widgets,,Keep exactly: %1$s %2$s
+native:w_now,now,አሁን,,Home-screen widgets,,
+native:w_lt1,<1 min,<1 ደቂ,,Home-screen widgets,,
+native:rw_live,Live,ቀጥታ,,Quran Radio widget,,
+native:rw_connecting,Connecting…,በመገናኘት ላይ…,,Quran Radio widget,,
+native:rw_paused,Paused for the Athan,ለአዛን ቆሟል,,Quran Radio widget,,
+native:rw_offline,Offline · tap ▶ to retry,ከመስመር ውጭ · ▶ ይንኩ,,Quran Radio widget,,
+native:rw_idle,Quran Radio · 24/7,የቁርኣን ሬዲዮ · 24/7,,Quran Radio widget,,
+native:rw_stop_desc,Stop Quran Radio,የቁርኣን ሬዲዮን አቁም,,Quran Radio widget,,
+native:rw_play_desc,Play %1$s,%1$sን አጫውት,,Quran Radio widget,,Keep exactly: %1$s
+native:n_ch_news,Announcements,ዜና እና ማሳሰቢያዎች,,Android > App info > Notifications (category names),,
+native:n_ch_news_desc,"Eid, Ramadan and important app updates",ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች,,Android > App info > Notifications (category names),,
+native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,ክላሲክ፦ የዛሬ ሶላቶች ከቀጥታ ቆጠራ ጋር። ለዝርዝር ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,ሚሕራብ፦ ቀጣዩ ሶላት በወርቃማ ቅስት ውስጥ። ለሙሉ ቀን ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,ሞዛይክ፦ ሶላቶች እንደ ዘሊጅ ኮከቦች። ለዝርዝር ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ። ሰዓቱን እና የዓረብኛ ስሙን ለማየት ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,ፋኑስ፦ ያጌጠ የአምበር ፋኑስ ከቀጣዩ ሶላት እና የዕለቱ ሰዓቶች ጋር።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,ሰማያዊ፦ ከዋክብት ያሉበት የሌሊት ሰማይ ከሚያበራ ጨረቃ እና ቆጠራ ጋር።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",መስመር፦ በግድግዳ ምስልዎ ላይ የሚንሳፈፍ ቀላል ግልጽ ጽሑፍ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,ካፕሱል፦ ቀጣዩ ሶላት እና ቆጠራ ያለው ጸጥ ያለ ቅርጽ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",ምህዋር፦ ክብ የ24 ሰዓት መደወያ። ሶላቶች በቀለበቱ ላይ ነጥቦች ናቸው፤ ሶላቱ ሲቀርብ ቅስቱ ይሞላል።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,ሸምሳ፦ ባለ ስምንት ጫፍ ኮከብ ከቆጠራ ጋር። የዕለቱን ሰዓቶች ለማየት ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,ቀን መቁጠሪያ፦ የዛሬ የሂጅራ ቀን እና ቀጣይ ሶላት ያለበት ገጽ። ለሙሉ መርሐ ግብር ያርዝሙት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.",ሂላል፦ የዛሬ ማታን የሂጅራ ቀን የምትከተል ጨረቃ ከቆጠራ ጋር። ለሂጅራ ቀን ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.",አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",የማር እንጀራ፦ ባለ ስድስት ጎኖች። አንዱ ከቆጠራ ጋር፣ ሲሰፋ የስድስት ሶላቶች ረድፍ፣ ሲተልቅ የማር እንጀራ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",የቁርኣን ሬዲዮ፦ የቀጥታ ቂርኣት፣ 24/7። ከመነሻ ገጹ ያጫውቱ፣ ያቁሙ እና ቃሪእ ይቀይሩ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_daily_desc,"A verse and a dua for today, offline",የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት,,Widget picker (long-press the home screen > Widgets),,
+native:n_reminder_title#one,%2$s in %1$s minute,%2$s በ%1$s ደቂቃ ውስጥ,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
+native:n_reminder_title#other,%2$s in %1$s minutes,%2$s በ%1$s ደቂቃ ውስጥ,,Notifications,,"Keep exactly: %1$s %2$s Number form ""other""."
+native:n_suhoor_title#one,Suhoor ends in %1$s minute,ሱሑር በ%1$s ደቂቃ ውስጥ ያበቃል,,Notifications,,"Keep exactly: %1$s Number form ""one""."
+native:n_suhoor_title#other,Suhoor ends in %1$s minutes,ሱሑር በ%1$s ደቂቃ ውስጥ ያበቃል,,Notifications,,"Keep exactly: %1$s Number form ""other""."

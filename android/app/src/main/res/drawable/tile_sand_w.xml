@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wide Tile (sand): rim only; the countdown face is a separate drawable. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#FFF1E6D0" android:endColor="#FFC9B48C" />
+            <corners android:radius="46dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="270" android:startColor="#26FFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.45" android:endColor="#00FFFFFF" />
+            <corners android:radius="46dp" />
+        </shape>
+    </item>
+</layer-list>

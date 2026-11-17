@@ -1,0 +1,642 @@
+﻿key,english,translation,correction,where it appears,screenshot,notes
+about_credits,Recording credits & licences,التسجيلات وتراخيصها,,Settings > About,screenshots/ar/16_about.png,
+about_how,How times are calculated,كيف تُحسب الأوقات,,Settings > About,screenshots/ar/16_about.png,
+about_how_body,Times use the standard astronomical method with the calculation method you choose in Prayer times. Your local mosque may differ by a few minutes; you can adjust each prayer there.,تُحسب الأوقات بالطريقة الفلكية المعتمدة مع طريقة الحساب التي تختارها في «أوقات الصلاة». قد يختلف مسجدك ببضع دقائق، ويمكنك ضبط كل صلاة من هناك.,,Settings > About,screenshots/ar/16_about.png,
+about_oss,Open-source licences,تراخيص المصادر المفتوحة,,Settings > About,screenshots/ar/16_about.png,
+about_privacy,Privacy policy,سياسة الخصوصية,,Settings > About,screenshots/ar/16_about.png,
+about_private,Private and offline,خصوصية ودون إنترنت,,Settings > About,screenshots/ar/16_about.png,
+about_private_body,"Every time is worked out on your phone. There is no account and no ads, and prayer times, the Athan and the Qibla work without internet. Quran Radio, crash reports, usage statistics and announcements use the internet; you can turn the last three off in Settings → Privacy & data.",كل الأوقات تُحسب على هاتفك. لا حساب ولا إعلانات، وأوقات الصلاة والأذان والقبلة تعمل دون إنترنت. تستخدم الإنترنتَ إذاعةُ القرآن وتقاريرُ الأعطال وإحصاءاتُ الاستخدام والأخبار، ويمكنك إيقاف الثلاثة الأخيرة من «الخصوصية والبيانات» في الإعدادات.,,Settings > About,screenshots/ar/16_about.png,
+about_rate,Rate Salaad,قيّم Salaad,,Settings > About,screenshots/ar/16_about.png,
+about_rate_sub,On Google Play,على Google Play,,Settings > About,screenshots/ar/16_about.png,
+about_tagline,Prayer times and the call to prayer,أوقات الصلاة والأذان,,Settings > About,screenshots/ar/16_about.png,
+about_terms,Terms of use,شروط الاستخدام,,Settings > About,screenshots/ar/16_about.png,
+about_version,Version,الإصدار,,Settings > About,screenshots/ar/16_about.png,
+about_version_n,Version {v},الإصدار {v},,Settings > About,screenshots/ar/16_about.png,Keep exactly: {v}
+about_what,What it does,ماذا يفعل التطبيق,,Settings > About,screenshots/ar/16_about.png,
+about_what_body,"Salaad shows the five daily prayer times for where you are, plays the Athan on time, points you to the Qibla, and can quiet your phone during prayer.",يعرض Salaad أوقات الصلوات الخمس حيث أنت، ويرفع الأذان في وقته، ويدلّك على القبلة، ويمكنه إسكات هاتفك أثناء الصلاة.,,Settings > About,screenshots/ar/16_about.png,
+athan_apply_all,Apply to all,تطبيق على الكل,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_count_hint,The Athan plays for {n} of 5 prayers. Choose the sound for each one below.,"{n, plural, zero{لا يُرفع الأذان لأي صلاة.} one{يُرفع الأذان لصلاة واحدة من 5.} two{يُرفع الأذان لصلاتين من 5.} few{يُرفع الأذان لـ # صلوات من 5.} other{يُرفع الأذان لـ # صلوات من 5.}} اختر الصوت لكل صلاة بالأسفل.",,Settings > Athan,screenshots/ar/06_athan.png,Keep exactly: {n}
+athan_default,Default,الافتراضي,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_fade,Fade in,بداية هادئة,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_fade_sub,Starts softly and rises to your volume (about 3 seconds for a short Athan),يبدأ بصوت خافت ثم يرتفع إلى مستواك (نحو 3 ثوانٍ في الأذان القصير),,Settings > Athan,screenshots/ar/06_athan.png,
+athan_fajr_adhan,Fajr adhan,أذان الفجر,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_fajr_version,Fajr version,نسخة الفجر,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_for_all,{name} for every prayer,{name} لكل الصلوات,,Settings > Athan,screenshots/ar/06_athan.png,Keep exactly: {name}
+athan_for_prayer,{prayer} Athan,أذان {prayer},,Settings > Athan,screenshots/ar/06_athan.png,Keep exactly: {prayer}
+athan_full,Full,كامل,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_full_athan,Full Athan,أذان كامل,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_listening,Listening: {name},تستمع الآن: {name},,Settings > Athan,screenshots/ar/06_athan.png,Keep exactly: {name}
+athan_next_when,Next prayer · {when},الصلاة القادمة · {when},,Settings > Athan,screenshots/ar/06_athan.png,Keep exactly: {when}
+athan_none_hint,No prayer plays the Athan yet. Pick Athan on a card below.,لا يُرفع الأذان لأي صلاة بعد. اختر «أذان» في إحدى البطاقات بالأسفل.,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_passed,Passed today,مضت اليوم,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_preview_failed,Couldn't play the preview,تعذّر تشغيل المعاينة,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_shia,(Shia adhan),(أذان شيعي),,Settings > Athan,screenshots/ar/06_athan.png,
+athan_short,Short,قصير,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_short_hint,"Only the first two takbeers, about 10 to 25 seconds.",التكبيرتان الأوليان فقط، من 10 إلى 25 ثانية تقريبًا.,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_turkish,Turkish adhan,أذان تركي,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_unnamed,Unnamed muezzin,مؤذن غير مسمّى,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_unnamed_paren,(muezzin not named),(المؤذن غير مسمّى),,Settings > Athan,screenshots/ar/06_athan.png,
+athan_volume,Athan volume,مستوى صوت الأذان,,Settings > Athan,screenshots/ar/06_athan.png,
+athan_volume_hint,On top of your phone's alarm volume.,يُطبَّق فوق مستوى صوت المنبّه في هاتفك.,,Settings > Athan,screenshots/ar/06_athan.png,
+common_back,Back,رجوع,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_copied,Copied,تم النسخ,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_copy,Copy,نسخ,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_done,Done,تم,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_in_hm,in {h} h {m} min,بعد {h} س و{m} د,,Buttons and words used on many screens,screenshots/ar/05_settings.png,Keep exactly: {h} {m}
+common_in_m,in {m} min,بعد {m} د,,Buttons and words used on many screens,screenshots/ar/05_settings.png,Keep exactly: {m}
+common_listen,Listen,استماع,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_min,{n} min,{n} د,,Buttons and words used on many screens,screenshots/ar/05_settings.png,Keep exactly: {n}
+common_minutes,"{n, plural, one{# minute} other{# minutes}}","{n, plural, zero{# دقيقة} one{دقيقة واحدة} two{دقيقتان} few{# دقائق} many{# دقيقة} other{# دقيقة}}",,Buttons and words used on many screens,screenshots/ar/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+common_off,Off,إيقاف,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_on,On,تشغيل,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_seconds_short,{n} s,{n} ث,,Buttons and words used on many screens,screenshots/ar/05_settings.png,Keep exactly: {n}
+common_share,Share,مشاركة,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_stop,Stop,إيقاف,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+common_today,Today,اليوم,,Buttons and words used on many screens,screenshots/ar/05_settings.png,
+compass_0,N,ش,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_1,NE,ش ق,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_2,E,ق,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_3,SE,ج ق,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_4,S,ج,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_5,SW,ج غ,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_6,W,غ,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+compass_7,NW,ش غ,,Qibla compass and Home shortcut,screenshots/ar/04_qibla.png,Shown in capitals.
+credits_athan_title,Athan recordings,تسجيلات الأذان,,Settings > About > Credits,screenshots/ar/16_about.png,
+credits_count,"{n, plural, one{# recording.} other{# recordings.}}","{n, plural, zero{لا تسجيلات.} one{تسجيل واحد.} two{تسجيلان.} few{# تسجيلات.} many{# تسجيلًا.} other{# تسجيل.}}",,Settings > About > Credits,screenshots/ar/16_about.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+credits_licence,Licence: {licence},الترخيص: {licence},,Settings > About > Credits,screenshots/ar/16_about.png,Keep exactly: {licence}
+credits_meanings,"Meanings from QuranEnc.com, used exactly as published and kept up to date: {list}",المعاني من QuranEnc.com، كما نُشرت تمامًا وتُحدَّث باستمرار: {list},,Settings > About > Credits,screenshots/ar/16_about.png,Keep exactly: {list}
+credits_quran,"Qur'an text: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Used exactly as published.",نص القرآن: نص تنزيل (الرسم العثماني)، tanzil.net، رخصة المشاع الإبداعي نسب المصنف 3.0. يُستخدم كما نُشر تمامًا.,,Settings > About > Credits,screenshots/ar/16_about.png,
+credits_quran_title,Qur'an text and meanings,نص القرآن ومعانيه,,Settings > About > Credits,screenshots/ar/16_about.png,
+credits_radio,"Quran Radio: live streams from MP3Quran.net (mp3quran.net), a free Quran audio library. Recitations belong to their reciters and MP3Quran.net.",إذاعة القرآن: بث مباشر من MP3Quran.net (mp3quran.net)، مكتبة صوتية مجانية للقرآن. التلاوات ملك لقرّائها ولموقع MP3Quran.net.,,Settings > About > Credits,screenshots/ar/16_about.png,
+credits_shorts,The {n} short (takbeer) versions are clipped from these and share their licences.,النسخ القصيرة ({n}) للتكبير مقتطعة من هذه التسجيلات ولها التراخيص نفسها.,,Settings > About > Credits,screenshots/ar/16_about.png,Keep exactly: {n}
+daily_ayah,AYAH OF THE DAY,آية اليوم,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Shown in capitals.
+daily_ayah_label,AYAH,آية,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Shown in capitals.
+daily_dua,DUA OF THE DAY,دعاء اليوم,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Shown in capitals.
+daily_dua_label,DUA,دعاء,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Shown in capitals.
+daily_less,Show less,عرض أقل,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_more,Show more,عرض المزيد,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_removed,Removed from saved,أُزيلت من المحفوظات,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_save,Save,حفظ,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_saved,Saved,تم الحفظ,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_saved_count,"{n, plural, =0{None yet} one{# saved} other{# saved}}","{n, plural, =0{لا شيء بعد} zero{لا شيء} one{محفوظة واحدة} two{محفوظتان} few{# محفوظات} many{# محفوظة} other{# محفوظة}}",,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+daily_saved_empty,Nothing saved yet. Tap the bookmark on a card to keep it here.,لم تحفظ شيئًا بعد. اضغط علامة الحفظ على البطاقة لتظهر هنا.,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_saved_title,Saved verses,الآيات المحفوظة,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_share_image,Share as image,مشاركة كصورة,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_source_meaning,Meaning: QuranEnc.com · {translator},المعنى: QuranEnc.com · {translator},,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Keep exactly: {translator}
+daily_source_text,Qur'an text: Tanzil.net,نص القرآن: Tanzil.net,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+daily_surah_ref,{surah} {ref},سورة {surah} {ref},,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,Keep exactly: {ref} {surah}
+daily_unsave,Remove from saved,إزالة من المحفوظات,,"Home, Ayah and Dua cards",screenshots/ar/03_home_ayah_dua.png,
+date_month_year,{month} {year},{month} {year},,Date format,screenshots/ar/02_home.png,Keep exactly: {month} {year}
+date_short_full,"{weekday}, {day} {month} {year}",{weekday}، {day} {month} {year},,Date format,screenshots/ar/02_home.png,Keep exactly: {day} {month} {weekday} {year}
+date_weekday_day_month,"{weekday}, {day} {month}",{weekday}، {day} {month},,Date format,screenshots/ar/02_home.png,Keep exactly: {day} {month} {weekday}
+day_1,Monday,الاثنين,,Dates (everywhere),screenshots/ar/02_home.png,
+day_2,Tuesday,الثلاثاء,,Dates (everywhere),screenshots/ar/02_home.png,
+day_3,Wednesday,الأربعاء,,Dates (everywhere),screenshots/ar/02_home.png,
+day_4,Thursday,الخميس,,Dates (everywhere),screenshots/ar/02_home.png,
+day_5,Friday,الجمعة,,Dates (everywhere),screenshots/ar/02_home.png,
+day_6,Saturday,السبت,,Dates (everywhere),screenshots/ar/02_home.png,
+day_7,Sunday,الأحد,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_1,Mon,الاثنين,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_2,Tue,الثلاثاء,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_3,Wed,الأربعاء,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_4,Thu,الخميس,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_5,Fri,الجمعة,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_6,Sat,السبت,,Dates (everywhere),screenshots/ar/02_home.png,
+day_short_7,Sun,الأحد,,Dates (everywhere),screenshots/ar/02_home.png,
+dur_h,{h} h,{h} س,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {h}
+dur_hm,{h} h {m} min,{h} س {m} د,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {h} {m}
+dur_m,{m} min,{m} د,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {m}
+greet_afternoon,Good afternoon,مساء الخير,,"Home, greeting",screenshots/ar/02_home.png,
+greet_dawn,Blessed dawn,فجرٌ مبارك,,"Home, greeting",screenshots/ar/02_home.png,
+greet_evening,Good evening,مساء الخير,,"Home, greeting",screenshots/ar/02_home.png,
+greet_night,Peaceful night,ليلة هادئة,,"Home, greeting",screenshots/ar/02_home.png,
+hero_at,at {time},الساعة {time},,"Home, top",screenshots/ar/02_home.png,Keep exactly: {time}
+hero_duha,Duha time,وقت الضحى,,"Home, top",screenshots/ar/02_home.png,
+hero_next_tomorrow,{prayer} · tomorrow,{prayer} · غدًا,,"Home, top",screenshots/ar/02_home.png,Keep exactly: {prayer}
+hero_now,now {prayer},الآن {prayer},,"Home, top",screenshots/ar/02_home.png,Keep exactly: {prayer}
+hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {day} {month}
+hijri_full,{day} {month} {year} AH,{day} {month} {year} هـ,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {day} {month} {year}
+hijri_m1,Muharram,محرم,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m10,Shawwal,شوال,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m11,Dhu al-Qi'dah,ذو القعدة,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m12,Dhu al-Hijjah,ذو الحجة,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m2,Safar,صفر,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m3,Rabi' al-Awwal,ربيع الأول,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m4,Rabi' al-Thani,ربيع الآخر,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m5,Jumada al-Ula,جمادى الأولى,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m6,Jumada al-Akhirah,جمادى الآخرة,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m7,Rajab,رجب,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m8,Sha'ban,شعبان,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_m9,Ramadan,رمضان,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
+hijri_year,{year} AH,{year} هـ,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {year}
+home_athans,Athans,الأذان,,Home,screenshots/ar/02_home.png,
+home_auto_silent,Auto-silent,إسكات تلقائي,,Home,screenshots/ar/02_home.png,
+home_choose_muezzin,Choose a muezzin,اختر مؤذنًا,,Home,screenshots/ar/02_home.png,
+home_done,Done,انتهت,,Home,screenshots/ar/02_home.png,
+home_fasting_today,Fasting today,صيام اليوم,,Home,screenshots/ar/02_home.png,
+home_makkah_hint,Times shown are for Makkah until you choose a location. Salaad works fully offline once set.,الأوقات المعروضة لمكة حتى تختار موقعك. بعد ذلك يعمل Salaad دون إنترنت تمامًا.,,Home,screenshots/ar/02_home.png,
+home_mode_notify,{prayer}: notification,{prayer}: إشعار,,Home,screenshots/ar/02_home.png,Keep exactly: {prayer}
+home_mode_off,{prayer}: off,{prayer}: متوقف,,Home,screenshots/ar/02_home.png,Keep exactly: {prayer}
+home_month,Month,الشهر,,Home,screenshots/ar/02_home.png,
+home_month_timetable,{month} timetable,جدول {month},,Home,screenshots/ar/02_home.png,Keep exactly: {month}
+home_next_in,{prayer} in,باقٍ على {prayer},,Home,screenshots/ar/02_home.png,Keep exactly: {prayer}
+home_next_tomorrow_in,{prayer} tomorrow in,باقٍ على {prayer} (غدًا),,Home,screenshots/ar/02_home.png,Keep exactly: {prayer}
+home_ramadan_day,Ramadan · Day {n},رمضان · اليوم {n},,Home,screenshots/ar/02_home.png,Keep exactly: {n}
+home_silent,Silent,إسكات,,Home,screenshots/ar/02_home.png,
+home_silent_off_toast,Auto-silent off,أُوقف الإسكات التلقائي,,Home,screenshots/ar/02_home.png,
+home_silent_on_toast,Your phone will go quiet during prayers,سيصمت هاتفك أثناء الصلوات,,Home,screenshots/ar/02_home.png,
+home_suhoor_ends,Suhoor ends,ينتهي السحور,,Home,screenshots/ar/02_home.png,
+home_today_caps,TODAY,اليوم,,Home,screenshots/ar/02_home.png,Shown in capitals.
+home_use_location,Use my location,استخدم موقعي,,Home,screenshots/ar/02_home.png,
+lang_pick_sub,You can change it any time in Settings.,يمكنك تغييرها في أي وقت من الإعدادات.,,Language picker (first start) and Settings > Language,screenshots/ar/../all/00_language_picker.png,
+lang_pick_title,Choose your language,اختر لغتك,,Language picker (first start) and Settings > Language,screenshots/ar/../all/00_language_picker.png,
+lang_welcome,"Welcome! Prayer times, the Athan and the Qibla.",أهلًا بك! أوقات الصلاة والأذان والقبلة.,,Language picker (first start) and Settings > Language,screenshots/ar/../all/00_language_picker.png,
+list_alert,Alert: {mode},التنبيه: {mode},,"Home, prayer list",screenshots/ar/02_home.png,Keep exactly: {mode}
+loc_blocked,"Location is blocked. Allow it in app settings, or choose a city",الموقع محظور. اسمح به من إعدادات التطبيق، أو اختر مدينة,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_choose_city,Choose your city to get accurate prayer times,اختر مدينتك لتحصل على أوقات دقيقة,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_finding,Finding your location…,جارٍ تحديد موقعك…,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_no_fix,Couldn't find your location. Pick your city instead,تعذّر تحديد موقعك. اختر مدينتك بدلًا من ذلك,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_search,Search city or country,ابحث عن مدينة أو دولة,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_services_off,"Turn on location, or choose a city",شغّل خدمة الموقع، أو اختر مدينة,,Choose location sheet,screenshots/ar/05_settings.png,
+loc_set,Location set: {place},تم تحديد الموقع: {place},,Choose location sheet,screenshots/ar/05_settings.png,Keep exactly: {place}
+loc_use_current,Use my current location,استخدم موقعي الحالي,,Choose location sheet,screenshots/ar/05_settings.png,
+method_dubai,Dubai (UAE),دبي (الإمارات),,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_dubai_region,United Arab Emirates,الإمارات العربية المتحدة,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_egyptian,Egyptian General Authority,الهيئة المصرية العامة للمساحة,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_egyptian_region,"Africa, Syria, Lebanon, Malaysia",أفريقيا، سوريا، لبنان، ماليزيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_france,UOIF (France),اتحاد المنظمات الإسلامية (فرنسا),,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_france_region,France,فرنسا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_gulf,Gulf Region,منطقة الخليج,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_gulf_region,"Bahrain, Oman",البحرين، عُمان,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_isna,ISNA (North America),الجمعية الإسلامية لأمريكا الشمالية,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_isna_region,"USA, Canada",الولايات المتحدة، كندا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_jafari,Shia Ithna Ashari (Qum),الشيعة الاثنا عشرية (قم),,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_jafari_region,Shia communities,المجتمعات الشيعية,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_karachi,"University of Islamic Sciences, Karachi",جامعة العلوم الإسلامية، كراتشي,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_karachi_region,"Pakistan, Bangladesh, India, Afghanistan",باكستان، بنغلاديش، الهند، أفغانستان,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_kuwait,Kuwait,الكويت,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_kuwait_region,Kuwait,الكويت,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_muslimWorldLeague,Muslim World League,رابطة العالم الإسلامي,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_muslimWorldLeague_region,"Europe, Far East, parts of the Americas, East Africa",أوروبا، الشرق الأقصى، أجزاء من الأمريكتين، شرق أفريقيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_qatar,Qatar,قطر,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_qatar_region,Qatar,قطر,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_russia,Spiritual Administration of Russia,الإدارة الدينية لمسلمي روسيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_russia_region,Russia,روسيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_singapore,MUIS Singapore,المجلس الإسلامي (سنغافورة),,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_singapore_region,"Singapore, Malaysia, Indonesia",سنغافورة، ماليزيا، إندونيسيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_tehran,"Institute of Geophysics, Tehran",معهد الجيوفيزياء، طهران,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_tehran_region,Iran,إيران,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_turkey,Diyanet (Turkey),رئاسة الشؤون الدينية (تركيا),,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_turkey_region,Turkey,تركيا,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_ummAlQura,"Umm al-Qura, Makkah",أم القرى، مكة,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+method_ummAlQura_region,Saudi Arabia,السعودية,,Settings > Prayer times > Calculation method,screenshots/ar/07_prayer_times.png,
+mode_athan,Athan,أذان,,Settings > Athan (alert type),screenshots/ar/06_athan.png,
+mode_notify,Notification,إشعار,,Settings > Athan (alert type),screenshots/ar/06_athan.png,
+mode_notify_short,Notify,إشعار,,Settings > Athan (alert type),screenshots/ar/06_athan.png,
+month_1,January,يناير,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_10,October,أكتوبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_11,November,نوفمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_12,December,ديسمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_2,February,فبراير,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_3,March,مارس,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_4,April,أبريل,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_5,May,مايو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_6,June,يونيو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_7,July,يوليو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_8,August,أغسطس,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_9,September,سبتمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_1,Jan,يناير,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_10,Oct,أكتوبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_11,Nov,نوفمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_12,Dec,ديسمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_2,Feb,فبراير,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_3,Mar,مارس,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_4,Apr,أبريل,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_5,May,مايو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_6,Jun,يونيو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_7,Jul,يوليو,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_8,Aug,أغسطس,,Dates (everywhere),screenshots/ar/12_timetable.png,
+month_short_9,Sep,سبتمبر,,Dates (everywhere),screenshots/ar/12_timetable.png,
+nav_qibla,Qibla,القبلة,,Bottom bar,screenshots/ar/02_home.png,
+nav_settings,Settings,الإعدادات,,Bottom bar,screenshots/ar/02_home.png,
+nav_today,Today,اليوم,,Bottom bar,screenshots/ar/02_home.png,
+next_prayer,Next prayer,الصلاة القادمة,,"Home, next prayer",screenshots/ar/02_home.png,
+next_prayer_tomorrow,Next prayer · tomorrow,الصلاة القادمة · غدًا,,"Home, next prayer",screenshots/ar/02_home.png,
+onb_alarms,Reliable alarms,منبّهات موثوقة,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_alarms_sub,"Lets the Athan sound on time, even when your phone is saving battery.",ليُرفع الأذان في وقته حتى عندما يوفّر هاتفك البطارية.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_allow,Allow,سماح,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_almost,Almost ready,أوشكنا,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_almost_body,Three quick steps so the Athan is accurate and always on time.,ثلاث خطوات سريعة ليكون الأذان دقيقًا وفي وقته دائمًا.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_change,Change,تغيير,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_choose_city,Choose city,اختر مدينة,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_continue_makkah,Continue with Makkah,المتابعة بمكة,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_finding,Finding you…,جارٍ تحديد موقعك…,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_loc_denied,Location permission was declined. Choose your city instead.,رُفض إذن الموقع. اختر مدينتك بدلًا من ذلك.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_loc_nofix,Couldn't find your location. Choose your city instead.,تعذّر تحديد موقعك. اختر مدينتك بدلًا من ذلك.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_loc_off,"Location is off. Turn it on, or choose your city.",خدمة الموقع متوقفة. شغّلها أو اختر مدينتك.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_loc_why,Needed to work out prayer times. It stays on this phone.,نحتاجه لحساب أوقات الصلاة، ويبقى على هذا الهاتف.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_next,Next,التالي,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_notif,Athan notifications,إشعارات الأذان,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_notif_sub,Shows the Athan and a Stop button at prayer time.,يظهر الأذان وزر الإيقاف وقت الصلاة.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_ontime,"Every prayer, on time",كل صلاة في وقتها,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_ontime_body,"The Athan plays to the minute, even after a restart. Choose a full Athan or just the takbeer, and press a volume button to stop it.",يُرفع الأذان في دقيقته حتى بعد إعادة تشغيل الهاتف. اختر أذانًا كاملًا أو التكبير فقط، واضغط زر الصوت لإيقافه.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_qibla,Find the Qibla,اتجاه القبلة,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_qibla_body,"A steady compass that works upright or flat, and vibrates gently when you face the Kaaba.",بوصلة ثابتة تعمل والهاتف قائم أو مسطّح، وتهتز برفق عندما تتجه نحو الكعبة.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_recommended,Recommended,موصى به,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_review,Review,مراجعة,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_salam,Assalamu alaikum,السلام عليكم,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_setup,Set up,إعداد,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_skip,Skip,تخطٍّ,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_start,Get started,ابدأ,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_use_gps,Use GPS,استخدم GPS,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_welcome_body,"Prayer times, the Athan and the Qibla.
+Accurate, private and fully offline.","أوقات الصلاة والأذان والقبلة.
+دقيق وخاص ويعمل دون إنترنت.",,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_widgets,Home-screen widgets,أدوات الشاشة الرئيسية,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_widgets_body,"Many designs, from simple to richly decorated. Resize them and they adapt.",تصاميم كثيرة، من البسيط إلى المزخرف. غيّر حجمها وستتكيّف.,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+onb_your_location,Your location,موقعك,,Onboarding (first start),screenshots/ar/01_onboarding.png,
+prayer_asr,Asr,العصر,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+prayer_dhuhr,Dhuhr,الظهر,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+prayer_fajr,Fajr,الفجر,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+prayer_isha,Isha,العشاء,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+prayer_maghrib,Maghrib,المغرب,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+prayer_sunrise,Sunrise,الشروق,,Prayer names (everywhere),screenshots/ar/02_home.png,Standard Arabic prayer name.
+privacy_changes,Changes,التغييرات,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_changes_body,"If this policy changes, the new version will appear here with a new date.",إذا تغيّرت هذه السياسة فستظهر النسخة الجديدة هنا بتاريخ جديد.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_data,Your data on this phone,بياناتك على هذا الهاتف,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_data_body,"Your settings, including your location, are saved only on this phone. They are not copied to any cloud backup. When you move to a new phone with a cable or Wi-Fi transfer, Android can bring them along. Uninstalling the app or clearing its data removes them completely.",تُحفظ إعداداتك، ومنها موقعك، على هذا الهاتف فقط، ولا تُنسخ إلى أي نسخة احتياطية سحابية. عند الانتقال إلى هاتف جديد بالكابل أو عبر Wi-Fi قد ينقلها أندرويد معك. حذف التطبيق أو مسح بياناته يزيلها تمامًا.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_firebase,"Crash reports, statistics and announcements",تقارير الأعطال والإحصاءات والأخبار,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_firebase_body,"Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data, and all three are on until you turn them off.
+Crash reports (Firebase Crashlytics): when the app crashes, a report is sent with what went wrong, the phone model, the Android and app version, free memory and storage, and a random installation ID. Reports are kept for 90 days.
+Usage statistics (Google Analytics for Firebase): which screens are opened and which features are used (for example, changing an Athan setting or playing Quran Radio), the app version, phone model, language and a random app ID. Google works out your country or region from your internet connection. The advertising ID is not collected, and the data is not used for ads. Statistics are kept for 2 months.
+Announcements (Firebase Cloud Messaging): Google gives the app a random token so that messages can reach you. You receive messages for everyone, for app updates and for your language.
+Salaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy.","يستخدم Salaad خدمة Google Firebase لثلاثة أمور. لكلٍّ منها مفتاح خاص في «الخصوصية والبيانات» ضمن الإعدادات، وكلها مفعّلة حتى توقفها.
+تقارير الأعطال (Firebase Crashlytics): عند تعطّل التطبيق يُرسَل تقرير فيه ما الذي حدث، وطراز الهاتف، وإصدار Android والتطبيق، والذاكرة والمساحة المتاحة، ومعرّف تثبيت عشوائي. تُحفظ التقارير 90 يومًا.
+إحصاءات الاستخدام (Google Analytics for Firebase): الشاشات التي تُفتح والميزات التي تُستخدم (مثل تغيير إعداد الأذان أو تشغيل إذاعة القرآن)، وإصدار التطبيق، وطراز الهاتف، واللغة، ومعرّف تطبيق عشوائي. تستنتج Google بلدك أو منطقتك من اتصالك بالإنترنت. لا يُجمع المعرّف الإعلاني، ولا تُستخدم البيانات للإعلانات. تُحفظ الإحصاءات شهرين.
+الأخبار والتنبيهات (Firebase Cloud Messaging): تعطي Google التطبيق رمزًا عشوائيًا لتصلك الرسائل. تصلك الرسائل الموجّهة للجميع، ورسائل تحديثات التطبيق، ورسائل لغتك.
+لا يرسل Salaad أبدًا اسمك أو موقعك الدقيق أو أوقات صلاتك أو إعداداتك. تعالج Google هذه البيانات لصالح المطوّر وفق شروط Firebase؛ راجع firebase.google.com/support/privacy.",,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_links,Links to other websites,روابط لمواقع أخرى,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_links_body,"Some help links (for example, battery guides for your phone brand) open in your browser. Those websites have their own privacy policies.",بعض روابط المساعدة (مثل أدلة البطارية لنوع هاتفك) تُفتح في المتصفح، ولتلك المواقع سياسات خصوصية خاصة بها.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_location,Location,الموقع,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_location_body,Your approximate location is used only to work out prayer times and the Qibla direction. It is stored on your phone and never sent anywhere. You can choose a city instead of sharing your location.,يُستخدم موقعك التقريبي فقط لحساب أوقات الصلاة واتجاه القبلة. يُحفظ على هاتفك ولا يُرسل إلى أي مكان. يمكنك اختيار مدينة بدلًا من مشاركة موقعك.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_permissions,Permissions,الأذونات,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_permissions_body,"Notifications: to show the Athan and its Stop button.
+Alarms & reminders: to play the Athan at the exact minute.
+Battery: so the phone does not delay the Athan while saving power.
+Do Not Disturb access (optional): to silence the phone during prayer.
+Location (optional): to find your prayer times automatically.
+Internet: for Quran Radio while it plays, and for crash reports, usage statistics and announcements when they are on.","الإشعارات: لإظهار الأذان وزر إيقافه.
+المنبّهات والتذكيرات: لرفع الأذان في دقيقته بالضبط.
+البطارية: كي لا يؤخر الهاتف الأذان أثناء توفير الطاقة.
+الوصول إلى «عدم الإزعاج» (اختياري): لإسكات الهاتف أثناء الصلاة.
+الموقع (اختياري): لمعرفة أوقات صلاتك تلقائيًا.
+الإنترنت: لإذاعة القرآن أثناء التشغيل، ولتقارير الأعطال وإحصاءات الاستخدام والأخبار عندما تكون مفعّلة.",,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_play,Updates and ratings,التحديثات والتقييمات,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_play_body,"Salaad asks the Google Play Store app on your phone whether a newer version is available. From time to time it may also show Google Play's rating window. Google Play handles both. Salaad sends no personal data and never sees your rating. A rating or review you leave goes to Google, under Google's privacy policy.",يسأل Salaad تطبيق متجر Google Play على هاتفك عن توفر إصدار أحدث. وقد يعرض أحيانًا نافذة التقييم الخاصة بـ Google Play. يتولى Google Play الأمرين. لا يرسل Salaad أي بيانات شخصية ولا يرى تقييمك أبدًا. أي تقييم أو مراجعة تتركها تذهب إلى Google وفق سياسة خصوصية Google.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_radio,Quran Radio,إذاعة القرآن,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_radio_body,"Quran Radio is optional and only connects when you press play. It streams live audio from MP3Quran.net (qurango.net). Like any website, their servers see your IP address while you listen. Salaad sends them nothing else: no name, no location, no identifiers. See MP3Quran.net for their privacy policy.",إذاعة القرآن اختيارية، ولا تتصل إلا عند الضغط على تشغيل. تبث الصوت مباشرة من MP3Quran.net (qurango.net). وكأي موقع، ترى خوادمهم عنوان IP الخاص بك أثناء الاستماع. لا يرسل Salaad إليهم أي شيء آخر: لا اسم ولا موقع ولا معرّفات. راجع MP3Quran.net لسياسة خصوصيتهم.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_short,In short,باختصار,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_short_body,"Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, it sends crash reports and usage statistics to Google Firebase, and it can receive announcements. You can turn each of these off in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline.",لا حساب في Salaad ولا إعلانات، ولا يرسل أبدًا اسمك أو موقعك أو إعدادات صلاتك. لإصلاح الأخطاء وتحسين التطبيق يرسل تقارير الأعطال وإحصاءات الاستخدام إلى Google Firebase، ويمكنه استقبال الأخبار والتنبيهات. يمكنك إيقاف كلٍّ منها من «الخصوصية والبيانات» في الإعدادات. أوقات الصلاة والأذان والأدوات والقبلة تعمل دون إنترنت تمامًا.,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+privacy_updated,Last updated: 16 November 2026,آخر تحديث: 16 نوفمبر 2026,,Settings > About > Privacy policy,screenshots/ar/16_about.png,
+qibla_calibrate,Move your phone in a figure-8 to calibrate,حرّك هاتفك على شكل الرقم 8 للمعايرة,,Qibla,screenshots/ar/04_qibla.png,
+qibla_direction,Direction,الاتجاه,,Qibla,screenshots/ar/04_qibla.png,
+qibla_distance,Distance to Makkah,المسافة إلى مكة,,Qibla,screenshots/ar/04_qibla.png,
+qibla_facing,Facing the Qibla,أنت تتجه إلى القبلة,,Qibla,screenshots/ar/04_qibla.png,
+qibla_hold_flat,Hold flat,أمسكه مسطّحًا,,Qibla,screenshots/ar/04_qibla.png,
+qibla_hold_flat_hint,"Hold your phone flat, away from magnets and metal.",أمسك هاتفك مسطّحًا، بعيدًا عن المغناطيس والمعادن.,,Qibla,screenshots/ar/04_qibla.png,
+qibla_km,{km} km,{km} كم,,Qibla,screenshots/ar/04_qibla.png,Keep exactly: {km}
+qibla_magnet,"Magnet or metal nearby: move away from speakers, laptops or a magnetic case",يوجد مغناطيس أو معدن قريب: ابتعد عن السماعات والحواسيب والأغطية المغناطيسية,,Qibla,screenshots/ar/04_qibla.png,
+qibla_makkah_hint,Showing Makkah until you set your city,نعرض مكة حتى تحدد مدينتك,,Qibla,screenshots/ar/04_qibla.png,
+qibla_no_compass,This phone has no compass,هذا الهاتف لا يحتوي على بوصلة,,Qibla,screenshots/ar/04_qibla.png,
+qibla_set_city,Set your city,حدّد مدينتك,,Qibla,screenshots/ar/04_qibla.png,
+qibla_sun_ahead,Face the sun: the Qibla is straight ahead.,اتجه نحو الشمس: القبلة أمامك مباشرة.,,Qibla,screenshots/ar/04_qibla.png,
+qibla_sun_down,"The sun is down. Find north (a known landmark or the local mosque), then turn {deg}° clockwise.",الشمس غائبة. حدّد الشمال (معلم معروف أو المسجد القريب)، ثم استدر {deg}° باتجاه عقارب الساعة.,,Qibla,screenshots/ar/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_left,"Face the sun, then turn {deg}° to the left.",اتجه نحو الشمس، ثم استدر {deg}° إلى اليسار.,,Qibla,screenshots/ar/04_qibla.png,Keep exactly: {deg}
+qibla_sun_turn_right,"Face the sun, then turn {deg}° to the right.",اتجه نحو الشمس، ثم استدر {deg}° إلى اليمين.,,Qibla,screenshots/ar/04_qibla.png,Keep exactly: {deg}
+qibla_true_north,"Direction from true north, worked out from your location.",الاتجاه من الشمال الحقيقي، محسوب من موقعك.,,Qibla,screenshots/ar/04_qibla.png,
+qibla_turn_left,Turn left,استدر يسارًا,,Qibla,screenshots/ar/04_qibla.png,
+qibla_turn_right,Turn right,استدر يمينًا,,Qibla,screenshots/ar/04_qibla.png,
+radio_247,24/7,على مدار الساعة,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_allow_notif,Allow notifications to see the radio player in your notification bar,اسمح بالإشعارات لترى مشغّل الإذاعة في شريط الإشعارات,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_choose,Choose a reciter,اختر قارئًا,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_choose_sub,"Live recitation, 24/7. Tap to play.",تلاوة مباشرة على مدار الساعة. اضغط للتشغيل.,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_connecting,CONNECTING,جارٍ الاتصال,,"Home, Quran Radio card",screenshots/ar/02_home.png,Shown in capitals.
+radio_footer,"Live recitation, day and night",تلاوة مباشرة ليلًا ونهارًا,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_live,LIVE,مباشر,,"Home, Quran Radio card",screenshots/ar/02_home.png,Shown in capitals.
+radio_main,Main radio,الإذاعة الرئيسية,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_offline,OFFLINE,غير متصل,,"Home, Quran Radio card",screenshots/ar/02_home.png,Shown in capitals.
+radio_paused_athan,PAUSED FOR ATHAN,متوقفة للأذان,,"Home, Quran Radio card",screenshots/ar/02_home.png,Shown in capitals.
+radio_play,Play radio,تشغيل الإذاعة,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_pure,"Pure recitation, live around the clock.",تلاوة خالصة، مباشرة على مدار الساعة.,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_resumes,Starts again by itself after the Athan,تُستأنف تلقائيًا بعد الأذان,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_retry,Couldn't connect · tap ▶ to try again,تعذّر الاتصال · اضغط ▶ للمحاولة مجددًا,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_start_failed,Couldn't start the radio,تعذّر تشغيل الإذاعة,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_stop,Stop radio,إيقاف الإذاعة,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_style_hafs,Hafs · Murattal,حفص · مرتل,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_style_khalaf,Khalaf from Hamzah,خلف عن حمزة,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_style_many,Many reciters,قرّاء متعددون,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+radio_style_soosi,Al-Soosi from Abu Amr,السوسي عن أبي عمرو,,"Home, Quran Radio card",screenshots/ar/02_home.png,
+region_egypt,Egypt,مصر,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_iran,Iran,إيران,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_kuwait,Kuwait,الكويت,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_palestine,Palestine,فلسطين,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_qatar,Qatar,قطر,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_saudi_arabia,Saudi Arabia,السعودية,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_turkey,Turkey,تركيا,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+region_unspecified,Unspecified,غير محدد,,Settings > Athan (recording country),screenshots/ar/06_athan.png,
+rel_ago,{t} ago,منذ {t},,Settings > Reliability,screenshots/ar/14_reliability.png,Keep exactly: {t}
+rel_alarms,Alarms & reminders,المنبّهات والتذكيرات,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_alarms_body,Lets the Athan start at the exact minute.,ليبدأ الأذان في دقيقته بالضبط.,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_battery,Unrestricted battery,بطارية دون قيود,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_battery_body,"Stops Android from delaying the Athan in deep sleep. Tap Fix, then choose Allow.",يمنع أندرويد من تأخير الأذان في السكون العميق. اضغط «إصلاح» ثم اختر «سماح».,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_dnd,Do Not Disturb access,الوصول إلى «عدم الإزعاج»,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_dnd_body,Needed to fully silence the phone during prayer (vibrate works without it).,مطلوب لإسكات الهاتف تمامًا أثناء الصلاة (الاهتزاز يعمل دونه).,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_fix,Fix,إصلاح,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_guide,Didn't hear it? Step-by-step guide for {brand},لم تسمعه؟ دليل خطوة بخطوة لهواتف {brand},,Settings > Reliability,screenshots/ar/14_reliability.png,Keep exactly: {brand}
+rel_in,in {t},بعد {t},,Settings > Reliability,screenshots/ar/14_reliability.png,Keep exactly: {t}
+rel_intro,"Android can pause apps to save battery. Fix the items below so the Athan always plays on time, even with the screen off.",قد يوقف أندرويد التطبيقات لتوفير البطارية. أصلح العناصر التالية ليُرفع الأذان في وقته دائمًا، حتى والشاشة مطفأة.,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_issues,"{n, plural, one{# setting could delay or block it} other{# settings could delay or block it}}","{n, plural, zero{لا إعدادات تعيقه} one{إعداد واحد قد يؤخره أو يمنعه} two{إعدادان قد يؤخرانه أو يمنعانه} few{# إعدادات قد تؤخره أو تمنعه} many{# إعدادًا قد يؤخره أو يمنعه} other{# إعداد قد يؤخره أو يمنعه}}",,Settings > Reliability,screenshots/ar/14_reliability.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+rel_keep,Keep the Athan running,إبقاء الأذان يعمل,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_keep_body,"Stops your phone from closing Salaad, even after swiping it away or restarting. Shows a quiet ""Next prayer"" notification with a countdown. To hide it, long-press it and turn off ""Next prayer"".",يمنع هاتفك من إغلاق Salaad، حتى بعد سحبه من التطبيقات الأخيرة أو إعادة التشغيل. يُظهر إشعارًا هادئًا «الصلاة القادمة» مع عدّ تنازلي. لإخفائه، اضغط عليه مطولًا وأوقف «الصلاة القادمة».,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_keep_off,Background service off,أُوقفت الخدمة في الخلفية,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_keep_on,The Athan will stay running,سيبقى الأذان يعمل,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_lock_now,Lock your phone now,اقفل هاتفك الآن,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_make_reliable,Make the Athan reliable,اجعل الأذان موثوقًا,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_max,Maximum reliability,أقصى موثوقية,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_max_off,"Off: no alarm icon, but deep sleep or battery savers can delay the Athan by a few minutes. Turn it on for the exact second.",متوقف: لا تظهر أيقونة المنبّه، لكن السكون العميق أو توفير البطارية قد يؤخر الأذان بضع دقائق. شغّله ليُرفع في ثانيته بالضبط.,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_max_on,"On (recommended). The Athan is scheduled like an alarm clock, so it starts at the exact second, even in deep sleep and with battery savers. A small alarm icon shows in the status bar.",مُشغَّل (موصى به). يُجدول الأذان كمنبّه، فيبدأ في ثانيته بالضبط حتى في السكون العميق ومع توفير البطارية. تظهر أيقونة منبّه صغيرة في شريط الحالة.,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_notif,Notifications,الإشعارات,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_notif_body,Needed to show the Athan and its Stop button.,مطلوبة لإظهار الأذان وزر إيقافه.,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_open_url,Open {url} in your browser,افتح {url} في المتصفح,,Settings > Reliability,screenshots/ar/14_reliability.png,Keep exactly: {url}
+rel_playing,Playing,يعمل,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_playing_now,"Playing now? If not, turn on Maximum reliability.",هل يعمل الآن؟ إن لم يكن، شغّل «أقصى موثوقية».,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_test,Test the Athan,اختبر الأذان,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_test_short,Test,اختبار,,Settings > Reliability,screenshots/ar/14_reliability.png,
+rel_title,Reliable Athan,أذان موثوق,,Settings > Reliability,screenshots/ar/14_reliability.png,
+set_12h_short,12-hour,12 ساعة,,Settings,screenshots/ar/05_settings.png,
+set_24h,24-hour clock,نظام 24 ساعة,,Settings,screenshots/ar/05_settings.png,
+set_24h_short,24-hour,24 ساعة,,Settings,screenshots/ar/05_settings.png,
+set_about,About,حول التطبيق,,Settings,screenshots/ar/05_settings.png,
+set_about_value,"Privacy, terms, credits",الخصوصية، الشروط، المصادر,,Settings,screenshots/ar/05_settings.png,
+set_alerts,Reminders & notification,التذكيرات والإشعار,,Settings,screenshots/ar/05_settings.png,
+set_all_good,All good,كل شيء جيد,,Settings,screenshots/ar/05_settings.png,
+set_appearance,Appearance & widgets,المظهر والأدوات,,Settings,screenshots/ar/05_settings.png,
+set_asr_hanafi,Hanafi,حنفي,,Settings,screenshots/ar/05_settings.png,
+set_asr_hanafi_hint,"Hanafi: Asr starts when a shadow is twice its length (South Asia, Turkey, Central Asia). About an hour later.",الحنفي: يبدأ العصر حين يصير ظل الشيء مثليه (جنوب آسيا، تركيا، آسيا الوسطى)، أي بعد نحو ساعة.,,Settings,screenshots/ar/05_settings.png,
+set_asr_hanafi_short,Hanafi Asr,عصر حنفي,,Settings,screenshots/ar/05_settings.png,
+set_asr_standard,Standard,الجمهور,,Settings,screenshots/ar/05_settings.png,
+set_asr_standard_hint,"Standard: Asr starts when a shadow equals its length (Shafi'i, Maliki, Hanbali).",الجمهور: يبدأ العصر حين يصير ظل الشيء مثله (الشافعي والمالكي والحنبلي).,,Settings,screenshots/ar/05_settings.png,
+set_asr_standard_short,Standard Asr,عصر الجمهور,,Settings,screenshots/ar/05_settings.png,
+set_asr_time,Asr time,وقت العصر,,Settings,screenshots/ar/05_settings.png,
+set_athan,Athan,الأذان,,Settings,screenshots/ar/05_settings.png,
+set_athan_none,No Athan,لا أذان,,Settings,screenshots/ar/05_settings.png,
+set_athan_value,"{n, plural, one{For # prayer} other{For # prayers}} · volume {vol}%","{n, plural, zero{لا صلوات} one{لصلاة واحدة} two{لصلاتين} few{لـ # صلوات} many{لـ # صلاة} other{لـ # صلاة}} · الصوت {vol}%",,Settings,screenshots/ar/05_settings.png,"Keep exactly: {n} {vol} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_auto_colour,Auto colour,لون تلقائي,,Settings,screenshots/ar/05_settings.png,
+set_auto_colour_sub,"Changes with each prayer: dawn, day, afternoon, sunset, night",يتغيّر مع كل صلاة: فجر، نهار، عصر، غروب، ليل,,Settings,screenshots/ar/05_settings.png,
+set_auto_location,Update automatically,تحديث تلقائي,,Settings,screenshots/ar/05_settings.png,
+set_auto_location_sub,Refresh your location when you open the app,حدّث موقعك عند فتح التطبيق,,Settings,screenshots/ar/05_settings.png,
+set_before_imsak,"{n, plural, one{# minute before Imsak} other{# minutes before Imsak}}","{n, plural, zero{عند الإمساك} one{قبل الإمساك بدقيقة} two{قبل الإمساك بدقيقتين} few{قبل الإمساك بـ # دقائق} many{قبل الإمساك بـ # دقيقة} other{قبل الإمساك بـ # دقيقة}}",,Settings,screenshots/ar/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_daily,Ayah & Dua of the Day,آية ودعاء اليوم,,Settings,screenshots/ar/05_settings.png,
+set_daily_hint,"Qur'an text from Tanzil.net and meanings from QuranEnc.com, both used exactly as published. The lists were approved by the app owner.",نص القرآن من Tanzil.net والمعاني من QuranEnc.com، كما نُشرت تمامًا. القوائم معتمدة من صاحب التطبيق.,,Settings,screenshots/ar/05_settings.png,
+set_daily_off,Hidden,مخفية,,Settings,screenshots/ar/05_settings.png,
+set_daily_on,On the home page,في الصفحة الرئيسية,,Settings,screenshots/ar/05_settings.png,
+set_daily_show,Show on the home page,إظهار في الصفحة الرئيسية,,Settings,screenshots/ar/05_settings.png,
+set_daily_show_sub,"One ayah and one du'a from the Qur'an each day, the same for everyone, offline.",آية ودعاء من القرآن كل يوم، نفسها للجميع، ودون إنترنت.,,Settings,screenshots/ar/05_settings.png,
+set_data,Privacy & data,الخصوصية والبيانات,,Settings,screenshots/ar/05_settings.png,
+set_data_all_off,All off,كلها متوقفة,,Settings,screenshots/ar/05_settings.png,
+set_data_all_on,All on,كلها مفعّلة,,Settings,screenshots/ar/05_settings.png,
+set_data_crash,Send crash reports,إرسال تقارير الأعطال,,Settings,screenshots/ar/05_settings.png,
+set_data_crash_sub,"If Salaad crashes, a report goes to the developer through Firebase Crashlytics (Google): what went wrong, phone model, Android and app version. No name or location.",إذا تعطّل Salaad يُرسَل تقرير إلى المطوّر عبر Firebase Crashlytics (من Google): ما الذي حدث، وطراز الهاتف، وإصدار Android والتطبيق. بلا اسم ولا موقع.,,Settings,screenshots/ar/05_settings.png,
+set_data_hint,"Prayer times, the Athan and the Qibla never need the internet. These switches only change what Salaad sends or receives while you are online.",أوقات الصلاة والأذان والقبلة لا تحتاج إلى الإنترنت أبدًا. هذه المفاتيح تغيّر فقط ما يرسله Salaad أو يستقبله وأنت متصل.,,Settings,screenshots/ar/05_settings.png,
+set_data_news,Announcements,الأخبار والتنبيهات,,Settings,screenshots/ar/05_settings.png,
+set_data_news_sub,"Occasional messages such as Eid, the start of Ramadan and important updates, in your language.",رسائل من حين لآخر مثل العيد وبداية رمضان والتحديثات المهمة، بلغتك.,,Settings,screenshots/ar/05_settings.png,
+set_data_some_on,{n} of 3 on,{n} من 3 مفعّلة,,Settings,screenshots/ar/05_settings.png,Keep exactly: {n}
+set_data_usage,Share usage statistics,مشاركة إحصاءات الاستخدام,,Settings,screenshots/ar/05_settings.png,
+set_data_usage_sub,"Which screens and features are used, through Google Analytics for Firebase, so the most used parts get better. No name, exact location or advertising ID.",أيّ الشاشات والميزات تُستخدم، عبر Google Analytics for Firebase، لتحسين الأجزاء الأكثر استخدامًا. بلا اسم ولا موقع دقيق ولا معرّف إعلاني.,,Settings,screenshots/ar/05_settings.png,
+set_days_word,"{n, plural, one{day} other{days}}","{n, plural, zero{يوم} one{يوم} two{يومان} few{أيام} many{يومًا} other{يوم}}",,Settings,screenshots/ar/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_digits,Numbers,الأرقام,,Settings,screenshots/ar/05_settings.png,
+set_digits_arabic,Arabic-Indic digits (٠١٢٣),الأرقام العربية (٠١٢٣),,Settings,screenshots/ar/05_settings.png,
+set_digits_arabic_sub,Off: 0123,عند الإيقاف: 0123,,Settings,screenshots/ar/05_settings.png,
+set_far_north,Far north or south,أقصى الشمال أو الجنوب,,Settings,screenshots/ar/05_settings.png,
+set_finetune,Fine-tune (minutes),ضبط دقيق (بالدقائق),,Settings,screenshots/ar/05_settings.png,
+set_footer,Works offline · no account · no ads,يعمل دون إنترنت · بلا حساب · بلا إعلانات,,Settings,screenshots/ar/05_settings.png,
+set_full_on,Full effects are on. Choose Lite if the app feels slow.,التأثيرات الكاملة مفعّلة. اختر «خفيف» إن كان التطبيق بطيئًا.,,Settings,screenshots/ar/05_settings.png,
+set_group_more,More,المزيد,,Settings,screenshots/ar/05_settings.png,
+set_group_most,Most used,الأكثر استخدامًا,,Settings,screenshots/ar/05_settings.png,
+set_haptics,Vibrate on taps,اهتزاز عند اللمس,,Settings,screenshots/ar/05_settings.png,
+set_highlat,High-latitude rule,قاعدة خطوط العرض العليا,,Settings,screenshots/ar/05_settings.png,
+set_highlat_7th,One-seventh of the night,سُبع الليل,,Settings,screenshots/ar/05_settings.png,
+set_highlat_7th_sub,Common in the UK and Scandinavia,شائعة في بريطانيا والدول الإسكندنافية,,Settings,screenshots/ar/05_settings.png,
+set_highlat_angle,Twilight angle,زاوية الشفق,,Settings,screenshots/ar/05_settings.png,
+set_highlat_angle_sub,Follows the method's twilight angles,تتبع زوايا الشفق في طريقة الحساب,,Settings,screenshots/ar/05_settings.png,
+set_highlat_mid,Middle of the night,منتصف الليل,,Settings,screenshots/ar/05_settings.png,
+set_highlat_mid_sub,Recommended for most places,موصى بها لمعظم الأماكن,,Settings,screenshots/ar/05_settings.png,
+set_hijri,Hijri date,التاريخ الهجري,,Settings,screenshots/ar/05_settings.png,
+set_hijri_applies,"Applies everywhere: home, Ramadan, widgets, the notification and the timetable.",يُطبّق في كل مكان: الرئيسية، رمضان، الأدوات، الإشعار والجدول.,,Settings,screenshots/ar/05_settings.png,
+set_hijri_calculated,Calculated date: {date}.,التاريخ المحسوب: {date}.,,Settings,screenshots/ar/05_settings.png,Keep exactly: {date}
+set_hijri_earlier,One day earlier,يوم قبل,,Settings,screenshots/ar/05_settings.png,
+set_hijri_hint,"This is the calculated date. If your local moon sighting says otherwise, move it a day earlier or later.",هذا هو التاريخ المحسوب. إن كانت رؤية الهلال في بلدك مختلفة، فقدّمه أو أخّره يومًا.,,Settings,screenshots/ar/05_settings.png,
+set_hijri_later,One day later,يوم بعد,,Settings,screenshots/ar/05_settings.png,
+set_hijri_reset,Reset to calculated date,العودة إلى التاريخ المحسوب,,Settings,screenshots/ar/05_settings.png,
+set_iftar,Iftar,الإفطار,,Settings,screenshots/ar/05_settings.png,
+set_iftar_alert,Iftar alert at Maghrib,تنبيه الإفطار عند المغرب,,Settings,screenshots/ar/05_settings.png,
+set_iftar_alert_sub,A reminder at Maghrib,تذكير عند المغرب,,Settings,screenshots/ar/05_settings.png,
+set_imsak_hint,"Imsak, when eating stops, is 10 minutes before Fajr.",الإمساك، وقت التوقف عن الأكل، قبل الفجر بعشر دقائق.,,Settings,screenshots/ar/05_settings.png,
+set_isha120,Longer Isha in Ramadan,تأخير العشاء في رمضان,,Settings,screenshots/ar/05_settings.png,
+set_isha120_sub,"Isha 2 hours after Maghrib, as in Makkah",العشاء بعد المغرب بساعتين، كما في مكة,,Settings,screenshots/ar/05_settings.png,
+set_language,Language,اللغة,,Settings,screenshots/ar/05_settings.png,
+set_language_hint,"Changes the app, notifications and widgets right away. Prayer names in Arabic, the Athan and Qur'an text never change.",يتغيّر التطبيق والإشعارات والأدوات فورًا. أسماء الصلوات بالعربية والأذان ونص القرآن لا تتغيّر أبدًا.,,Settings,screenshots/ar/05_settings.png,
+set_language_phone,Use phone language,استخدم لغة الهاتف,,Settings,screenshots/ar/05_settings.png,
+set_language_phone_sub,Your phone is set to {lang},لغة هاتفك: {lang},,Settings,screenshots/ar/05_settings.png,Keep exactly: {lang}
+set_lite_on,"Lite is on: no blur, glows or background patterns, for a smoother app and longer battery.",الوضع الخفيف مفعّل: بلا ضبابية أو توهج أو زخارف خلفية، ليكون التطبيق أسلس وتدوم البطارية أكثر.,,Settings,screenshots/ar/05_settings.png,
+set_lite_on_auto,"Lite is on (your phone was detected as a budget phone): no blur, glows or background patterns, for a smoother app and longer battery.",الوضع الخفيف مفعّل (اكتُشف أن هاتفك اقتصادي): بلا ضبابية أو توهج أو زخارف خلفية، ليكون التطبيق أسلس وتدوم البطارية أكثر.,,Settings,screenshots/ar/05_settings.png,
+set_location,Location,الموقع,,Settings,screenshots/ar/05_settings.png,
+set_location_hint,Prayer times and the Qibla are worked out for this place.,تُحسب أوقات الصلاة والقبلة لهذا المكان.,,Settings,screenshots/ar/05_settings.png,
+set_location_makkah,Using Makkah until you choose,نستخدم مكة حتى تختار,,Settings,screenshots/ar/05_settings.png,
+set_location_not_set,Not set,غير محدد,,Settings,screenshots/ar/05_settings.png,
+set_location_set,Set your location,حدّد موقعك,,Settings,screenshots/ar/05_settings.png,
+set_method,Calculation method,طريقة الحساب,,Settings,screenshots/ar/05_settings.png,
+set_method_hint,Pick the method your local mosque uses. Most people never need to change anything below.,اختر الطريقة التي يعتمدها مسجدك. معظم الناس لا يحتاجون إلى تغيير أي شيء بالأسفل.,,Settings,screenshots/ar/05_settings.png,
+set_minutes_before,"{n, plural, one{# minute before} other{# minutes before}}","{n, plural, zero{في الوقت} one{قبلها بدقيقة} two{قبلها بدقيقتين} few{قبلها بـ # دقائق} many{قبلها بـ # دقيقة} other{قبلها بـ # دقيقة}}",,Settings,screenshots/ar/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
+set_perf_auto,Auto,تلقائي,,Settings,screenshots/ar/05_settings.png,
+set_perf_full,Full,كامل,,Settings,screenshots/ar/05_settings.png,
+set_perf_lite,Lite,خفيف,,Settings,screenshots/ar/05_settings.png,
+set_performance,Performance,الأداء,,Settings,screenshots/ar/05_settings.png,
+set_prayer_colour,{prayer} colour,لون {prayer},,Settings,screenshots/ar/05_settings.png,Keep exactly: {prayer}
+set_ramadan,Ramadan,رمضان,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_alerts,Ramadan alerts,تنبيهات رمضان,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_always,Always on,مفعّلة دائمًا,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_always_hint,"On every day, for example for voluntary fasts.",مفعّلة كل يوم، مثلًا لصيام التطوع.,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_always_short,Always,دائمًا,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_auto,Automatic · Suhoor and Iftar,تلقائي · السحور والإفطار,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_auto_hint,"Turns on by itself during Ramadan, using the Hijri calendar.",تعمل تلقائيًا في رمضان حسب التقويم الهجري.,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_automatic,Automatic,تلقائي,,Settings,screenshots/ar/05_settings.png,
+set_ramadan_off_hint,No Suhoor or Iftar alerts.,لا تنبيهات للسحور أو الإفطار.,,Settings,screenshots/ar/05_settings.png,
+set_reliability,Reliability,الموثوقية,,Settings,screenshots/ar/05_settings.png,
+set_reliability_hint,"These make sure the Athan plays on time, even when your phone is asleep or restarted.",هذه تضمن رفع الأذان في وقته، حتى عندما يكون هاتفك في السكون أو بعد إعادة تشغيله.,,Settings,screenshots/ar/05_settings.png,
+set_reliable,Reliable,موثوق,,Settings,screenshots/ar/05_settings.png,
+set_reminder,Reminder before prayer,تذكير قبل الصلاة,,Settings,screenshots/ar/05_settings.png,
+set_reminder_before,{n} min before,قبلها بـ {n} د,,Settings,screenshots/ar/05_settings.png,Keep exactly: {n}
+set_reminder_none,No reminder,بلا تذكير,,Settings,screenshots/ar/05_settings.png,
+set_silent,Silent during prayer,الإسكات أثناء الصلاة,,Settings,screenshots/ar/05_settings.png,
+set_silent_delay,Start after the Athan (min),البدء بعد الأذان (د),,Settings,screenshots/ar/05_settings.png,
+set_silent_how,How,الطريقة,,Settings,screenshots/ar/05_settings.png,
+set_silent_how_long,For how long,المدة,,Settings,screenshots/ar/05_settings.png,
+set_silent_mode,Silent,صامت,,Settings,screenshots/ar/05_settings.png,
+set_silent_on,On · {n} min,مفعّل · {n} د,,Settings,screenshots/ar/05_settings.png,Keep exactly: {n}
+set_silent_sub,Your ringer comes back on by itself afterwards,يعود صوت الرنين تلقائيًا بعد ذلك,,Settings,screenshots/ar/05_settings.png,
+set_silent_title,Quiet my phone at prayer time,أسكت هاتفي وقت الصلاة,,Settings,screenshots/ar/05_settings.png,
+set_sticky,Sticky notification,إشعار ثابت,,Settings,screenshots/ar/05_settings.png,
+set_sticky_hint,Also keeps the Athan running on phones that close apps in the background.,ويُبقي الأذان يعمل على الهواتف التي تغلق التطبيقات في الخلفية.,,Settings,screenshots/ar/05_settings.png,
+set_sticky_off,sticky off,الثابت متوقف,,Settings,screenshots/ar/05_settings.png,
+set_sticky_on,sticky on,الثابت مفعّل,,Settings,screenshots/ar/05_settings.png,
+set_sticky_sub,"City, live countdown and today's times. The status-bar icon counts down in the last hour.",المدينة والعدّ التنازلي وأوقات اليوم. تعدّ أيقونة شريط الحالة تنازليًا في الساعة الأخيرة.,,Settings,screenshots/ar/05_settings.png,
+set_sticky_title,Show next prayer in notifications,أظهر الصلاة القادمة في الإشعارات,,Settings,screenshots/ar/05_settings.png,
+set_suhoor,Suhoor,السحور,,Settings,screenshots/ar/05_settings.png,
+set_suhoor_reminder,Suhoor reminder,تذكير السحور,,Settings,screenshots/ar/05_settings.png,
+set_tap_change,Tap to change,اضغط للتغيير,,Settings,screenshots/ar/05_settings.png,
+set_theme_dark,Dark,داكن,,Settings,screenshots/ar/05_settings.png,
+set_theme_light,Light,فاتح,,Settings,screenshots/ar/05_settings.png,
+set_theme_system,System theme,مظهر الهاتف,,Settings,screenshots/ar/05_settings.png,
+set_theme_system_short,System,الهاتف,,Settings,screenshots/ar/05_settings.png,
+set_tile_colour,Tile widget colour,لون أداة «المربع»,,Settings,screenshots/ar/05_settings.png,
+set_times,Prayer times,أوقات الصلاة,,Settings,screenshots/ar/05_settings.png,
+set_timetable,Monthly timetable,الجدول الشهري,,Settings,screenshots/ar/05_settings.png,
+set_timetable_value,Every prayer time this month,كل أوقات الصلاة لهذا الشهر,,Settings,screenshots/ar/05_settings.png,
+set_title,Settings,الإعدادات,,Settings,screenshots/ar/05_settings.png,
+set_to_fix,{n} to fix,{n} للإصلاح,,Settings,screenshots/ar/05_settings.png,Keep exactly: {n}
+set_travel,Travel mode,وضع السفر,,Settings,screenshots/ar/05_settings.png,
+set_travel_sub,"Notices when you arrive in a new city, without using GPS in the background",يلاحظ وصولك إلى مدينة جديدة دون استخدام GPS في الخلفية,,Settings,screenshots/ar/05_settings.png,
+set_vibrate,Vibrate,اهتزاز,,Settings,screenshots/ar/05_settings.png,
+set_when_silent,Play when phone is on silent,شغّل الأذان والهاتف صامت,,Settings,screenshots/ar/05_settings.png,
+set_when_silent_sub,Otherwise you get a quiet notification,وإلا يصلك إشعار هادئ,,Settings,screenshots/ar/05_settings.png,
+set_widget_hint,"To add a widget: long-press your home screen, tap Widgets, then find Salaad. Every design can be resized.",لإضافة أداة: اضغط مطولًا على الشاشة الرئيسية، ثم «الأدوات»، وابحث عن Salaad. يمكن تغيير حجم كل تصميم.,,Settings,screenshots/ar/05_settings.png,
+shell_location_updated,Location updated to {place},حُدّث الموقع إلى {place},,Pop-up messages,screenshots/ar/02_home.png,Keep exactly: {place}
+shell_travel,You travelled: times updated for your new location,سافرت: حُدّثت الأوقات لموقعك الجديد,,Pop-up messages,screenshots/ar/02_home.png,
+terms_alarms,Alarms and your phone,المنبّهات وهاتفك,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_alarms_body,"Salaad does its best to play the Athan on time, but your phone's battery saving, settings or system updates can delay or block alarms. Use the Reliability checklist to reduce this. Salaad is not responsible for a missed or late Athan.",يبذل Salaad جهده لرفع الأذان في وقته، لكن توفير البطارية أو إعدادات الهاتف أو تحديثات النظام قد تؤخر المنبّهات أو تمنعها. استخدم قائمة «الموثوقية» للحد من ذلك. Salaad غير مسؤول عن أذان فائت أو متأخر.,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_changes,Changes,التغييرات,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_changes_body,These terms may be updated. The new version will appear here with a new date.,قد تُحدَّث هذه الشروط، وستظهر النسخة الجديدة هنا بتاريخ جديد.,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_recordings,Recordings,التسجيلات,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_recordings_body,The Athan recordings belong to their owners and are used under the licences listed in Recording credits & licences.,تسجيلات الأذان ملك لأصحابها، وتُستخدم وفق التراخيص المذكورة في «التسجيلات وتراخيصها».,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_times,Prayer times,أوقات الصلاة,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_times_body,"Times are calculated astronomically and may differ from your local mosque or authority. Please check with your local mosque when in doubt, and adjust the times in Settings if needed.",تُحسب الأوقات فلكيًا وقد تختلف عن مسجدك أو الجهة الرسمية في بلدك. يُرجى التأكد من مسجدك عند الشك، وضبط الأوقات من الإعدادات عند الحاجة.,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_updated,Last updated: 7 November 2026,آخر تحديث: 7 نوفمبر 2026,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_using,Using Salaad,استخدام Salaad,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_using_body,Salaad is provided to help you keep track of prayer times. By using it you agree to these terms.,يُقدَّم Salaad لمساعدتك على متابعة أوقات الصلاة. باستخدامه فأنت توافق على هذه الشروط.,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_warranty,No warranty,دون ضمان,,Settings > About > Terms,screenshots/ar/16_about.png,
+terms_warranty_body,"The app is provided ""as is"", without warranties of any kind, to the extent the law allows.",يُقدَّم التطبيق «كما هو» دون أي ضمانات، في الحدود التي يسمح بها القانون.,,Settings > About > Terms,screenshots/ar/16_about.png,
+tile_amber,Amber,كهرماني,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_graphite,Graphite,رمادي,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_midnight,Midnight,منتصف الليل,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_ocean,Ocean,محيط,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_plum,Plum,برقوقي,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_sand,Sand,رملي,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+tile_sunset,Sunset,غروب,,Settings > Appearance (widget colours),screenshots/ar/15_appearance.png,
+time_am,AM,ص,,Time format,screenshots/ar/02_home.png,Shown in capitals.
+time_ampm,{time} {ampm},{time} {ampm},,Time format,screenshots/ar/02_home.png,Keep exactly: {ampm} {time}
+time_pm,PM,م,,Time format,screenshots/ar/02_home.png,Shown in capitals.
+tt_next,Next month,الشهر التالي,,Monthly timetable,screenshots/ar/12_timetable.png,
+tt_prev,Previous month,الشهر السابق,,Monthly timetable,screenshots/ar/12_timetable.png,
+tt_rise,Rise,الشروق,,Monthly timetable,screenshots/ar/12_timetable.png,
+upd_ready,A new version of Salaad is ready,إصدار جديد من Salaad جاهز,,Several screens,,
+upd_restart,Restart,إعادة التشغيل,,Several screens,,
+view_dial,Dial,قرص,,"Home, prayer list views",screenshots/ar/02_home.png,
+view_grid,Grid,شبكة,,"Home, prayer list views",screenshots/ar/02_home.png,
+view_label,{name} view,عرض {name},,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {name}
+view_list,List,قائمة,,"Home, prayer list views",screenshots/ar/02_home.png,
+view_next_caps,NEXT,القادمة,,"Home, prayer list views",screenshots/ar/02_home.png,Shown in capitals.
+view_now_caps,NOW,الآن,,"Home, prayer list views",screenshots/ar/02_home.png,Shown in capitals.
+view_now_started,now · started {t},الآن · بدأت {t},,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {t}
+view_swipe,{name}  ·  swipe for more,{name}  ·  اسحب للمزيد,,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {name}
+view_timeline,Timeline,خط زمني,,"Home, prayer list views",screenshots/ar/02_home.png,
+native:n_ch_athan,Athan,الأذان,,Android > App info > Notifications (category names),,
+native:n_ch_athan_desc,Shown while the Athan is playing,يظهر أثناء رفع الأذان,,Android > App info > Notifications (category names),,
+native:n_ch_prayer,Prayer time,وقت الصلاة,,Android > App info > Notifications (category names),,
+native:n_ch_prayer_desc,Notification-only alerts at prayer time,تنبيهات بالإشعار فقط عند وقت الصلاة,,Android > App info > Notifications (category names),,
+native:n_ch_reminder,Upcoming prayer,الصلاة القادمة,,Android > App info > Notifications (category names),,
+native:n_ch_reminder_desc,A heads-up a few minutes before each prayer,تنبيه قبل كل صلاة ببضع دقائق,,Android > App info > Notifications (category names),,
+native:n_ch_status,Status,الحالة,,Android > App info > Notifications (category names),,
+native:n_ch_status_desc,Silent mode and location updates,وضع الصامت وتحديثات الموقع,,Android > App info > Notifications (category names),,
+native:n_ch_next,Next prayer,الصلاة القادمة,,Android > App info > Notifications (category names),,
+native:n_ch_next_desc,Your city and the time left until the next prayer. Also keeps the Athan running. You can hide it here; the Athan keeps running.,مدينتك والوقت المتبقي حتى الصلاة القادمة. ويُبقي الأذان يعمل. يمكنك إخفاؤه من هنا وسيظل الأذان يعمل.,,Android > App info > Notifications (category names),,
+native:n_ch_ramadan,Ramadan (Suhoor and Iftar),رمضان (السحور والإفطار),,Android > App info > Notifications (category names),,
+native:n_ch_ramadan_desc,"Suhoor reminder before Imsak and Iftar at Maghrib, during Ramadan.",تذكير السحور قبل الإمساك والإفطار عند المغرب، في رمضان.,,Android > App info > Notifications (category names),,
+native:n_ch_radio,Quran Radio,إذاعة القرآن,,Android > App info > Notifications (category names),,
+native:n_ch_radio_desc,Playback controls while Quran Radio is streaming,أزرار التحكم أثناء بث إذاعة القرآن,,Android > App info > Notifications (category names),,
+native:n_time_for,It's time for %1$s,حان وقت صلاة %1$s,,Notifications,,Keep exactly: %1$s
+native:n_test_passed,Test passed: the Athan works ✓,نجح الاختبار: الأذان يعمل ✓,,Notifications,,
+native:n_preview,Athan preview,معاينة الأذان,,Notifications,,
+native:n_test_text,Prayers will sound on time. Press a volume button to stop.,ستُرفع الصلوات في وقتها. اضغط زر الصوت للإيقاف.,,Notifications,,
+native:n_preview_text,Tap Stop to end the preview,اضغط «إيقاف» لإنهاء المعاينة,,Notifications,,
+native:n_stop_hint,Press a volume button to stop,اضغط زر الصوت للإيقاف,,Notifications,,
+native:n_stop,Stop,إيقاف,,Notifications,,
+native:n_reminder_text,Prepare for prayer · time for wudu,استعد للصلاة · وقت الوضوء,,Notifications,,
+native:n_suhoor_text,Imsak at %1$s · time for your pre-dawn meal,الإمساك الساعة %1$s · وقت السحور,,Notifications,,Keep exactly: %1$s
+native:n_iftar_title,Time to break your fast,حان وقت الإفطار,,Notifications,,
+native:n_iftar_text,It's Maghrib. Iftar time.,إنه المغرب. وقت الإفطار.,,Notifications,,
+native:n_silent_title,Phone quieted for prayer,أُسكت الهاتف للصلاة,,Notifications,,
+native:n_silent_text,Ringer comes back at %1$s,يعود الرنين الساعة %1$s,,Notifications,,Keep exactly: %1$s
+native:n_left,%1$s left,باقي %1$s,,Notifications,,Keep exactly: %1$s
+native:n_athan_active,Athan is active,الأذان مفعّل,,Notifications,,
+native:n_to,To %1$s,حتى %1$s,,Notifications,,Keep exactly: %1$s
+native:n_radio_connecting_to,◌ Connecting to %1$s…,◌ جارٍ الاتصال بـ %1$s…,,Notifications,,Keep exactly: %1$s
+native:n_radio_paused_line,❚❚ %1$s · paused for the Athan,❚❚ %1$s · متوقفة للأذان,,Notifications,,Keep exactly: %1$s
+native:n_radio_playing_line,▶ Now playing: %1$s · Live,▶ يُبث الآن: %1$s · مباشر,,Notifications,,Keep exactly: %1$s
+native:n_radio_stop,Stop radio,إيقاف الإذاعة,,Notifications,,
+native:n_radio_connecting,Connecting…,جارٍ الاتصال…,,Notifications,,
+native:n_radio_paused,Paused for the Athan · resumes after,متوقفة للأذان · تُستأنف بعده,,Notifications,,
+native:n_radio_live,Live · Quran Radio,مباشر · إذاعة القرآن,,Notifications,,
+native:n_loc_title,Prayer times updated,حُدّثت أوقات الصلاة,,Notifications,,
+native:n_loc_text,You've travelled. Times now follow your new location.,لقد سافرت. الأوقات الآن حسب موقعك الجديد.,,Notifications,,
+native:n_dur_m,%1$s min,%1$s د,,Notifications,,Keep exactly: %1$s
+native:n_dur_h,%1$s hr,%1$s س,,Notifications,,Keep exactly: %1$s
+native:n_dur_hm,%1$s hr %2$s min,%1$s س %2$s د,,Notifications,,Keep exactly: %1$s %2$s
+native:n_hijri,%1$s AH,%1$s هـ,,Notifications,,Keep exactly: %1$s
+native:w_to,To %1$s,حتى %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_next,Next: %1$s,القادمة: %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_at,at %1$s,الساعة %1$s,,Home-screen widgets,,Keep exactly: %1$s
+native:w_tomorrow,%1$s · tmrw,%1$s · غدًا,,Home-screen widgets,,Keep exactly: %1$s
+native:w_open,Open Salaad,افتح Salaad,,Home-screen widgets,,
+native:w_here,Current location,الموقع الحالي,,Home-screen widgets,,
+native:w_sun_line,Sunrise %1$s · Sunset %2$s,الشروق %1$s · الغروب %2$s,,Home-screen widgets,,Keep exactly: %1$s %2$s
+native:w_now,now,الآن,,Home-screen widgets,,
+native:w_lt1,<1 min,أقل من دقيقة,,Home-screen widgets,,
+native:rw_live,Live,مباشر,,Quran Radio widget,,
+native:rw_connecting,Connecting…,جارٍ الاتصال…,,Quran Radio widget,,
+native:rw_paused,Paused for the Athan,متوقفة للأذان,,Quran Radio widget,,
+native:rw_offline,Offline · tap ▶ to retry,غير متصل · اضغط ▶ للمحاولة,,Quran Radio widget,,
+native:rw_idle,Quran Radio · 24/7,إذاعة القرآن · على مدار الساعة,,Quran Radio widget,,
+native:rw_stop_desc,Stop Quran Radio,إيقاف إذاعة القرآن,,Quran Radio widget,,
+native:rw_play_desc,Play %1$s,تشغيل %1$s,,Quran Radio widget,,Keep exactly: %1$s
+native:n_ch_news,Announcements,الأخبار والتنبيهات,,Android > App info > Notifications (category names),,
+native:n_ch_news_desc,"Eid, Ramadan and important app updates",العيد ورمضان وتحديثات التطبيق المهمة,,Android > App info > Notifications (category names),,
+native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,كلاسيكي: صلوات اليوم مع عدّ تنازلي مباشر. كبّره لتفاصيل أكثر.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,محراب: الصلاة القادمة داخل قوس ذهبي. كبّره لليوم كاملًا.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,فسيفساء: الصلوات كنجوم زليج. كبّره لتفاصيل أكثر.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,عدّ تنازلي: الوقت المتبقي للصلاة القادمة. كبّره لعرض وقتها واسمها.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,فانوس: إطار فانوس كهرماني مزخرف مع الصلاة القادمة وأوقات اليوم.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,سماوي: سماء ليلية بالنجوم مع هلال مضيء وعدّ تنازلي.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",سطر: نص بسيط وشفاف يطفو على الخلفية.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,كبسولة: شكل هادئ مع الصلاة القادمة والعدّ التنازلي.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",مربع: عدّ تنازلي للصلاة القادمة. 1×1 أو 2×2 أو اسحبه عرضًا لرؤية كل الأوقات. اختر لونه من الإعدادات، المظهر.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",مدار: قرص يوم دائري لـ 24 ساعة. الصلوات نقاط على الحلقة، والقوس يمتلئ مع اقتراب الصلاة.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,شمسة: نجمة ثمانية مع العدّ التنازلي. اسحبه لرؤية أوقات اليوم.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,تقويم: ورقة يومية بالتاريخ الهجري والصلاة القادمة. طوّله للجدول كاملًا.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.",هلال: قمر يتبع اليوم الهجري الليلة، مع العدّ التنازلي في سماء الليل. وسّعه للتاريخ الهجري.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.",أفق: قبة سماء بمسار الشمس. تتحرك الشمس عليها نهارًا والقمر ليلًا.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",خلية: أشكال سداسية. شكل واحد مع العدّ التنازلي، وصف من ست صلوات عند التوسيع، وخلية كاملة عند التكبير.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_daily_desc,"A verse and a dua for today, offline",آية ودعاء لليوم، دون إنترنت,,Widget picker (long-press the home screen > Widgets),,
+native:n_reminder_title#zero,%2$s in %1$s minutes,%2$s بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""zero""."
+native:n_reminder_title#one,%2$s in %1$s minute,%2$s بعد دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
+native:n_reminder_title#two,%2$s in %1$s minutes,%2$s بعد دقيقتين,,Notifications,,"Keep exactly: %1$s %2$s Number form ""two""."
+native:n_reminder_title#few,%2$s in %1$s minutes,%2$s بعد %1$s دقائق,,Notifications,,"Keep exactly: %1$s %2$s Number form ""few""."
+native:n_reminder_title#many,%2$s in %1$s minutes,%2$s بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""many""."
+native:n_reminder_title#other,%2$s in %1$s minutes,%2$s بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""other""."
+native:n_suhoor_title#zero,Suhoor ends in %1$s minutes,ينتهي السحور الآن,,Notifications,,"Keep exactly: %1$s Number form ""zero""."
+native:n_suhoor_title#one,Suhoor ends in %1$s minute,ينتهي السحور بعد دقيقة,,Notifications,,"Keep exactly: %1$s Number form ""one""."
+native:n_suhoor_title#two,Suhoor ends in %1$s minutes,ينتهي السحور بعد دقيقتين,,Notifications,,"Keep exactly: %1$s Number form ""two""."
+native:n_suhoor_title#few,Suhoor ends in %1$s minutes,ينتهي السحور بعد %1$s دقائق,,Notifications,,"Keep exactly: %1$s Number form ""few""."
+native:n_suhoor_title#many,Suhoor ends in %1$s minutes,ينتهي السحور بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s Number form ""many""."
+native:n_suhoor_title#other,Suhoor ends in %1$s minutes,ينتهي السحور بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s Number form ""other""."

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon: white mosque silhouette (dome, twin minarets, crescent)
+     on transparency, as Android requires. Same geometry as the launcher icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="500"
+    android:viewportHeight="500"
+    android:tint="#FFFFFF">
+    <group android:translateX="-262" android:translateY="-340">
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M392,640 C380,540 450,505 512,452 C574,505 644,540 632,640 Z M404,636 L620,636 L620,676 L404,676 Z M352,672 L672,672 L672,800 L352,800 Z M508,398 L516,398 L516,456 L508,456 Z M302,800 L305,560 L331,560 L334,800 Z M293,548 L343,548 L343,560 L332,572 L304,572 L293,560 Z M308,548 L308,500 L328,500 L328,548 Z M305,502 L318,440 L331,502 Z M690,800 L693,560 L719,560 L722,800 Z M681,548 L731,548 L731,560 L720,572 L692,572 L681,560 Z M696,548 L696,500 L716,500 L716,548 Z M693,502 L706,440 L719,502 Z M286,800 L738,800 L738,828 L286,828 Z M490,800 L490,744 A22,22 0 0,1 534,744 L534,800 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M510.4,348.1 A24,24 0 1,0 534.8,379.5 A20,20 0 0,1 510.4,348.1 Z" />
+    </group>
+</vector>

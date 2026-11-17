@@ -1,0 +1,606 @@
+{
+ "strings": {
+  "n_ch_athan": {
+   "en": "Athan",
+   "ar": "الأذان",
+   "so": "Aadaanka",
+   "om": "Azaana",
+   "am": "አዛን"
+  },
+  "n_ch_athan_desc": {
+   "en": "Shown while the Athan is playing",
+   "ar": "يظهر أثناء رفع الأذان",
+   "so": "Wuxuu muuqdaa inta aadaanku socdo",
+   "om": "Yeroo azaanni dhagahamu mul'ata",
+   "am": "አዛኑ ሲሰማ ይታያል"
+  },
+  "n_ch_prayer": {
+   "en": "Prayer time",
+   "ar": "وقت الصلاة",
+   "so": "Waqtiga salaadda",
+   "om": "Yeroo salaataa",
+   "am": "የሶላት ሰዓት"
+  },
+  "n_ch_prayer_desc": {
+   "en": "Notification-only alerts at prayer time",
+   "ar": "تنبيهات بالإشعار فقط عند وقت الصلاة",
+   "so": "Ogeysiis kaliya waqtiga salaadda",
+   "om": "Yeroo salaataa beeksisa qofa",
+   "am": "በሶላት ሰዓት ማሳወቂያ ብቻ"
+  },
+  "n_ch_reminder": {
+   "en": "Upcoming prayer",
+   "ar": "الصلاة القادمة",
+   "so": "Salaadda soo socota",
+   "om": "Salaata dhufu",
+   "am": "የሚመጣ ሶላት"
+  },
+  "n_ch_reminder_desc": {
+   "en": "A heads-up a few minutes before each prayer",
+   "ar": "تنبيه قبل كل صلاة ببضع دقائق",
+   "so": "Xasuusin dhowr daqiiqo ka hor salaad kasta",
+   "om": "Salaata hunda dura daqiiqaa muraasa yaadachiisa",
+   "am": "ከእያንዳንዱ ሶላት ጥቂት ደቂቃዎች በፊት ማስታወሻ"
+  },
+  "n_ch_status": {
+   "en": "Status",
+   "ar": "الحالة",
+   "so": "Xaaladda",
+   "om": "Haala",
+   "am": "ሁኔታ"
+  },
+  "n_ch_status_desc": {
+   "en": "Silent mode and location updates",
+   "ar": "وضع الصامت وتحديثات الموقع",
+   "so": "Aamusinta iyo cusboonaysiinta goobta",
+   "om": "Callisuu fi haaromsa bakkaa",
+   "am": "የጸጥታ ሁነታ እና የቦታ ዝማኔዎች"
+  },
+  "n_ch_next": {
+   "en": "Next prayer",
+   "ar": "الصلاة القادمة",
+   "so": "Salaadda xigta",
+   "om": "Salaata itti aanu",
+   "am": "ቀጣይ ሶላት"
+  },
+  "n_ch_next_desc": {
+   "en": "Your city and the time left until the next prayer. Also keeps the Athan running. You can hide it here; the Athan keeps running.",
+   "ar": "مدينتك والوقت المتبقي حتى الصلاة القادمة. ويُبقي الأذان يعمل. يمكنك إخفاؤه من هنا وسيظل الأذان يعمل.",
+   "so": "Magaaladaada iyo waqtiga ka harsan salaadda xigta. Sidoo kale aadaanka ayuu shaqo ku hayaa. Halkan waad ka qarin kartaa; aadaanku wuu sii shaqeynayaa.",
+   "om": "Magaalaa kee fi yeroo salaata itti aanutti hafe. Azaanas hojii irra tursiisa. As irraa dhoksuu dandeessa; azaanni hojii isaa itti fufa.",
+   "am": "ከተማዎ እና እስከ ቀጣዩ ሶላት የቀረው ጊዜ። አዛኑም እንዲሰራ ያደርጋል። እዚህ መደበቅ ይችላሉ፤ አዛኑ መስራቱን ይቀጥላል።"
+  },
+  "n_ch_ramadan": {
+   "en": "Ramadan (Suhoor and Iftar)",
+   "ar": "رمضان (السحور والإفطار)",
+   "so": "Ramadaan (Suxuur iyo Afur)",
+   "om": "Ramadaana (Suhuura fi Afuura)",
+   "am": "ረመዳን (ሱሑር እና ኢፍጣር)"
+  },
+  "n_ch_ramadan_desc": {
+   "en": "Suhoor reminder before Imsak and Iftar at Maghrib, during Ramadan.",
+   "ar": "تذكير السحور قبل الإمساك والإفطار عند المغرب، في رمضان.",
+   "so": "Xasuusinta suxuurka Imsaakta ka hor iyo afurka Maqribka, Ramadaanka.",
+   "om": "Ramadaana keessa: Imsaakaa dura yaadachiisa suhuuraa fi Maghribatti afuura.",
+   "am": "በረመዳን፦ ከኢምሳክ በፊት የሱሑር አስታዋሽ እና በመግሪብ ኢፍጣር።"
+  },
+  "n_ch_radio": {
+   "en": "Quran Radio",
+   "ar": "إذاعة القرآن",
+   "so": "Raadiyaha Quraanka",
+   "om": "Raadiyoo Qur'aanaa",
+   "am": "የቁርኣን ሬዲዮ"
+  },
+  "n_ch_radio_desc": {
+   "en": "Playback controls while Quran Radio is streaming",
+   "ar": "أزرار التحكم أثناء بث إذاعة القرآن",
+   "so": "Badhamada xakamaynta inta Raadiyaha Quraanku socdo",
+   "om": "Yeroo Raadiyoon Qur'aanaa darbu qabduuwwan to'annoo",
+   "am": "የቁርኣን ሬዲዮ ሲተላለፍ የመቆጣጠሪያ ቁልፎች"
+  },
+  "n_time_for": {
+   "en": "It's time for %1$s",
+   "ar": "حان وقت صلاة %1$s",
+   "so": "Waa waqtigii %1$s",
+   "om": "Yeroon %1$s ga'eera",
+   "am": "የ%1$s ሰዓት ደርሷል"
+  },
+  "n_test_passed": {
+   "en": "Test passed: the Athan works ✓",
+   "ar": "نجح الاختبار: الأذان يعمل ✓",
+   "so": "Tijaabadu way guulaysatay: aadaanku wuu shaqeeyaa ✓",
+   "om": "Yaaliin milkaa'eera: azaanni ni hojjeta ✓",
+   "am": "ሙከራው ተሳክቷል፦ አዛኑ ይሰራል ✓"
+  },
+  "n_preview": {
+   "en": "Athan preview",
+   "ar": "معاينة الأذان",
+   "so": "Tijaabinta aadaanka",
+   "om": "Azaana yaaluu",
+   "am": "የአዛን ቅድመ ዕይታ"
+  },
+  "n_test_text": {
+   "en": "Prayers will sound on time. Press a volume button to stop.",
+   "ar": "ستُرفع الصلوات في وقتها. اضغط زر الصوت للإيقاف.",
+   "so": "Salaadaha waqtigooda ayay u dhawaaqi doonaan. Riix badhanka codka si aad u joojiso.",
+   "om": "Salaanni yeroo isaanitti dhagahamu. Dhaabuuf qabduu sagalee tuqi.",
+   "am": "ሶላቶች በሰዓታቸው ይሰማሉ። ለማቆም የድምፅ ቁልፍ ይጫኑ።"
+  },
+  "n_preview_text": {
+   "en": "Tap Stop to end the preview",
+   "ar": "اضغط «إيقاف» لإنهاء المعاينة",
+   "so": "Taabo Jooji si aad u dhammeyso tijaabinta",
+   "om": "Yaalii xumuruuf Dhaabi tuqi",
+   "am": "ቅድመ ዕይታውን ለመጨረስ «አቁም»ን ይንኩ"
+  },
+  "n_stop_hint": {
+   "en": "Press a volume button to stop",
+   "ar": "اضغط زر الصوت للإيقاف",
+   "so": "Riix badhanka codka si aad u joojiso",
+   "om": "Dhaabuuf qabduu sagalee tuqi",
+   "am": "ለማቆም የድምፅ ቁልፍ ይጫኑ"
+  },
+  "n_stop": {
+   "en": "Stop",
+   "ar": "إيقاف",
+   "so": "Jooji",
+   "om": "Dhaabi",
+   "am": "አቁም"
+  },
+  "n_reminder_text": {
+   "en": "Prepare for prayer · time for wudu",
+   "ar": "استعد للصلاة · وقت الوضوء",
+   "so": "Isu diyaari salaadda · waa waqtiga weysada",
+   "om": "Salaataaf qophaa'i · yeroo wuduu'aa",
+   "am": "ለሶላት ተዘጋጁ · የውዱእ ሰዓት"
+  },
+  "n_suhoor_text": {
+   "en": "Imsak at %1$s · time for your pre-dawn meal",
+   "ar": "الإمساك الساعة %1$s · وقت السحور",
+   "so": "Imsaakta %1$s · waa waqtiga suxuurka",
+   "om": "Imsaakni %1$s · yeroo suhuuraa",
+   "am": "ኢምሳክ %1$s ላይ · የሱሑር ሰዓት"
+  },
+  "n_iftar_title": {
+   "en": "Time to break your fast",
+   "ar": "حان وقت الإفطار",
+   "so": "Waa waqtigii afurka",
+   "om": "Yeroon afuuraa ga'eera",
+   "am": "የማፍጠሪያ ሰዓት ደርሷል"
+  },
+  "n_iftar_text": {
+   "en": "It's Maghrib. Iftar time.",
+   "ar": "إنه المغرب. وقت الإفطار.",
+   "so": "Waa Maqribkii. Waa waqtiga afurka.",
+   "om": "Maghriba dha. Yeroo afuuraa.",
+   "am": "መግሪብ ደርሷል። የኢፍጣር ሰዓት ነው።"
+  },
+  "n_silent_title": {
+   "en": "Phone quieted for prayer",
+   "ar": "أُسكت الهاتف للصلاة",
+   "so": "Taleefanka waa la aamusiyay salaadda awgeed",
+   "om": "Bilbilli salaataaf callifameera",
+   "am": "ስልኩ ለሶላት ጸጥ ተደርጓል"
+  },
+  "n_silent_text": {
+   "en": "Ringer comes back at %1$s",
+   "ar": "يعود الرنين الساعة %1$s",
+   "so": "Codku wuxuu soo noqonayaa %1$s",
+   "om": "Sagaleen %1$s irratti deebi'a",
+   "am": "የጥሪ ድምፅ %1$s ላይ ይመለሳል"
+  },
+  "n_left": {
+   "en": "%1$s left",
+   "ar": "باقي %1$s",
+   "so": "%1$s ayaa ka harsan",
+   "om": "%1$s hafe",
+   "am": "%1$s ቀርቷል"
+  },
+  "n_athan_active": {
+   "en": "Athan is active",
+   "ar": "الأذان مفعّل",
+   "so": "Aadaanku wuu shaqeynayaa",
+   "om": "Azaanni hojii irra jira",
+   "am": "አዛኑ እየሰራ ነው"
+  },
+  "n_to": {
+   "en": "To %1$s",
+   "ar": "حتى %1$s",
+   "so": "Ilaa %1$s",
+   "om": "Hanga %1$s",
+   "am": "እስከ %1$s"
+  },
+  "n_radio_connecting_to": {
+   "en": "◌ Connecting to %1$s…",
+   "ar": "◌ جارٍ الاتصال بـ %1$s…",
+   "so": "◌ Waxaa lagu xirayaa %1$s…",
+   "om": "◌ %1$s waliin wal qunnamaa jira…",
+   "am": "◌ ከ%1$s ጋር በመገናኘት ላይ…"
+  },
+  "n_radio_paused_line": {
+   "en": "❚❚ %1$s · paused for the Athan",
+   "ar": "❚❚ %1$s · متوقفة للأذان",
+   "so": "❚❚ %1$s · waa hakad inta aadaanku socdo",
+   "om": "❚❚ %1$s · azaanaaf dhaabbate",
+   "am": "❚❚ %1$s · ለአዛን ቆሟል"
+  },
+  "n_radio_playing_line": {
+   "en": "▶ Now playing: %1$s · Live",
+   "ar": "▶ يُبث الآن: %1$s · مباشر",
+   "so": "▶ Hadda waxaa socda: %1$s · Toos",
+   "om": "▶ Amma taphachaa jira: %1$s · Kallattii",
+   "am": "▶ አሁን እየተጫወተ፦ %1$s · ቀጥታ"
+  },
+  "n_radio_stop": {
+   "en": "Stop radio",
+   "ar": "إيقاف الإذاعة",
+   "so": "Jooji raadiyaha",
+   "om": "Raadiyoo dhaabi",
+   "am": "ሬዲዮ አቁም"
+  },
+  "n_radio_connecting": {
+   "en": "Connecting…",
+   "ar": "جارٍ الاتصال…",
+   "so": "Xiriir…",
+   "om": "Wal qunnamaa jira…",
+   "am": "በመገናኘት ላይ…"
+  },
+  "n_radio_paused": {
+   "en": "Paused for the Athan · resumes after",
+   "ar": "متوقفة للأذان · تُستأنف بعده",
+   "so": "Hakad aadaanka awgeed · kadib wuu sii socdaa",
+   "om": "Azaanaaf dhaabbate · booda itti fufa",
+   "am": "ለአዛን ቆሟል · በኋላ ይቀጥላል"
+  },
+  "n_radio_live": {
+   "en": "Live · Quran Radio",
+   "ar": "مباشر · إذاعة القرآن",
+   "so": "Toos · Raadiyaha Quraanka",
+   "om": "Kallattii · Raadiyoo Qur'aanaa",
+   "am": "ቀጥታ · የቁርኣን ሬዲዮ"
+  },
+  "n_loc_title": {
+   "en": "Prayer times updated",
+   "ar": "حُدّثت أوقات الصلاة",
+   "so": "Waqtiyada salaadda waa la cusboonaysiiyay",
+   "om": "Yeroon salaataa haaromfameera",
+   "am": "የሶላት ሰዓቶች ተዘምነዋል"
+  },
+  "n_loc_text": {
+   "en": "You've travelled. Times now follow your new location.",
+   "ar": "لقد سافرت. الأوقات الآن حسب موقعك الجديد.",
+   "so": "Waad safartay. Waqtiyadu hadda waxay raacayaan goobtaada cusub.",
+   "om": "Imalteetta. Yeroon amma bakka kee haaraa hordofa.",
+   "am": "ተጉዘዋል። ሰዓቶቹ አሁን አዲሱን ቦታዎን ይከተላሉ።"
+  },
+  "n_dur_m": {
+   "en": "%1$s min",
+   "ar": "%1$s د",
+   "so": "%1$s daq",
+   "om": "daq %1$s",
+   "am": "%1$s ደቂ"
+  },
+  "n_dur_h": {
+   "en": "%1$s hr",
+   "ar": "%1$s س",
+   "so": "%1$s saac",
+   "om": "sa'a %1$s",
+   "am": "%1$s ሰዓት"
+  },
+  "n_dur_hm": {
+   "en": "%1$s hr %2$s min",
+   "ar": "%1$s س %2$s د",
+   "so": "%1$s saac %2$s daq",
+   "om": "sa'a %1$s daq %2$s",
+   "am": "%1$s ሰዓት %2$s ደቂ"
+  },
+  "n_hijri": {
+   "en": "%1$s AH",
+   "ar": "%1$s هـ",
+   "so": "%1$s H",
+   "om": "%1$s H",
+   "am": "%1$s ሂ."
+  },
+  "w_to": {
+   "en": "To %1$s",
+   "ar": "حتى %1$s",
+   "so": "Ilaa %1$s",
+   "om": "Hanga %1$s",
+   "am": "እስከ %1$s"
+  },
+  "w_next": {
+   "en": "Next: %1$s",
+   "ar": "القادمة: %1$s",
+   "so": "Xigta: %1$s",
+   "om": "Itti aanu: %1$s",
+   "am": "ቀጣይ፦ %1$s"
+  },
+  "w_at": {
+   "en": "at %1$s",
+   "ar": "الساعة %1$s",
+   "so": "%1$s",
+   "om": "sa'aatii %1$s",
+   "am": "%1$s ላይ"
+  },
+  "w_tomorrow": {
+   "en": "%1$s · tmrw",
+   "ar": "%1$s · غدًا",
+   "so": "%1$s · berri",
+   "om": "%1$s · boru",
+   "am": "%1$s · ነገ"
+  },
+  "w_open": {
+   "en": "Open Salaad",
+   "ar": "افتح Salaad",
+   "so": "Fur Salaad",
+   "om": "Salaad bani",
+   "am": "Salaadን ክፈት"
+  },
+  "w_here": {
+   "en": "Current location",
+   "ar": "الموقع الحالي",
+   "so": "Goobta hadda",
+   "om": "Bakka amma",
+   "am": "የአሁኑ ቦታ"
+  },
+  "w_sun_line": {
+   "en": "Sunrise %1$s · Sunset %2$s",
+   "ar": "الشروق %1$s · الغروب %2$s",
+   "so": "Qorrax-soo-bax %1$s · Qorrax-dhac %2$s",
+   "om": "Ba'a aduu %1$s · Dhiha aduu %2$s",
+   "am": "ፀሐይ መውጫ %1$s · መግቢያ %2$s"
+  },
+  "w_now": {
+   "en": "now",
+   "ar": "الآن",
+   "so": "hadda",
+   "om": "amma",
+   "am": "አሁን"
+  },
+  "w_lt1": {
+   "en": "<1 min",
+   "ar": "أقل من دقيقة",
+   "so": "<1 daq",
+   "om": "<daq 1",
+   "am": "<1 ደቂ"
+  },
+  "rw_live": {
+   "en": "Live",
+   "ar": "مباشر",
+   "so": "Toos",
+   "om": "Kallattii",
+   "am": "ቀጥታ"
+  },
+  "rw_connecting": {
+   "en": "Connecting…",
+   "ar": "جارٍ الاتصال…",
+   "so": "Xiriir…",
+   "om": "Wal qunnamaa jira…",
+   "am": "በመገናኘት ላይ…"
+  },
+  "rw_paused": {
+   "en": "Paused for the Athan",
+   "ar": "متوقفة للأذان",
+   "so": "Hakad aadaanka awgeed",
+   "om": "Azaanaaf dhaabbate",
+   "am": "ለአዛን ቆሟል"
+  },
+  "rw_offline": {
+   "en": "Offline · tap ▶ to retry",
+   "ar": "غير متصل · اضغط ▶ للمحاولة",
+   "so": "Internet ma jiro · riix ▶ mar kale",
+   "om": "Interneetiin hin jiru · ▶ tuqi",
+   "am": "ከመስመር ውጭ · ▶ ይንኩ"
+  },
+  "rw_idle": {
+   "en": "Quran Radio · 24/7",
+   "ar": "إذاعة القرآن · على مدار الساعة",
+   "so": "Raadiyaha Quraanka · 24/7",
+   "om": "Raadiyoo Qur'aanaa · 24/7",
+   "am": "የቁርኣን ሬዲዮ · 24/7"
+  },
+  "rw_stop_desc": {
+   "en": "Stop Quran Radio",
+   "ar": "إيقاف إذاعة القرآن",
+   "so": "Jooji Raadiyaha Quraanka",
+   "om": "Raadiyoo Qur'aanaa dhaabi",
+   "am": "የቁርኣን ሬዲዮን አቁም"
+  },
+  "rw_play_desc": {
+   "en": "Play %1$s",
+   "ar": "تشغيل %1$s",
+   "so": "Shid %1$s",
+   "om": "%1$s taphachiisi",
+   "am": "%1$sን አጫውት"
+  },
+  "n_ch_news": {
+   "en": "Announcements",
+   "ar": "الأخبار والتنبيهات",
+   "so": "Ogeysiisyada guud",
+   "om": "Odeeffannoo",
+   "am": "ዜና እና ማሳሰቢያዎች"
+  },
+  "n_ch_news_desc": {
+   "en": "Eid, Ramadan and important app updates",
+   "ar": "العيد ورمضان وتحديثات التطبيق المهمة",
+   "so": "Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka",
+   "om": "Iidaa, Ramadaana fi haaromsa appichaa barbaachisaa",
+   "am": "ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች"
+  }
+ },
+ "plurals": {
+  "n_reminder_title": {
+   "en": {
+    "one": "%2$s in %1$s minute",
+    "other": "%2$s in %1$s minutes"
+   },
+   "ar": {
+    "zero": "%2$s بعد %1$s دقيقة",
+    "one": "%2$s بعد دقيقة",
+    "two": "%2$s بعد دقيقتين",
+    "few": "%2$s بعد %1$s دقائق",
+    "many": "%2$s بعد %1$s دقيقة",
+    "other": "%2$s بعد %1$s دقيقة"
+   },
+   "so": {
+    "one": "%2$s %1$s daqiiqo kadib",
+    "other": "%2$s %1$s daqiiqo kadib"
+   },
+   "om": {
+    "one": "%2$s daqiiqaa %1$s booda",
+    "other": "%2$s daqiiqaa %1$s booda"
+   },
+   "am": {
+    "one": "%2$s በ%1$s ደቂቃ ውስጥ",
+    "other": "%2$s በ%1$s ደቂቃ ውስጥ"
+   }
+  },
+  "n_suhoor_title": {
+   "en": {
+    "one": "Suhoor ends in %1$s minute",
+    "other": "Suhoor ends in %1$s minutes"
+   },
+   "ar": {
+    "zero": "ينتهي السحور الآن",
+    "one": "ينتهي السحور بعد دقيقة",
+    "two": "ينتهي السحور بعد دقيقتين",
+    "few": "ينتهي السحور بعد %1$s دقائق",
+    "many": "ينتهي السحور بعد %1$s دقيقة",
+    "other": "ينتهي السحور بعد %1$s دقيقة"
+   },
+   "so": {
+    "one": "Suxuurku wuxuu dhammaanayaa %1$s daqiiqo kadib",
+    "other": "Suxuurku wuxuu dhammaanayaa %1$s daqiiqo kadib"
+   },
+   "om": {
+    "one": "Suhuurri daqiiqaa %1$s booda dhuma",
+    "other": "Suhuurri daqiiqaa %1$s booda dhuma"
+   },
+   "am": {
+    "one": "ሱሑር በ%1$s ደቂቃ ውስጥ ያበቃል",
+    "other": "ሱሑር በ%1$s ደቂቃ ውስጥ ያበቃል"
+   }
+  }
+ },
+ "widget_descriptions": {
+  "widget_prayers_desc": {
+   "en": "Classic: today's prayers with a live countdown. Resize for more detail.",
+   "ar": "كلاسيكي: صلوات اليوم مع عدّ تنازلي مباشر. كبّره لتفاصيل أكثر.",
+   "so": "Caadi: salaadaha maanta iyo tirin toos ah. Weyneey wax badan.",
+   "om": "Idilee: salaata har'aa fi lakkoofsa duubaa. Guddisi bal'inaaf.",
+   "am": "ክላሲክ፦ የዛሬ ሶላቶች ከቀጥታ ቆጠራ ጋር። ለዝርዝር ያስፉት።"
+  },
+  "widget_mihrab_desc": {
+   "en": "Mihrab: the next prayer framed in a golden arch. Resize for the full day.",
+   "ar": "محراب: الصلاة القادمة داخل قوس ذهبي. كبّره لليوم كاملًا.",
+   "so": "Mixraab: salaadda xigta oo ku jirta qaanso dahab ah. Weyneey maalinta oo dhan.",
+   "om": "Mihraaba: salaata itti aanu qaanssa warqee keessatti. Guyyaa guutuuf guddisi.",
+   "am": "ሚሕራብ፦ ቀጣዩ ሶላት በወርቃማ ቅስት ውስጥ። ለሙሉ ቀን ያስፉት።"
+  },
+  "widget_mosaic_desc": {
+   "en": "Mosaic: prayers as zellige star tiles. Resize for more detail.",
+   "ar": "فسيفساء: الصلوات كنجوم زليج. كبّره لتفاصيل أكثر.",
+   "so": "Moosayk: salaadaha oo ah xiddigo zellige ah. Weyneey wax badan.",
+   "om": "Mozaayikii: salaata akka urjii zellige. Bal'inaaf guddisi.",
+   "am": "ሞዛይክ፦ ሶላቶች እንደ ዘሊጅ ኮከቦች። ለዝርዝር ያስፉት።"
+  },
+  "widget_countdown_desc": {
+   "en": "Countdown: time left to the next prayer. Resize to show its time and Arabic name.",
+   "ar": "عدّ تنازلي: الوقت المتبقي للصلاة القادمة. كبّره لعرض وقتها واسمها.",
+   "so": "Tirin: waqtiga ka harsan salaadda xigta. Weyneey si aad u aragto waqtigeeda iyo magaceeda Carabiga.",
+   "om": "Lakkoofsa duubaa: yeroo salaata itti aanutti hafe. Yeroo fi maqaa Arabaa arguuf guddisi.",
+   "am": "ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ። ሰዓቱን እና የዓረብኛ ስሙን ለማየት ያስፉት።"
+  },
+  "widget_lantern_desc": {
+   "en": "Lantern: an ornate amber fanous frame with the next prayer and the day's times.",
+   "ar": "فانوس: إطار فانوس كهرماني مزخرف مع الصلاة القادمة وأوقات اليوم.",
+   "so": "Fanuus: fanuus cambar qurxoon oo leh salaadda xigta iyo waqtiyada maanta.",
+   "om": "Fanuusii: fanuusii ambarii miidhagaa salaata itti aanu fi yeroo har'aa wajjin.",
+   "am": "ፋኑስ፦ ያጌጠ የአምበር ፋኑስ ከቀጣዩ ሶላት እና የዕለቱ ሰዓቶች ጋር።"
+  },
+  "widget_celestial_desc": {
+   "en": "Celestial: a starry night sky with a glowing crescent and live countdown.",
+   "ar": "سماوي: سماء ليلية بالنجوم مع هلال مضيء وعدّ تنازلي.",
+   "so": "Samada: cirka habeenka oo xiddigo leh, bil dhalaalaysa iyo tirin toos ah.",
+   "om": "Samii: samii halkanii urjii qabu, baatii ifu fi lakkoofsa duubaa.",
+   "am": "ሰማያዊ፦ ከዋክብት ያሉበት የሌሊት ሰማይ ከሚያበራ ጨረቃ እና ቆጠራ ጋር።"
+  },
+  "widget_line_desc": {
+   "en": "Line: minimal, transparent text that floats on your wallpaper.",
+   "ar": "سطر: نص بسيط وشفاف يطفو على الخلفية.",
+   "so": "Xariiq: qoraal fudud oo hufan oo dul sabbaynaya sawirka gadaasha.",
+   "om": "Sarara: barreeffama salphaa fi ifaa suuraa duubaa irra jiru.",
+   "am": "መስመር፦ በግድግዳ ምስልዎ ላይ የሚንሳፈፍ ቀላል ግልጽ ጽሑፍ።"
+  },
+  "widget_pill_desc": {
+   "en": "Pill: a quiet capsule with the next prayer and countdown.",
+   "ar": "كبسولة: شكل هادئ مع الصلاة القادمة والعدّ التنازلي.",
+   "so": "Kaabsool: qaab deggan oo leh salaadda xigta iyo tirinta.",
+   "om": "Kaapsulii: boca callisaa salaata itti aanu fi lakkoofsa duubaa wajjin.",
+   "am": "ካፕሱል፦ ቀጣዩ ሶላት እና ቆጠራ ያለው ጸጥ ያለ ቅርጽ።"
+  },
+  "widget_tile_desc": {
+   "en": "Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",
+   "ar": "مربع: عدّ تنازلي للصلاة القادمة. 1×1 أو 2×2 أو اسحبه عرضًا لرؤية كل الأوقات. اختر لونه من الإعدادات، المظهر.",
+   "so": "Tile: tirinta salaadda xigta. 1x1, 2x2, ama ballaari si aad u aragto dhammaan waqtiyada. Midabkeeda ka dooro Dejinta, Muuqaalka.",
+   "om": "Tile: lakkoofsa duubaa salaata itti aanuuf. 1x1, 2x2, ykn yeroo hunda arguuf bal'isi. Halluu isaa Qindaa'ina, Bifa keessatti filadhu.",
+   "am": "Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።"
+  },
+  "widget_orbit_desc": {
+   "en": "Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",
+   "ar": "مدار: قرص يوم دائري لـ 24 ساعة. الصلوات نقاط على الحلقة، والقوس يمتلئ مع اقتراب الصلاة.",
+   "so": "Orbit: saacad wareeg ah oo 24 saac ah. Salaadaha waa dhibco, qaansaduna way buuxsantaa marka salaaddu soo dhowaato.",
+   "om": "Orbit: sa'aatii guyyaa sa'a 24 geengoo. Salaanni tuqaalee dha; salaanni yeroo dhihaatu qaanssi guutama.",
+   "am": "ምህዋር፦ ክብ የ24 ሰዓት መደወያ። ሶላቶች በቀለበቱ ላይ ነጥቦች ናቸው፤ ሶላቱ ሲቀርብ ቅስቱ ይሞላል።"
+  },
+  "widget_shamsa_desc": {
+   "en": "Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.",
+   "ar": "شمسة: نجمة ثمانية مع العدّ التنازلي. اسحبه لرؤية أوقات اليوم.",
+   "so": "Shamsa: xiddig siddeed gees leh oo tirin leh. Ballaari si aad u aragto waqtiyada maanta.",
+   "om": "Shamsa: urjii golee saddeet lakkoofsa duubaa wajjin. Yeroo har'aa arguuf bal'isi.",
+   "am": "ሸምሳ፦ ባለ ስምንት ጫፍ ኮከብ ከቆጠራ ጋር። የዕለቱን ሰዓቶች ለማየት ያስፉት።"
+  },
+  "widget_calendar_desc": {
+   "en": "Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.",
+   "ar": "تقويم: ورقة يومية بالتاريخ الهجري والصلاة القادمة. طوّله للجدول كاملًا.",
+   "so": "Kalandar: bog maalinle ah oo leh taariikhda Hijriga iyo salaadda xigta. Dheeree jadwalka oo dhan.",
+   "om": "Kaaleendara: fuula guyyaa guyyaa Hijraa har'aa fi salaata itti aanu wajjin. Sagantaa guutuuf dheeressi.",
+   "am": "ቀን መቁጠሪያ፦ የዛሬ የሂጅራ ቀን እና ቀጣይ ሶላት ያለበት ገጽ። ለሙሉ መርሐ ግብር ያርዝሙት።"
+  },
+  "widget_hilal_desc": {
+   "en": "Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.",
+   "ar": "هلال: قمر يتبع اليوم الهجري الليلة، مع العدّ التنازلي في سماء الليل. وسّعه للتاريخ الهجري.",
+   "so": "Hilaal: bil raacaysa maalinta Hijriga ee caawa, oo tirinta cirka habeenka ku jirta. Ballaari taariikhda Hijriga.",
+   "om": "Hilaal: baatii guyyaa Hijraa har'a galgalaa hordofu, lakkoofsa duubaa samii halkanii keessatti. Guyyaa Hijraatiif bal'isi.",
+   "am": "ሂላል፦ የዛሬ ማታን የሂጅራ ቀን የምትከተል ጨረቃ ከቆጠራ ጋር። ለሂጅራ ቀን ያስፉት።"
+  },
+  "widget_horizon_desc": {
+   "en": "Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.",
+   "ar": "أفق: قبة سماء بمسار الشمس. تتحرك الشمس عليها نهارًا والقمر ليلًا.",
+   "so": "Horizon: qubbad cir ah oo leh waddada qorraxda. Qorraxdu maalintii ayay ku socotaa, bishuna habeenkii.",
+   "om": "Horizon: qubbaa samii karaa aduu wajjin. Aduun guyyaa irra deemti, ji'i halkan.",
+   "am": "አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።"
+  },
+  "widget_honeycomb_desc": {
+   "en": "Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",
+   "ar": "خلية: أشكال سداسية. شكل واحد مع العدّ التنازلي، وصف من ست صلوات عند التوسيع، وخلية كاملة عند التكبير.",
+   "so": "Godka shinnida: lix-geesle. Mid tirin leh, saf lix salaadood marka la ballaariyo, god shinni marka la weyneeyo.",
+   "om": "Bocaa kanniisaa: golee jaha. Tokko lakkoofsa duubaa wajjin, yeroo bal'atu salaata jaha, yeroo guddatu boca kanniisaa.",
+   "am": "የማር እንጀራ፦ ባለ ስድስት ጎኖች። አንዱ ከቆጠራ ጋር፣ ሲሰፋ የስድስት ሶላቶች ረድፍ፣ ሲተልቅ የማር እንጀራ።"
+  },
+  "widget_radio_desc": {
+   "en": "Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",
+   "ar": "إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.",
+   "so": "Raadiyaha Quraanka: akhris toos ah, 24/7. Ka shid, jooji oo beddel qaariga shaashadda hore.",
+   "om": "Raadiyoo Qur'aanaa: qara'aa kallattii, 24/7. Fuula duraa irraa taphachiisi, dhaabi, qaarii jijjiiri.",
+   "am": "የቁርኣን ሬዲዮ፦ የቀጥታ ቂርኣት፣ 24/7። ከመነሻ ገጹ ያጫውቱ፣ ያቁሙ እና ቃሪእ ይቀይሩ።"
+  },
+  "widget_daily_desc": {
+   "en": "A verse and a dua for today, offline",
+   "ar": "آية ودعاء لليوم، دون إنترنت",
+   "so": "Aayad iyo duco maanta, internet la'aan",
+   "om": "Aayaa fi du'aa har'aa, interneetii malee",
+   "am": "የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pointed mihrab arch; stretched to the widget (scaleType fitXY). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp" android:height="120dp"
+    android:viewportWidth="100" android:viewportHeight="120">
+    <path android:fillColor="#1AE6BA5E" android:pathData="M10,120 L10,54 Q10,24 50,11 Q90,24 90,54 L90,120 Z" />
+    <path android:strokeColor="#FFE6BA5E" android:strokeWidth="1.6" android:fillColor="#00000000" android:pathData="M4,120 L4,52 Q4,16 50,3 Q96,16 96,52 L96,120" />
+    <path android:strokeColor="#80E6BA5E" android:strokeWidth="0.7" android:fillColor="#00000000" android:pathData="M10,120 L10,54 Q10,24 50,11 Q90,24 90,54 L90,120" />
+    <path android:fillColor="#FF7FE3C8" android:pathData="M50.00,15.60 L50.57,17.61 L52.40,16.60 L51.39,18.43 L53.40,19.00 L51.39,19.57 L52.40,21.40 L50.57,20.39 L50.00,22.40 L49.43,20.39 L47.60,21.40 L48.61,19.57 L46.60,19.00 L48.61,18.43 L47.60,16.60 L49.43,17.61 Z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tile widget, sand: raised rim (bezel) + gloss + recessed face. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#FFF1E6D0" android:endColor="#FFC9B48C" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="linear" android:angle="270" android:startColor="#26FFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.45" android:endColor="#00FFFFFF" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    <item android:top="6dp" android:bottom="6dp" android:left="6dp" android:right="6dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:startColor="#FFFFFBF3" android:endColor="#FFF1E5CF" />
+            <stroke android:width="1dp" android:color="#26000000" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

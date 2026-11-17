@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calendar widget: a tear-off page (binder rings, month band, big Hijri day). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal">
+<FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.36">
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/cal_page">
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.28" android:orientation="vertical" android:gravity="center" android:background="@drawable/cal_band" android:paddingLeft="8dp" android:paddingRight="8dp" android:paddingTop="5dp">
+<TextView android:id="@+id/cal_month" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:textSize="9sp" android:textColor="@color/cal_band_text" android:maxLines="1" android:includeFontPadding="false" android:gravity="center" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="6sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp" android:fontFamily="sans-serif-medium" android:text="Jumada II 1448" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.72" android:orientation="vertical" android:padding="6dp">
+<TextView android:id="@+id/cal_day" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.74" android:textSize="30sp" android:textColor="@color/cal_text" android:maxLines="1" android:includeFontPadding="false" android:gravity="center" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="14sp" android:autoSizeMaxTextSize="56sp" android:autoSizeStepGranularity="1sp" android:textStyle="bold" android:fontFeatureSettings="tnum" android:text="5" />
+<TextView android:id="@+id/cal_week" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.26" android:textSize="9sp" android:textColor="@color/cal_muted" android:maxLines="1" android:includeFontPadding="false" android:gravity="center" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="6sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp" android:text="Mon · 16 Nov" />
+</LinearLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_horizontal" android:layout_gravity="top">
+<FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+<ImageView android:layout_width="8dp" android:layout_height="13dp" android:src="@drawable/cal_ring" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+<FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1.2" />
+<ImageView android:layout_width="8dp" android:layout_height="13dp" android:src="@drawable/cal_ring" android:scaleType="fitCenter" android:importantForAccessibility="no" />
+<FrameLayout android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+</LinearLayout>
+</FrameLayout>
+</FrameLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.64" android:orientation="vertical" android:gravity="center_vertical" android:background="@drawable/cal_page" android:layout_marginLeft="6dp" android:paddingLeft="14dp" android:paddingRight="12dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+<TextView android:id="@+id/next_name" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.28" android:textSize="12sp" android:textColor="@color/cal_muted" android:maxLines="1" android:includeFontPadding="false" android:gravity="bottom|start" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="18sp" android:autoSizeStepGranularity="1sp" android:fontFamily="sans-serif-medium" android:text="Next: Asr" />
+<TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.44" android:textSize="24sp" android:textColor="@color/cal_text" android:maxLines="1" android:includeFontPadding="false" android:gravity="center_vertical|start" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="12sp" android:autoSizeMaxTextSize="40sp" android:autoSizeStepGranularity="1sp" android:textStyle="bold" android:fontFeatureSettings="tnum" android:text="1h 24m" />
+<TextView android:id="@+id/next_time" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.28" android:textSize="12sp" android:textColor="@color/cal_accent" android:maxLines="1" android:includeFontPadding="false" android:gravity="top|start" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="16sp" android:autoSizeStepGranularity="1sp" android:fontFamily="sans-serif-medium" android:text="at 3:37" />
+</LinearLayout>
+</LinearLayout>

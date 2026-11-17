@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Athan audio is looked up by name at runtime, so stop the resource
+     shrinker from deleting it. Drop athan_*.mp3 / .ogg files in this folder. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/athan*,@drawable/tile_*,@color/tile_*" />

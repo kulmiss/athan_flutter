@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Horizon 1x1: sky dome on a ground base with the countdown (the dome image keeps a 2:1 shape). -->
+<LinearLayout android:id="@+id/widget_root" xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<ImageView android:id="@+id/shape_art" android:layout_width="match_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:scaleType="fitCenter" android:src="@drawable/horizon_preview" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:background="@drawable/horizon_ground" android:padding="3dp">
+<TextView android:id="@+id/next_name" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.38" android:textSize="9sp" android:textColor="@color/horizon_muted" android:maxLines="1" android:includeFontPadding="false" android:gravity="bottom|center_horizontal" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="6sp" android:autoSizeMaxTextSize="12sp" android:autoSizeStepGranularity="1sp" android:fontFamily="sans-serif-medium" android:text="Asr" />
+<TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.62" android:textSize="15sp" android:textColor="@color/horizon_text" android:maxLines="1" android:includeFontPadding="false" android:gravity="top|center_horizontal" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="24sp" android:autoSizeStepGranularity="1sp" android:textStyle="bold" android:fontFeatureSettings="tnum" android:text="1:24" />
+</LinearLayout>
+</LinearLayout>

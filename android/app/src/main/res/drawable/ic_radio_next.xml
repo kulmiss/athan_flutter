@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Next reciter. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="@color/radio_text" android:pathData="M6,6.8 C6,6.2 6.7,5.8 7.2,6.2 L14.2,11.4 C14.6,11.7 14.6,12.3 14.2,12.6 L7.2,17.8 C6.7,18.2 6,17.8 6,17.2 Z M16,6 L18,6 L18,18 L16,18 Z" />
+</vector>

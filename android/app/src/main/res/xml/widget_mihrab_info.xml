@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resizable: the provider swaps small / medium / large layouts by size.
+     updatePeriodMillis=0: updates are pushed at each prayer time by exact
+     alarms; the Chronometer ticks the countdown with no wake-ups. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialLayout="@layout/widget_mihrab_l"
+    android:previewLayout="@layout/widget_mihrab_l"
+    android:minWidth="180dp"
+    android:minHeight="200dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="40dp"
+    android:targetCellWidth="3"
+    android:targetCellHeight="3"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:description="@string/widget_mihrab_desc"
+    android:widgetCategory="home_screen" />

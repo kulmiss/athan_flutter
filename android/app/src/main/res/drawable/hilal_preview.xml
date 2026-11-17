@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hilal placeholder until the live moon bitmap is drawn. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="@color/hilal_night" android:pathData="M50,3 A47,47 0 1,1 49.9,3 Z" />
+    <path android:fillColor="@color/hilal_gold" android:pathData="M58,8 A42,42 0 1,1 58,92 A34,42 0 1,0 58,8 Z" />
+</vector>

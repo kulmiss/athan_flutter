@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hilal 1x1: the moon with the countdown in its dark part (padding set from the phase). -->
+<FrameLayout android:id="@+id/widget_root" xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<ImageView android:id="@+id/shape_art" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/hilal_preview" android:importantForAccessibility="no" />
+<LinearLayout android:id="@+id/text_box" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="12dp">
+<TextView android:id="@+id/next_name" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.34" android:textSize="9sp" android:textColor="@color/hilal_muted" android:maxLines="1" android:includeFontPadding="false" android:gravity="bottom|center_horizontal" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="6sp" android:autoSizeMaxTextSize="12sp" android:autoSizeStepGranularity="1sp" android:fontFamily="sans-serif-medium" android:text="Asr" />
+<TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.66" android:textSize="16sp" android:textColor="@color/hilal_text" android:maxLines="1" android:includeFontPadding="false" android:gravity="top|center_horizontal" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="26sp" android:autoSizeStepGranularity="1sp" android:textStyle="bold" android:fontFeatureSettings="tnum" android:text="1:24" />
+</LinearLayout>
+</FrameLayout>

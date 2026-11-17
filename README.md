@@ -1,0 +1,710 @@
+# Salaad: Athan & Qibla
+
+| | |
+| --- | --- |
+| **Play Store name** | Salaad: Athan & Qibla |
+| **Launcher name** | Salaad (`res/values/strings.xml` → `app_name`) |
+| **Package (applicationId)** | `com.kulmis.salaad`, permanent once uploaded |
+| **Kotlin package / namespace** | `com.kulmis.athan.athan` (internal only; may differ from the applicationId) |
+
+> Why not "Athan Pro": that name belongs to an existing app by Quanticapps
+> (`com.quanticapps.athan`), so it would risk rejection for impersonation.
+
+An offline-first prayer times and Athan app for Android. Flutter for the UI, a thin native
+Kotlin layer for everything that must work in the background. Prayer times, the Athan,
+widgets and Qibla never need the internet; only the optional **Quran Radio** streams online.
+
+---
+
+## Contents
+
+1. [Quick start](#quick-start)
+2. [Features](#features)
+3. [Languages](#languages)
+4. [Ayah and Dua of the Day](#ayah-and-dua-of-the-day)
+5. [Design](#design)
+6. [Athan audio](#athan-audio)
+7. [Quran Radio](#quran-radio)
+8. [Home-screen widgets](#home-screen-widgets)
+9. [Reliability: why the Athan always sounds](#reliability-why-the-athan-always-sounds)
+10. [Performance and low-end phones](#performance-and-low-end-phones)
+11. [Updates and ratings (Google Play)](#updates-and-ratings-google-play)
+12. [Firebase: crash reports, statistics, announcements](#firebase-crash-reports-statistics-announcements)
+13. [Security and privacy](#security-and-privacy)
+14. [Project structure](#project-structure)
+15. [Accuracy](#accuracy)
+16. [Icons](#icons)
+17. [Google Play checklist](#google-play-checklist)
+
+---
+
+## Quick start
+
+From `C:\Users\faadi\StudioProjects\athan`:
+
+```powershell
+flutter pub get
+dart run flutter_launcher_icons   # launcher, adaptive and themed icons
+flutter analyze                   # should report no errors or warnings
+flutter test                      # 190+ tests: accuracy, defaults, Qibla, guards
+flutter run                       # debug on a phone
+flutter run --release             # fast build, closest to what users get
+
+# Native (Kotlin) tests: engine vs reference + alarm rules
+cd android; .\gradlew :app:testDebugUnitTest; cd ..
+
+# Release for testing on phones (one APK per CPU type, smallest)
+flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/symbols
+# Release for Google Play (needs android/key.properties)
+flutter build appbundle --release --obfuscate --split-debug-info=build/symbols
+```
+
+Budget phones (Tecno, Infinix, itel, Samsung A, Redmi) are almost all
+`app-arm64-v8a-release.apk`; very old or Android Go phones may need
+`app-armeabi-v7a-release.apk`. Keep `build/symbols` for reading crash stack traces.
+
+> **When to rebuild fully.** Changes in `lib/` (Dart) load with **R** (hot restart).
+> Changes in `android/` (Kotlin, widgets, sounds) need you to stop the app and run
+> `flutter run` again.
+
+If a package version can't be resolved: `flutter pub upgrade --major-versions`.
+
+---
+
+## Features
+
+| Area | What it does |
+| --- | --- |
+| **Home** | Location and date bar (Gregorian date, and the Hijri date with its year, e.g. "17 Jumada al-Ula 1448 AH"); the sun (or moon at night) travelling along the day's arc with a large live countdown; a **Today** row of equal prayer cards (icon, name, Arabic, time; the next one tinted gold with a countdown badge, passed ones dimmed; opens scrolled to the next prayer); 2×2 tiles with live info (Qibla bearing, the next prayer's Athan, the month, Silent on/off); the **Quran Radio** card; the **Ayah of the Day** and **Dua of the Day** cards. The previous design is saved in `backup/home_ui_2026-11-08/`. |
+| **Athan page** | A one-line summary ("The Athan plays for 4 of 5 prayers"), then one card per prayer: icon, name, Arabic, time and "in 1h 24m" (the next prayer is outlined in gold); a coloured **Athan / Notify / Off** choice (Off dims the card); and that prayer's muezzin with ▶ to listen. Tapping the muezzin opens a sheet with Full / Short, the voices (tap to choose, ▶ to listen; Fajr recordings first for Fajr), **Apply to all** (Fajr gets the matching Fajr recording) and **Done**. Sunrise has a compact card. Previews play inside the app with **no notification** (`alarm/PreviewPlayer.kt`). Older designs are in `backup/`. |
+| **Stop with volume buttons** | While an Athan plays, pressing volume up or down fades it out over 1.5 s and stops it. Works on the lock screen. |
+| **Qibla** | True north (magnetic declination from your location), fused rotation-vector sensor (accelerometer + magnetometer on phones without a gyro), tilt-proof heading, a red warning when a magnet or metal distorts the compass, and the figure-8 calibration hint. **No compass sensor** (common on budget phones): a still dial with North at the top and the Kaaba at the Qibla bearing, plus "Face the sun, then turn 120° left" (sun position from the clock and location; at night, degrees from North). A clean dial with the Kaaba on the rim and a ±3° target zone; the middle shows "Turn right 24°" or a green check with "Facing the Qibla" (with a gentle vibration). The dial glides at the screen's frame rate (readings set a target, a ticker eases toward it and stops when still). Direction and distance to Makkah sit below; a calibration hint appears only when the compass needs it. Tap the city to change it. |
+| **Monthly timetable** | Opened from the Month quick action or Settings. Cached offline for 2 months. |
+| **Default Athan** | **Nasser Al-Qatami, short** (the first two takbeers, about 13 s) for every prayer, shown at the top of the Short list with a *Default* tag. A saved "default" or a missing file also plays it (`AthanSound.defaultId` in Dart, `Sounds.DEFAULT` in Kotlin). |
+| **Athan volume and fade-in** | On the Athan page: a volume slider (10–100% of the phone's alarm volume, previews play at that level) and **Fade in**, which starts the Athan softly and rises to your volume over a quarter of the recording (about 3 s for a short Athan, at most 10 s for a full one). **Defaults: 80% volume, fade-in on.** The volume-button fade-out still works. |
+| **Ramadan** | Settings → Ramadan: **Automatic** (Hijri month 9), **Always** or **Off**. A **Suhoor reminder** 15–90 minutes before Imsak (Imsak = Fajr − 10 min) and an **Iftar alert** at Maghrib (no du'a text until you supply one). During Ramadan the home screen shows "Ramadan · Day 12" with Suhoor-ends and Iftar times. |
+| **Hijri calendar** | Settings → Prayer times → Hijri date: move the Hijri date up to 3 days earlier or later to match local moon sighting, with a live preview and "Reset to calculated date". It applies everywhere: home, Ramadan alerts, longer Isha in Ramadan, widgets, the sticky notification and the timetable. |
+| **Quran Radio** | A home card with live 24/7 recitation (Mishary Alafasy by default, 11 reciters to choose from). Plays in the background with a Stop button in its notification, pauses itself for the Athan and resumes after. See [Quran Radio](#quran-radio). |
+| **Auto-silent** | Silences the phone during prayer and restores it safely afterwards. |
+| **Travel mode** | Updates your location when you move to a new city, without using GPS. |
+| **Ayah and Dua of the Day** | Two cards on the home page, from the Qur'an only: Arabic from Tanzil and meanings from QuranEnc.com, both verbatim. Share as image, copy, bookmark, tap to expand. See [Ayah and Dua of the Day](#ayah-and-dua-of-the-day). |
+| **Languages** | English, العربية, Soomaali, Afaan Oromoo, አማርኛ. Picked on first start, changed any time in Settings, switched instantly in place. See [Languages](#languages). |
+| **Updates and ratings** | Google Play's in-app update (downloads in the background, then "Restart") and its rating window (only for regular users whose Athan works). "Rate Salaad" in Settings → About. See [Updates and ratings](#updates-and-ratings-google-play). |
+| **Firebase** | Crash reports (Crashlytics), usage statistics (Analytics) and announcements (Cloud Messaging), each with its own switch in **Settings → Privacy & data**. On by default. See [Firebase](#firebase-crash-reports-statistics-announcements). |
+| **Onboarding** | Animated 5-page walkthrough. Location is asked only on the step that needs it. |
+| **Settings** | Flat: every row opens one page, with nothing deeper. Under a summary card (location, method, reliability): **Most used** — *Athan*, *Prayer times* (method, Asr, fine-tune, Hijri date correction), *Reminders & notification* (reminder before prayer, play on silent, sticky notification), *Silent during prayer*; **More** — *Language*, *Ayah & Dua of the Day* (show/hide, saved verses), *Privacy & data* (crash reports, usage statistics, announcements), *Monthly timetable*, *Ramadan*, *Reliability*, *Appearance & widgets* (theme, clock, haptics, performance, widget colours), *About* (about, plus fold-out privacy policy, terms and recording credits). The monthly timetable also opens from the home screen's Month tile. |
+| **Appearance** | Light/dark/system theme, 24-hour clock, haptics, Performance (Auto/Lite/Full). Widget colours are under **Widgets**. |
+
+**Default method by region** (until the user picks one in Settings → Prayer times):
+**Muslim World League** (Fajr 18°, Isha 17°) for Somalia (incl. Somaliland), Ethiopia,
+Djibouti, Kenya, Uganda, Tanzania, Rwanda and Burundi, matching most published timetables
+there. Elsewhere the local convention: Yemen and Saudi Umm al-Qura, UAE Dubai, Sudan and
+Egypt Egyptian, USA/Canada ISNA, UK and Europe MWL. Asr defaults to Shafi'i (standard).
+**Cities:** 181 offline, including every Somali regional capital and diaspora hub. Search
+understands Somali spellings (*Muqdisho, Hargeysa, Boosaaso, Burco, Laascaanood,
+Gaalkacyo, Kismaayo, Baydhabo, Jabuuti*) and "Somaliland" / "Puntland".
+
+**Asr:** Standard (shadow = object length) or Hanafi (twice its length, about an hour later), chosen in Settings → Prayer times. Both the app and the native alarm engine use it.
+
+## Languages
+
+English, Arabic (العربية), Somali (Soomaali), Afaan Oromo (Afaan Oromoo) and Amharic (አማርኛ).
+
+**For users**
+- **First start:** the first screen lists every language in its own script, each with a welcome line. The phone's
+  language is pre-selected if it is one of the five, otherwise English.
+- **Picking a language:** one tap switches the whole app, then onboarding continues in that language. The picker is
+  shown once.
+- **Changing it later:** Settings → Language, or *Use phone language*. Arabic also offers Western (0123, the
+  default) or Arabic-Indic (٠١٢٣) digits.
+- **Instant switch:** nothing restarts, and nothing pops or reloads. The same screen, scroll position, open sheet,
+  text field, countdown and compass stay as they are; only the text changes. Arabic flips to right-to-left in the
+  same frame.
+  - Measured: **4 ms** to load and switch on the test machine (test `lang_switch_test.dart`, limit 100 ms).
+- **Android side:** it follows at the same moment.
+  - Notification texts and channel names change.
+  - The next-prayer notification and the radio notification are re-posted.
+  - Widgets are refreshed.
+  - Every notification built later (Athan, reminders, Suhoor, Iftar) uses the new language.
+
+**How it works**
+- **Strings:** `assets/i18n/<lang>.json`. ICU messages: `{prayer}` placeholders and plurals with real CLDR rules
+  (Arabic zero/one/two/few/many, Amharic 0–1 = one).
+- **Loader:** `lib/l10n/tr.dart`, `tr('key', {...})`. Only the chosen language is loaded (one small JSON, about 1 ms
+  to parse). `lib/l10n/lang.dart` does the in-place switch: it marks every element for rebuild, keeping all state.
+  - `MaterialApp.builder` sets the text direction.
+  - Layouts use start/end padding and alignment, so they mirror in Arabic.
+- **Native:** `android/app/src/main/res/values-{ar,so,om,am}/strings_l10n.xml`, generated by
+  `tools/l10n/gen_native.py` from `tools/l10n/native_strings.json`. Prayer, month and Hijri names come from the app's
+  JSON, so both sides match.
+  - Kotlin reads the language the app chose, not the phone's: `L10n.kt`.
+- **Fonts:**
+  - Noto Sans Ethiopic is bundled and loaded only when Amharic is used or the language list opens (no flash of
+  boxes).
+  - Android's own fonts cover Arabic.
+  - Amiri Quran is used for the Qur'an text.
+- **Never translated:** Qur'an, du'as, the Athan, hadith, dhikr, and the reciters' names. A guard test fails if
+  Arabic religious text appears in code.
+
+**Review by native speakers.** The Somali, Oromo, Amharic and Arabic files are AI drafts, marked
+`"@@status": "needs native review"`.
+
+1. **Give the reviewer two things:**
+   - `tools/l10n/review/review_<lang>.csv`: key, English, translation, an empty **correction** column, where it
+     appears, a screenshot file and notes.
+   - `tools/l10n/review/screenshots/<lang>/`: every screen, 360 px wide.
+2. **Import their corrections:** run `python3 tools/l10n/import_review.py tools/l10n/review/review_so.csv`. It
+   refuses rows that lose a placeholder.
+3. **Remake the CSVs:** run `python3 tools/l10n/export_review.py`.
+4. **Words and prayer names:** see `tools/l10n/GLOSSARY.md` (key words, prayer-name choices and the reasons, open
+   questions).
+
+**Tests**
+- `l10n_test.dart`:
+  - every key in every language, with no empty strings;
+  - placeholders kept, plurals valid;
+  - no English left behind;
+  - native strings in every language;
+  - digits, dates and the Arabic prayer-name rule.
+- `lang_switch_test.dart`:
+  - the picker is shown once;
+  - a switch keeps the route, scroll position, dialog and text field;
+  - RTL ↔ LTR switching works;
+  - the choice survives a restart;
+  - the native config carries the language.
+- `screens_test.dart`: every screen, in every language, at 360 px and 130% text, with real fonts. It fails on any
+  overflow and writes the review screenshots:
+
+  ```
+  SALAAD_SHOTS=tools/l10n/review/screenshots flutter test test/screens_test.dart
+  ```
+
+**Cost:** about +350 KB to the app download.
+- Ethiopic font: 156 KB compressed.
+- Amiri Quran font: 78 KB.
+- Five language files: about 45 KB.
+- Verses: 51 KB.
+
+Start-up adds one JSON read and parse before the first frame: 0.4–0.8 ms on a laptop, roughly 2–5 ms on a budget
+phone. Memory holds one language (about 520 strings). Measure on your phone with Settings → About → tap the version
+7 times → Diagnostics (cold start).
+
+---
+
+## Ayah and Dua of the Day
+
+Two separate cards on the home page:
+- **Ayah of the Day:** emerald.
+- **Dua of the Day:** gold, using only du'as that are in the Qur'an.
+
+**Text.** Nothing is written by AI or by hand.
+- **Arabic:** Tanzil Quran Text (Uthmani), verbatim (CC BY 3.0). Its copyright block is stored with the data.
+- **Meanings:** from QuranEnc.com, verbatim.
+
+| Language | Meaning from QuranEnc.com |
+|---|---|
+| English | Saheeh International |
+| Somali | Abdullah Hasan Yaqoub |
+| Afaan Oromo | Rowwad Translation Center |
+| Amharic | Africa Academy |
+| Arabic | the Qur'an text only (no meaning line) |
+
+Credits are in Settings → About → Credits and on every card. There are no ads anywhere.
+
+**Lists.** `tools/verse_lists.md`, references only, approved by the owner (59 ayat, 44 du'as) and kept for the
+imam to check. To change a list, edit that file, then:
+
+```
+python3 tools/quran/fetch_verses.py            # download and bundle assets/data/daily_verses.json
+python3 tools/quran/fetch_verses.py --verify   # download again, compare every character, fail on any difference
+```
+
+`--verify` also reports a newer QuranEnc version, so the meanings can be kept up to date.
+
+**Daily pick.**
+- Everyone sees the same card on the same day, offline.
+- Each list is walked with a stride coprime to its length, so every card appears once before any card repeats.
+
+**Card.**
+- Arabic in Amiri Quran, large and centred; ayah-end markers between ayat of a range (display only).
+- The meaning in the app language, falling back to English.
+- Surah name and number:ayah.
+- A source line.
+- Buttons: share as image, copy, bookmark (Settings → Ayah & Dua → Saved verses).
+- Long texts collapse; tap to expand (footnotes then show).
+- Hide both cards in Settings → Ayah & Dua of the Day.
+- Tested in all languages at 360 px and up to 2× text.
+
+**What's off.** The Daily home-screen widget is still off, because it uses the old format.
+
+---
+
+## Design
+
+One calm style across every screen, in light and dark:
+
+- **Surfaces:** flat cards in the theme's card colour with a thin border, rounded 20 to 26 px.
+- **Bottom bar:** its own raised surface (white in light mode, a lifted navy in dark), rounded 24 px top corners, a hairline top border and a soft upward shadow, so it never blends into the page. The selected tab is gold.
+- **Accent:** gold, used sparingly: the next prayer, selections, the progress bar. Selected items get a soft gold tint with gold text (prayer pills, switches, chips, segmented buttons).
+- **Labels:** small, bold, muted uppercase group labels ("PRAYERS", "ALERT"). Page titles are bold.
+- **Icons:** tinted rounded squares in lists (Settings, reliability), round buttons for actions (home shortcuts, preview play, month arrows).
+- **Headers:** the home countdown card and the Athan page's prayer card share one fixed look that never changes colour.
+
+Shared styling lives in `core/theme/app_theme.dart` (theme, segmented buttons, chips, buttons) and `core/ui/widgets.dart` (`SoftCard`, `SectionLabel`).
+
+---
+
+## Athan audio
+
+All recordings live in `android/app/src/main/res/raw/` as mono Opus `.ogg` files. Titles,
+regions, durations and licences are in `assets/data/athans.json`.
+
+| Files | What they are |
+| --- | --- |
+| `athan_<name>.ogg` | Full Athans (29). A name containing `fajr` is a Fajr version. |
+| `athan_short_<name>.ogg` | Short Athans (24): the first two takbeers only (8 to 26 s), clipped from the full ones. |
+
+**Adding a recording:** drop `athan_<name>.ogg` into `res/raw` and add an entry to
+`athans.json` for a proper title and credit. It appears in the app automatically.
+
+**Remaking the short Athans** (after adding or changing full recordings):
+
+```powershell
+python tools/make_short_athans.py   # needs Python 3, numpy and ffmpeg
+```
+
+The script finds the breath after the first two takbeers, cuts there, fades out and
+updates `athans.json`. Listen to the results: if a reciter's cut is off, set a manual cut
+time in `CUT_OVERRIDES` at the top of the script and run it again.
+
+**Licences:** only the 5 Doha recordings are clearly public domain. Check the `licence`
+field of every other recording before publishing. Short versions carry the same licence as
+the recording they were clipped from. Credits are shown in the app under **Settings → Recording
+credits & licences**.
+
+**How the volume-button stop works:** during a real or test Athan (not previews),
+`AthanService` registers a media session with a remote volume provider, so Android sends
+the volume keys to the app even when the screen is locked. As a fallback on phones that
+don't route keys, a real change in any volume level also triggers the fade-out.
+
+---
+
+## Quran Radio
+
+Live, 24/7 Quran recitation on the home screen.
+
+**The card**
+
+| State | What you see |
+| --- | --- |
+| Off | Reciter name, Arabic name and riwayah, a soft sound wave drifting slowly, ▶ |
+| Connecting | "CONNECTING" and a ring spinning around the button |
+| Playing | The card, sound wave and button **glow emerald** and breathe; red pulsing **● LIVE** dot; ripples around ■ Stop; the wave moves like a voice |
+| Athan time | Gold glow and "PAUSED FOR ATHAN"; it resumes by itself afterwards |
+| No connection | "OFFLINE · Couldn't connect, tap ▶ to retry" |
+
+The card and sheet don't name the stream provider; MP3Quran.net is credited in
+About → Recording credits and named in the privacy policy (it sees the listener's IP).
+
+**Change** opens a sheet with the reciters; tapping one plays it straight away and the app
+remembers it. The wave moves even before you press play; in Lite mode or with reduced
+motion turned on the card stays still (the playing glow remains).
+
+**Stations** (`lib/features/radio/radio_stations.dart`), all from the free
+[MP3Quran.net API](https://www.mp3quran.net/api/v3/radios), pure recitation, 128 kbps MP3:
+
+| Reciter | Riwayah |
+| --- | --- |
+| **Mishary Alafasy** (default) | Hafs |
+| Abdulrasheed Soufi | Al-Soosi from Abu Amr |
+| Abdulrasheed Soufi | Khalaf from Hamzah |
+| Maher Al-Muaiqly, Yasser Al-Dosari, Nasser Al-Qatami, Saud Al-Shuraim | Hafs |
+| Abdulbasit Abdulsamad, Muhammad Al-Minshawi, Mahmoud Al-Husary | Hafs |
+| Main radio | Many reciters |
+
+To add a reciter, copy its slug from the API (the last part of its `url`) into the list.
+
+**How it plays** (`alarm/RadioService.kt`)
+
+- A foreground media service, so it keeps playing with the screen off.
+- **One notification, not two.** When the sticky next-prayer notification is on (the
+  default), the radio merges into it instead of adding its own:
+  - collapsed: `28 min left · ▶ Mishary Alafasy`
+  - expanded: under the six prayer columns, `▶ Now playing: Mishary Alafasy · Live`
+    (or "Connecting…", or "paused for the Athan")
+  - a **Stop radio** button; when the radio stops, the line and button disappear and the
+    prayer notification stays.
+
+  Both services share that notification's id (`ID_KEEPALIVE`); the radio leaves it with
+  `STOP_FOREGROUND_DETACH`, so the prayer countdown is never removed. Turning the sticky
+  notification on or off while the radio plays moves the radio into or out of it.
+- **Sticky notification off:** the radio shows its own silent media-player notification
+  (reciter, "Quran Radio · Live", **Stop**; channel `quran_radio_v2`, default importance),
+  also on the lock screen and the quick-settings media player (Android 11+).
+- On first play the app asks for notification permission if it hasn't been given.
+- Each station has two servers. `backup.qurango.net` starts fastest (about 0.55 s in
+  testing); if it fails or takes over 12 s, `qurango.net` is tried. After that, up to 3
+  retries (2 s, 4 s, 8 s), then the card shows the offline state.
+- **Athan first:** when an Athan starts, the radio stops; 1.5 s after the Athan ends it
+  reconnects by itself. Athan previews also stop the radio, so two sounds never overlap.
+- Phone calls and navigation mute it briefly; another music app starting stops it.
+- Data: about 58 MB per hour (128 kbps). Not shown in the app.
+
+**Permissions and privacy:** `INTERNET` and `ACCESS_NETWORK_STATE` are used by the radio
+only, and only while it plays. The privacy policy (Settings → About) explains that
+MP3Quran's servers see the listener's IP address and nothing else is sent. Credits for
+MP3Quran.net are under About → Recording credits.
+
+---
+
+## Home-screen widgets
+
+Fifteen prayer widget designs, a Quran Radio widget and a Daily Ayah/Dua widget. Every widget is resizable and
+switches layout by size (live on Android 12+, by reported size on older versions). Text
+auto-sizes to fit.
+
+**Drawn art (Hilal, Horizon)** lives in `widget/art/`: the shapes go through a tiny `Gfx`
+surface, drawn with Android's Canvas on the phone (`AndroidGfx`) and with java.awt in unit
+tests (`AwtGfx`), so `WidgetArtTest` checks the moon phases and the sun's path and writes PNG
+previews to `android/app/build/widget-previews/`. Each picture is one 360 px bitmap per
+update, shared by every size.
+
+**Widget tests:** `test/widget_resources_test.dart` reads every `Spec` in `Widgets.kt` and
+checks each layout has every view its flags write to (a missing one shows "Can't load
+widget"), that every widget is registered in the manifest, and that all referenced
+resources exist.
+
+| Design | Style |
+| --- | --- |
+| Classic, Mihrab, Mosaic | Full day of prayers, Islamic geometry |
+| Countdown | "To Asr" with a large countdown |
+| Lantern, Celestial | Heavily decorated |
+| Line, Pill | Minimal |
+| **Orbit** | A true circle at any size (the face is one bitmap drawn by `OrbitDial`, shown fitCenter). A **24-hour ring**: midnight at the top, noon at the bottom; each prayer is a dot (Sunrise small and gold), the next prayer's dot is larger with a halo, a marker shows **now**, and an emerald arc fills from the last prayer to now, with a soft arc on to the next. Inside: **1×1** next prayer + "01:24" → **2×2** + "at 3:37" → **3×3+** adds the city and the Hijri date. Redrawn each minute. |
+| **Shamsa** | An **eight-point Islamic star** (gold rim, deep emerald face, fine inner star line), always in proportion. **1×1 / 2×2**: the star with the next prayer and countdown → **wide**: star on the left, the day's six times on the right (current highlighted) → **tall**: star on top, times below. |
+| **Quran Radio** *(new)* | Live recitation from the home screen: a deep-emerald card with a gold **play / stop** button. **1×1**: the button and the reciter → **2×1**: + live status ("Live", "Connecting…" with a spinner ring, "Paused for the Athan") → **4×1 and wider**: + the Arabic name and riwayah, a red **live dot**, and **◀ ▶** to change reciter. The buttons start or stop the radio directly (no need to open the app); the widget updates the moment the radio starts, stops or changes station, from anywhere (app, notification or widget). It remembers the last reciter played. `widget/RadioWidget.kt`, stations in `alarm/RadioStations.kt` (kept identical to the app's list by `radio_stations_parity_test.dart`). |
+| **Hilal** *(new)* | A **crescent moon** whose shape follows tonight's Hijri day: thin at the start of the month, fuller toward the middle, lit on the right while waxing and on the left while waning, with two small stars in the night sky. The text sits in the dark part of the moon (its padding follows the phase). **1×1**: next prayer + "01:24" → **2×2**: + "at 3:37" → **wide**: the moon beside the Hijri date (big gold day number), the next prayer and its time on a night panel. |
+| **Horizon** *(new)* | A **sky dome** (half circle) on a green ground base, like a mosque dome. The sun moves along its path from sunrise (left) to sunset (right); at night a small moon crosses a night sky. Marks on the path: Sunrise, Dhuhr, Asr, Maghrib, with Fajr and Isha on the horizon; the next prayer's mark is gold. **1×1**: dome + countdown → **2×2**: + next prayer and time → **wide**: dome on the left, the next prayer and today's sunrise / sunset on the right. |
+| **Honeycomb** *(new)* | **Hexagons** (vector, always true hexagons): **1×1** one hexagon with the countdown → **2×2** a large hexagon with the next prayer, countdown and time → **wide** the next prayer above a row of six prayer hexagons, the current one gold → **large** a big hexagon above a honeycomb of the six prayers (second row offset by half a cell). |
+| **Calendar** | A **tear-off page** with two binder rings and an emerald month band. **1×1**: the big Hijri day number → **2×2**: + Hijri month and year, weekday and Gregorian date, and the next prayer with its countdown → **wide**: the page beside a large next-prayer panel → **tall**: + the full timetable. Follows the Hijri correction setting. |
+| Tile | Transforms as you resize it: **1×1** "To Maghrib" + countdown → **2×2** adds the time and a date line ("11 Nov · 2 Jumada al-Akhirah") → **wide** adds the day's six times (current one highlighted) → **large** (about 4×3) becomes a scalloped badge with the city on top and the Gregorian and Hijri dates below. 7 colour palettes, or **auto colour** per prayer (Settings → Appearance & widgets). |
+
+Widgets update once a minute using a non-waking alarm, so they never wake the phone and
+never lag on budget devices.
+
+---
+
+## Reliability: why the Athan always sounds
+
+1. **Exact alarms, a week ahead.** Athan and notification prayers use `setAlarmClock`
+   (*Maximum reliability*, **on by default**): Android never defers, batches or rate-limits
+   it, even in deep sleep, so the Athan starts at the exact second. It shows a small alarm
+   icon in the status bar; turning it off uses `setExactAndAllowWhileIdle` instead, which
+   Doze can space a few minutes apart. Prayers set to **Off** and Sunrise use a non-waking
+   exact alarm (widgets only, no battery cost). A rolling **8-day** window (today + 7) is
+   re-armed after every prayer, at midnight, on boot, on app update, on time or timezone
+   change, on travel, and on every settings change. At most ~184 alarms, well under
+   Android's 500 limit. Rules are unit-tested (`AlarmSchedulerRulesTest`).
+   - An alarm delivered **more than 10 min late** (phone off, battery saver) plays no loud
+     Athan at the wrong time but still shows a silent "It's time for …" notification
+     (up to 2 h late).
+   - The boot / time-change receiver is exported (system broadcasts need it) but ignores
+     anything except the expected system actions.
+2. **Native-only background path.** The Kotlin engine recomputes prayer times from a JSON
+   snapshot of your settings, so Flutter never starts in the background.
+3. **Athan playback** runs in a short-lived `mediaPlayback` foreground service. It stops
+   when the Athan ends, after 7 minutes, when you tap Stop, or when you press a volume
+   button.
+4. **Keep Athan running** (on by default): a small native foreground service with a pinned,
+   silent notification:
+   - **Collapsed** (standard Android layout): city · "Maghrib 6:02 PM" · live countdown,
+     then "28 min left" on the second line.
+   - **Expanded** (`res/layout/notif_next_expanded.xml`): Hijri date with year and "To Maghrib"
+     with a live countdown, then the six prayers in columns; the current one is in orange
+     (bright on dark shades, deep on light ones).
+   - **Status-bar icon:** an outlined crescent (`res/drawable/ic_stat_crescent.xml`) while
+     the next prayer is an hour or more away. Under an hour it becomes a solid mosque
+     (two minarets, low dome) with the minutes left cut out of its body ("55", "09"),
+     redrawn each minute. Other notifications use the mosque icon (`ic_stat_waqt.xml`).
+
+   The countdown is drawn by Android only while the shade is open. A non-waking minute
+   alarm re-posts the notification while the phone is awake, so it costs nothing asleep.
+   It restarts itself if swiped away, and a 30-minute watchdog alarm brings it back. To
+   hide it, long-press the notification and turn off the "Next prayer" channel.
+5. **Reliability checklist** (Settings → Reliability): notifications, alarms & reminders,
+   unrestricted battery, Do Not Disturb access (for full silent), Maximum reliability, and
+   a **Test the Athan** button that plays a real Athan 10 seconds later. Aggressive
+   brands (Tecno / Infinix / itel, Xiaomi / Redmi / Poco, Samsung, Oppo / Realme, Vivo,
+   Huawei / Honor, OnePlus…) get their autostart screen and a dontkillmyapp.com guide.
+6. **Diagnostics** (Settings → About → tap *Version* 7 times): measured on the phone itself:
+   Athan delay (due time → first sound, target < 1 s), alarm delivery delay, cold start
+   (process start → first frame) and Qibla fps, plus a 15-second lock-screen Athan test and
+   **Copy report**. Stored only on the phone (`alarm/Diagnostics.kt`).
+
+---
+
+## Performance and low-end phones
+
+- **Instant start:** the first frame needs only two Hive reads (opened in parallel with the
+  device-tier check) and a cached month lookup. Location, native sync and content load
+  after the first frame. Measure it on your phone in Diagnostics.
+- **Cheap updates:** countdowns repaint only their own text; whole cards rebuild only when
+  the prayer changes. Hidden tabs stop ticking and the compass unsubscribes from sensors.
+- **Lite mode** (Settings → Appearance → Performance): **Auto** turns it on for phones with
+  under ~3.5 GB RAM, 4 or fewer cores, or Android 9 and older. Lite removes blur, glows,
+  shadows, background patterns and heavy animations.
+- Release builds use R8 and resource shrinking. minSdk 24.
+- **Size:** the 54 bundled Athan recordings (mono Opus, 35–49 kbps) are 33 MB of the app;
+  everything else is about 2 MB plus the Flutter engine. Build per ABI
+  (`--split-per-abi`, or an App Bundle) so each phone downloads only its own engine.
+
+## Updates and ratings (Google Play)
+
+Both use the Google Play Store app on the phone (`lib/platform/store.dart`, packages
+`in_app_update` and `in_app_review`). Salaad sends no personal data and never sees ratings.
+They only work in a copy installed from Google Play; debug builds, sideloaded APKs and tests
+skip them quietly.
+
+**In-app update**
+
+| When | What happens |
+| --- | --- |
+| App start, at most every 12 hours | Salaad asks Play if a newer version exists. |
+| Normal update | Play's **flexible** update: Play asks once, downloads in the background while the app keeps working, then a bar says "A new version of Salaad is ready" with **Restart**. |
+| Critical fix (Play priority **4 or 5**) | Play's **immediate** full-screen update. |
+| User says "No thanks" | Not asked again about that version for 3 days (critical fixes are never held back). |
+| Download finished but app was closed | The Restart bar shows on the next start. |
+
+Set the priority when you release (Play Developer API `inAppUpdatePriority`, 0–5). Use 4–5
+only for prayer-time or Athan fixes that must reach everyone.
+
+**In-app review (rating window)**
+
+Shown 8 seconds after Home opens, only when **all** of these are true:
+
+- the app was used on at least **5 different days**, and at least **7 days** have passed since the first;
+- the reliability check is all green (nobody is asked while their Athan is being blocked);
+- at least **120 days** since the last ask, and at most **3 asks** ever;
+- the person is still on Home.
+
+Google also limits how often the window really appears, so sometimes nothing shows. That is
+normal. **Settings → About → Rate Salaad** always opens the Play Store page.
+
+What Salaad stores (Hive `settings` box, key `store_state`, on the phone only): first day of
+use, number of days used, last rating ask, number of asks, last update check, and a declined
+version. The rules are pure functions (`ReviewPolicy`, `UpdatePolicy`) tested in
+`test/store_test.dart`.
+
+**Testing it:** upload a build to an internal testing track in the Play Console, install it
+from Play, then upload a higher `versionCode`. In-app review never shows a real window in
+internal app sharing; use internal testing (the window shows but nothing is posted).
+
+## Firebase: crash reports, statistics, announcements
+
+Firebase project **`salaad-be769`**, config in `android/app/google-services.json`. Code:
+`lib/platform/telemetry.dart`. Without the JSON file the app still builds and runs, and
+Firebase stays off (the Gradle plugins are applied only when the file exists).
+
+| Part | What it sends | Switch (default) |
+| --- | --- | --- |
+| **Crashlytics** | Crashes in Dart and Kotlin (also from Athan alarms with the app closed): stack trace, phone model, Android/app version, free memory and storage, random installation ID, app language. | Send crash reports (**on**) |
+| **Analytics** | Screen views (`home`, `qibla`, `settings`) and a few events (below), app version, phone model, language, random app ID. Google adds country/region from the connection. **No advertising ID** (`AD_ID` permission removed, ad signals off). | Share usage statistics (**on**) |
+| **Cloud Messaging** | A random token so messages can arrive. Topics: `all`, `updates`, `lang_<code>`. | Announcements (**on**) |
+
+**Events** (never location, names or free text):
+
+| Event | Parameters |
+| --- | --- |
+| `language_set` | `language` (en, ar, so, om, am) |
+| `athan_mode_set` | `prayer`, `mode` |
+| `radio_play` | `station`, `started` (1/0) |
+| `daily_share`, `daily_copy`, `daily_bookmark` | `kind` (ayah / dua) |
+
+**Nothing is sent before the switches are read.** All three are off in
+`AndroidManifest.xml`; the app turns each one on (or keeps it off) after the first frame.
+The SDKs remember the choice, so later starts and background alarms follow it.
+Turning Announcements off unsubscribes the topics and deletes the token.
+
+**Sending an announcement** (Firebase console → Messaging → New campaign → Notifications):
+
+| To reach | Target: Topic |
+| --- | --- |
+| Everyone | `all` |
+| Everyone, about a new version | `updates`, plus custom data `type` = `update` (tapping it opens the Play Store page) |
+| Any topic, with a web page | add custom data `url` = `https://…` (tapping it opens that page in the browser; only `https` links) |
+| One language | `lang_en`, `lang_ar`, `lang_so`, `lang_om` or `lang_am` |
+
+Write each message in the language of its topic. Messages show on the **Announcements**
+channel with the crescent icon; while the app is open they appear as a bar at the bottom.
+Don't put religious text (du'as, verses) in announcements unless it is from a verified source.
+
+**Firebase console settings to make once:**
+- Analytics → Admin → Data retention: **2 months** (the privacy policy says so).
+- Analytics → Admin → Data collection: leave **Google signals off**.
+- Crashlytics keeps crash reports for 90 days (fixed).
+
+**Release builds and readable stack traces:**
+- Kotlin: the Crashlytics Gradle plugin uploads the R8 mapping file automatically.
+- Dart (built with `--obfuscate --split-debug-info=build/symbols`): upload the symbols
+  after each release build, with the Firebase CLI:
+  `firebase crashlytics:symbols:upload --app=<Android app ID from google-services.json> build/symbols`
+
+**Checking it works:** run a release or profile build on a phone, open the app, then:
+- Crashlytics: a crash appears in the console after the next app start (test with a
+  temporary `FirebaseCrashlytics.instance.crash()` call, then remove it).
+- Analytics: Firebase console → Analytics → DebugView, after
+  `adb shell setprop debug.firebase.analytics.app com.kulmis.salaad`.
+- Messaging: send a test message to topic `all`.
+
+**Cold start:** Firebase starts natively when the app process starts (about 10–30 ms on a
+budget phone). The Dart part runs after the first frame, so the first screen is not delayed.
+
+## Security and privacy
+
+- **Permissions:** coarse location only (precise and background location are explicitly
+  removed from the merged manifest), internet for Quran Radio and Firebase, no advertising
+  ID (`AD_ID` removed), and the alarm,
+  notification and foreground-service permissions the Athan needs.
+- **No cloud backup:** settings include your location, so Google cloud backup is off
+  (`allowBackup=false`, `res/xml/data_extraction_rules.xml`); phone-to-phone transfer
+  still copies settings.
+- **Network:** HTTPS only, system certificate authorities only
+  (`res/xml/network_security_config.xml`). The app calls no API of its own, so there is
+  nothing to pin.
+- **Exported components:** only the launcher activity, the widget providers and the
+  boot/time receiver (which accepts only the expected system actions).
+- **Release:** R8 + `--obfuscate --split-debug-info`; release signing from
+  `android/key.properties` (git-ignored). No secrets in the code (scanned).
+- No accounts or ads. Firebase (crash reports, usage statistics, announcements) can each be
+  turned off in Settings → Privacy & data; see [Firebase](#firebase-crash-reports-statistics-announcements).
+  No secrets are stored on the phone, so no root check is needed.
+  `google-services.json` holds only public client identifiers; it is safe in the repo.
+- In-app update and the rating window go through the Google Play Store app, not through
+  Salaad's internet use. The privacy policy has a section on this ("Updates and ratings").
+
+---
+
+## Project structure
+
+```
+lib/
+  main.dart, app.dart          Start-up and MaterialApp
+  core/prayer/                 Prayer engine, calculation methods, Hijri, Qibla
+  core/theme/                  Colours and themes (WaqtColors)
+  core/ui/                     Shared widgets, haptics, Perf (Lite mode)
+  data/                        Settings, schedule cache, location, cities, daily content,
+                               Athan catalogue
+  platform/native_bridge.dart  Calls into Kotlin
+  platform/store.dart          Google Play in-app update and rating window
+  platform/telemetry.dart      Firebase: crash reports, usage statistics, announcements
+  state/providers.dart         Riverpod state
+  features/
+    home/                      home_v3.dart (sun arc, prayer cards, shortcut tiles),
+                               next_card.dart (top bar), daily card
+    settings/                  Settings pages, Athan page, reliability checklist,
+                               location sheet
+    radio/                     Quran Radio card, station list
+    qibla/, timetable/, onboarding/, shell/
+
+android/app/src/main/kotlin/com/kulmis/athan/athan/
+  MainActivity.kt              Method and event channels
+  OemSettings.kt               Brand-specific battery/autostart help
+  engine/                      Kotlin mirror of the prayer engine + settings snapshot
+  alarm/AlarmScheduler.kt      Exact alarms, watchdog, widget tick
+  alarm/AlarmReceiver.kt       Prayer, reminder, silent, boot and time-change handling
+  alarm/AthanService.kt        Athan playback, volume-button fade-out stop
+  alarm/PreviewPlayer.kt       In-app previews (no notification, no service)
+  alarm/Diagnostics.kt         On-phone measurements (Athan delay, cold start)
+  alarm/RadioService.kt        Quran Radio streaming (failover, pauses for the Athan)
+  alarm/KeepAliveService.kt    Keep Athan running
+  alarm/Notifier.kt            Notification channels and notifications
+  alarm/SilentController.kt    Auto-silent and travel mode
+  widget/Widgets.kt            All home-screen widgets
+  widget/OrbitDial.kt          Draws the Orbit widget's 24-hour dial (unit-tested geometry)
+  sensors/HeadingStreamHandler.kt  Tilt-proof compass heading
+
+tools/make_short_athans.py     Builds the short (takbeer) Athans
+tools/make_reference_times.py  Builds test/fixtures/reference_times.json (adhan library)
+tools/pending_review/          AI-drafted Daily Ayah & Dua, NOT shipped (see its README)
+test/                          Dart tests (engine vs reference, defaults, Qibla, widget layouts, guards)
+android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, Orbit dial)
+backup/                        Earlier UI designs, kept for reference (not compiled)
+```
+
+---
+
+## Accuracy
+
+**Tested against an independent library.** `test/reference_times_test.dart` (Dart) and
+`PrayerEngineReferenceTest.kt` (the native engine that fires the alarms) compare every
+prayer with the `adhan` reference library (Batoul Apps, via adhanpy) for Mogadishu,
+Hargeisa, Djibouti, Jigjiga, Addis Ababa, Nairobi, Kampala, Dar es Salaam, Makkah, London,
+Minneapolis and Oslo, in January, June, September and December and on the 2026 daylight-saving
+change days (US 8 Mar / 1 Nov, EU 29 Mar / 25 Oct), Shafi'i and Hanafi Asr: 128 days.
+Result: **within 1 minute** everywhere in East Africa, Makkah and London. Far from the
+equator the libraries' solar formulas differ by up to 3 min for Fajr, Isha and Asr (Oslo)
+and 2 min for Asr (Minneapolis), the known spread between published libraries. Spot check
+against SearchTruth's published Mogadishu timetable (MWL, June 2026): all within 1 minute.
+Regenerate the fixture with `python3 tools/make_reference_times.py` (needs `pip install
+adhanpy`).
+
+Times are absolute instants (computed in UTC from the location), so time zones and daylight
+saving can't shift them: travel or a DST change only changes how they are displayed.
+
+The engine uses the standard astronomical method (as PrayTimes and adhan do), with two
+refinement passes, high-latitude rules and a polar fallback (nearest 65° latitude). It was
+checked against published times for London, Oslo and the Makkah Umm al-Qura timetable.
+`flutter test` covers these cases.
+
+---
+
+## Icons
+
+- `assets/icon/app_icon_source.svg` is the master artwork: a golden mihrab arch around a
+  domed mosque with twin minarets and a crescent, on the app's navy gradient (`#1B3854` → `#0B1220`), matching the app. The launch (splash) screen shows the same icon on a navy disc (`drawable/ic_splash.xml`).
+- `dart run flutter_launcher_icons` generates every launcher, adaptive and themed icon.
+- `res/drawable/ic_stat_waqt.xml` is the white status-bar icon: the mosque silhouette.
+
+---
+
+## Google Play checklist
+
+- [ ] Declare `USE_EXACT_ALARM` in the Play Console (allowed for alarm apps).
+- [ ] Justify `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` (time-critical alarms).
+- [ ] Declare `FOREGROUND_SERVICE_SPECIAL_USE` (Keep Athan running) with a description and
+      a short video.
+- [ ] **Release signing:** create an upload key and `android/key.properties` (see the comment
+      at the top of `android/app/build.gradle.kts`). Without it the release build is signed
+      with the debug key, which Play rejects.
+- [ ] `USE_EXACT_ALARM` is reserved for alarm-clock / calendar apps. If Play doesn't accept
+      an Athan app under it, switch to `SCHEDULE_EXACT_ALARM` (user-granted; the reliability
+      checklist already guides the user to allow it).
+- [x] `applicationId` set to `com.kulmis.salaad`; app name "Salaad" (Play title "Salaad: Athan & Qibla").
+- [x] iOS bundle ID also set to `com.kulmis.salaad` (iOS build itself is not ready yet).
+- [x] App icon recoloured to the app's navy theme (`#1B3854` → `#0B1220`) with the same gold mosque; Play icon ready at `assets/icon/play_store_icon_512.png`.
+- [x] Play listing text (simple English): `tools/store/listing_en.md` (name, short and full description).
+- [x] 8 phone screenshots (1080×1920) in `store/screenshots/en/`. To remake them after UI changes:
+      `TZ=Africa/Mogadishu SALAAD_STORE=build/store_raw SALAAD_STORE_LANG=en flutter test test/store_shots_test.dart`,
+      then `python3 tools/store/screenshots.py en` (captions are at the top of that script).
+- [x] Play store art in `assets/icon/512/`: `play_store_icon_512.png` (app icon) and `play_feature_graphic_1024x500.png` (featured graphic; made by `tools/store/feature_graphic.py`).
+- [x] Launch (splash) icon now matches the app icon: navy disc + gold mosque, same on Android 7–11 and 12+ (`drawable/ic_splash.xml`).
+- [ ] Confirm the licence of every bundled recording.
+- [ ] Quran Radio: send MP3Quran.net (mp3quran.net@gmail.com) a short courtesy note that
+      the app uses their public radio API, with credit.
+- [ ] **Data safety form (changed by Firebase).** Declare as *collected*, not shared, encrypted in
+      transit, processed by a service provider (Google), and that users can turn it off:
+      - App info and performance: **Crash logs**, **Diagnostics** (purpose: analytics / app functionality).
+      - App activity: **App interactions** (purpose: analytics).
+      - Device or other IDs: **Device or other IDs** (Firebase installation ID; purpose: analytics, app functionality / messaging).
+      - Location: **no** (Google's country estimate from IP is not app-collected location).
+      - Not collected: advertising ID, name, email, precise or approximate location from the app.
+      In-app update and review are Google Play features and don't change this.
+- [ ] Play Console → App content → **Advertising ID**: "No" (the permission is removed).
+- [ ] Firebase console: Analytics data retention **2 months**; Google signals **off**.
+- [x] Firebase (Crashlytics, Analytics, Cloud Messaging) added with switches; privacy policy,
+      About and footer updated in all 5 languages.
+- [x] In-app update and in-app review added (`lib/platform/store.dart`). Test them on an
+      internal testing track; set `inAppUpdatePriority` 4–5 only for critical fixes.
+- [ ] Foreground service type `mediaPlayback` is used by both the Athan and the radio.
+- [ ] Review the in-app **Privacy policy** and **Terms of use** (Settings → About) with someone qualified,
+      add a contact email, and link the same privacy policy in the Play Console.
