@@ -261,3 +261,21 @@ Cause: the app is portrait-only (`screenOrientation="portrait"`), and Play then 
 portrait screen as required. Fix (from 1.70.0+170): the manifest declares
 `<uses-feature android:name="android.hardware.screen.portrait" android:required="false" />`.
 `test/play_policy_test.dart` checks that no hardware feature is ever required.
+
+## Release 1.80.0 (180): widgets
+
+Salaad is live, so this goes out in steps. Release notes: `tools/store/release_notes_1.80.md`.
+
+1. **Build** (version is already `1.80.0+180` in `pubspec.yaml`):
+   `flutter build appbundle --release --obfuscate --split-debug-info=build/symbols`
+2. **Internal testing first.** Upload the `.aab` to Testing → Internal testing, install it on your
+   phone from the Play link, and go through the phone checklist (Salaad project,
+   `claude/widgets-phone-test.md`). Also install it over the old version on a phone that
+   already has widgets placed: none may show "Problem loading widget".
+3. **Production, staged:** create the Production release from the same build and start at
+   **10 %**. Wait 2–3 days, then **50 %**, then **100 %**.
+4. **Watch before each step:** Play Console → Quality → Android vitals (crash rate and ANRs, compared
+   with 1.70) and Firebase Crashlytics (filter by version 1.80.0; look for anything in
+   `com.kulmis.salaad.widget`). If crashes rise or widget errors appear, **halt the rollout**
+   (Production → Manage → Halt) and fix first.
+5. App size: 1.70 arm64 APK 52.0 MB → 1.80 about 52.1 MB.
