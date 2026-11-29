@@ -50,6 +50,18 @@ object L10n {
     internal fun canReuse(cachedFor: String?, cachedLocale: String?, wanted: String): Boolean =
         cachedFor == wanted && cachedLocale == wanted
 
+    /**
+     * [base] in the app's language and direction, for native screens (the
+     * widget settings): their XML strings and layout follow the app, not the phone.
+     */
+    fun wrap(base: Context): Context {
+        val locale = Locale(lang(base))
+        val conf = Configuration(base.resources.configuration)
+        conf.setLocale(locale)
+        conf.setLayoutDirection(locale)
+        return base.createConfigurationContext(conf)
+    }
+
     /** Right-to-left app languages (pure rule, tested). */
     fun isRtl(lang: String): Boolean = lang == "ar"
 

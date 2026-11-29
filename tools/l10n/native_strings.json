@@ -454,6 +454,34 @@
    "so": "%1$s %2$s, %3$s kadib",
    "om": "%1$s sa'aatii %2$s, %3$s booda",
    "am": "%1$s %2$s ላይ፣ በ%3$s ውስጥ"
+  },
+  "w2s_title": {
+   "en": "Widget settings",
+   "ar": "إعدادات الأداة",
+   "so": "Dejinta widget-ka",
+   "om": "Qindaa'ina widget-ii",
+   "am": "የዊጀት ቅንብሮች"
+  },
+  "w2s_theme": {
+   "en": "Theme",
+   "ar": "المظهر",
+   "so": "Muuqaalka",
+   "om": "Bifa",
+   "am": "ገጽታ"
+  },
+  "w2s_you": {
+   "en": "Material You (wallpaper colours)",
+   "ar": "Material You (ألوان الخلفية)",
+   "so": "Material You (midabada sawirka gadaal)",
+   "om": "Material You (halluu suuraa duubaa)",
+   "am": "Material You (የግድግዳ ምስል ቀለሞች)"
+  },
+  "w2s_opacity": {
+   "en": "Background",
+   "ar": "الخلفية",
+   "so": "Asalka",
+   "om": "Duuba",
+   "am": "ዳራ"
   }
  },
  "plurals": {

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stand-in wallpaper behind the live preview, so the background opacity is visible. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="315" android:endColor="#FF3D6B66" android:startColor="#FF8B6F9E" />
+    <corners android:radius="16dp" />
+</shape>

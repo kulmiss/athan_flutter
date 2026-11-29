@@ -125,6 +125,30 @@ void main() {
     }
   });
 
+  test('right-to-left: the app supports RTL, so Arabic widgets and notifications mirror', () {
+    // Without this, Android ignores every layout direction the widgets set.
+    expect(manifest, contains('android:supportsRtl="true"'));
+  });
+
+  test('widget settings: every widget that opens it points to the registered activity', () {
+    const activity = 'com.kulmis.salaad.widget.WidgetSettingsActivity';
+    expect(manifest, contains('android:name=".widget.WidgetSettingsActivity"'));
+    expect(manifest, contains('android.appwidget.action.APPWIDGET_CONFIGURE'));
+    final infos = Directory('$res/xml').listSync().whereType<File>().where((f) => f.path.endsWith('_info.xml'));
+    var withSettings = 0;
+    for (final f in infos) {
+      final xml = f.readAsStringSync();
+      final m = RegExp(r'android:configure="([\w.]+)"').firstMatch(xml);
+      if (m == null) continue;
+      withSettings++;
+      expect(m.group(1), activity, reason: f.path);
+      // Android 12+: placing works without the screen; it stays reachable later.
+      expect(xml, contains('reconfigurable'), reason: f.path);
+      expect(xml, contains('configuration_optional'), reason: f.path);
+    }
+    expect(withSettings, 8); // Today, Countdown, Minimal, Glass, Clock + 3 merged into Today/Countdown
+  });
+
   test('every widget receiver class exists in Kotlin', () {
     final all = Directory('android/app/src/main/kotlin/com/kulmis/salaad/widget')
         .listSync(recursive: true)

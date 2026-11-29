@@ -463,6 +463,16 @@ object WidgetUpdater {
         }
     }
 
+    /** The provider class of a placed widget, if it is one of ours. */
+    fun providerOf(ctx: Context, id: Int): Class<out AppWidgetProvider>? {
+        val name = AppWidgetManager.getInstance(ctx)?.getAppWidgetInfo(id)?.provider?.className ?: return null
+        return PRAYER_PROVIDERS.keys.firstOrNull { it.name == name }
+    }
+
+    /** Today's real data for the settings preview (null: no location yet). */
+    fun previewModel(ctx: Context, o: W2Options): W2Model? =
+        Store.config(ctx)?.let { v2Model(ctx, snapshot(ctx, it), o) }
+
     private fun v2Model(ctx: Context, s: Snapshot, o: W2Options): W2Model {
         val now = System.currentTimeMillis()
         val names = L10n.prayers(ctx).toList()
@@ -634,7 +644,7 @@ object WidgetUpdater {
         return L10n.digits(ctx, "%d:%02d".format(java.util.Locale.ROOT, h12, m))
     }
 
-    private fun openApp(ctx: Context): PendingIntent = PendingIntent.getActivity(
+    fun openApp(ctx: Context): PendingIntent = PendingIntent.getActivity(
         ctx, 2, Intent(ctx, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
         PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
     )

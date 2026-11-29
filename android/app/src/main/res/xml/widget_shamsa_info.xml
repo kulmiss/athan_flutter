@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Merged into another widget: kept so placed widgets keep working, hidden from the widget list (Android 9+). -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="com.kulmis.salaad.widget.WidgetSettingsActivity"
     android:initialLayout="@layout/w2_root"
     android:previewImage="@drawable/w2_preview_countdown"
     android:minWidth="110dp"
@@ -13,4 +14,4 @@
     android:updatePeriodMillis="0"
     android:description="@string/widget_countdown_desc"
     android:widgetCategory="home_screen"
-    android:widgetFeatures="hide_from_picker" />
+    android:widgetFeatures="reconfigurable|configuration_optional|hide_from_picker" />
