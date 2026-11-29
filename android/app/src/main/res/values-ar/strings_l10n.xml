@@ -62,6 +62,10 @@
     <string name="rw_play_desc">تشغيل %1$s</string>
     <string name="n_ch_news">الأخبار والتنبيهات</string>
     <string name="n_ch_news_desc">العيد ورمضان وتحديثات التطبيق المهمة</string>
+    <string name="w2_in">بعد %1$s</string>
+    <string name="w2_next_prayer">الصلاة القادمة</string>
+    <string name="w2_set_location">افتح التطبيق لتحديد موقعك</string>
+    <string name="w2_a11y">%1$s الساعة %2$s، بعد %3$s</string>
     <string name="w_daily_ayah">آية اليوم</string>
     <string name="w_daily_dua">دعاء اليوم</string>
     <string name="w_daily_ref">سورة %1$s %2$s</string>

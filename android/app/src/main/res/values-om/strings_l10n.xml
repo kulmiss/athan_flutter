@@ -62,6 +62,10 @@
     <string name="rw_play_desc">%1$s taphachiisi</string>
     <string name="n_ch_news">Odeeffannoo</string>
     <string name="n_ch_news_desc">Iidaa, Ramadaana fi haaromsa appichaa barbaachisaa</string>
+    <string name="w2_in">%1$s booda</string>
+    <string name="w2_next_prayer">Salaata itti aanu</string>
+    <string name="w2_set_location">Bakka kee murteessuuf Salaad bani</string>
+    <string name="w2_a11y">%1$s sa\'aatii %2$s, %3$s booda</string>
     <string name="w_daily_ayah">AAYAA HAR\'AA</string>
     <string name="w_daily_dua">DU\'AA HAR\'AA</string>
     <string name="w_daily_ref">%1$s %2$s</string>

@@ -62,6 +62,10 @@
     <string name="rw_play_desc">Shid %1$s</string>
     <string name="n_ch_news">Ogeysiisyada guud</string>
     <string name="n_ch_news_desc">Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka</string>
+    <string name="w2_in">%1$s kadib</string>
+    <string name="w2_next_prayer">Salaadda xigta</string>
+    <string name="w2_set_location">Fur Salaad si aad u dejiso goobtaada</string>
+    <string name="w2_a11y">%1$s %2$s, %3$s kadib</string>
     <string name="w_daily_ayah">AAYADDA MAANTA</string>
     <string name="w_daily_dua">DUCADA MAANTA</string>
     <string name="w_daily_ref">%1$s %2$s</string>

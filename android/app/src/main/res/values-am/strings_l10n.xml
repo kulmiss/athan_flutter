@@ -62,6 +62,10 @@
     <string name="rw_play_desc">%1$sን አጫውት</string>
     <string name="n_ch_news">ዜና እና ማሳሰቢያዎች</string>
     <string name="n_ch_news_desc">ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች</string>
+    <string name="w2_in">በ%1$s ውስጥ</string>
+    <string name="w2_next_prayer">ቀጣዩ ሶላት</string>
+    <string name="w2_set_location">ቦታዎን ለማዘጋጀት Salaadን ይክፈቱ</string>
+    <string name="w2_a11y">%1$s %2$s ላይ፣ በ%3$s ውስጥ</string>
     <string name="w_daily_ayah">የዕለቱ አንቀጽ</string>
     <string name="w_daily_dua">የዕለቱ ዱዓ</string>
     <string name="w_daily_ref">%1$s %2$s</string>

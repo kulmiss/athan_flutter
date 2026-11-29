@@ -426,6 +426,34 @@
    "so": "Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka",
    "om": "Iidaa, Ramadaana fi haaromsa appichaa barbaachisaa",
    "am": "ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች"
+  },
+  "w2_in": {
+   "en": "in %1$s",
+   "ar": "بعد %1$s",
+   "so": "%1$s kadib",
+   "om": "%1$s booda",
+   "am": "በ%1$s ውስጥ"
+  },
+  "w2_next_prayer": {
+   "en": "Next prayer",
+   "ar": "الصلاة القادمة",
+   "so": "Salaadda xigta",
+   "om": "Salaata itti aanu",
+   "am": "ቀጣዩ ሶላት"
+  },
+  "w2_set_location": {
+   "en": "Open Salaad to set your location",
+   "ar": "افتح التطبيق لتحديد موقعك",
+   "so": "Fur Salaad si aad u dejiso goobtaada",
+   "om": "Bakka kee murteessuuf Salaad bani",
+   "am": "ቦታዎን ለማዘጋጀት Salaadን ይክፈቱ"
+  },
+  "w2_a11y": {
+   "en": "%1$s at %2$s, in %3$s",
+   "ar": "%1$s الساعة %2$s، بعد %3$s",
+   "so": "%1$s %2$s, %3$s kadib",
+   "om": "%1$s sa'aatii %2$s, %3$s booda",
+   "am": "%1$s %2$s ላይ፣ በ%3$s ውስጥ"
   }
  },
  "plurals": {
