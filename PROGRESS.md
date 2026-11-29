@@ -2,7 +2,27 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: Qibla compass not moving on a Tecno phone (29 Nov 2026)
+## Current task: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
+
+📍 Now: Step 3 of 9 — Build the widget design system
+📊 Progress: ▓▓░░░░░░░░ 20% done / 80% left
+✅ Just finished: inventory (17 widgets), plan approved, baseline pushed, 3 live fixes (frozen countdown, RTL, phone-language redraw)
+⏭️ Next: shared design system + the 12 widgets
+⚠️ Waiting for me: GitHub billing (Actions won't start: "recent account payments have failed"), so checks run locally
+⏱️ Time left (estimate): several working sessions
+
+- [x] 1. Inventory of the 17 widgets; 12 approved; removed 6 stay working and hidden (Android 9+)
+- [x] 2. Baseline commit pushed (`4bbc85a`); branch `widgets-12`; draft PR #1; CI workflow added
+- [x] 2a. Live fixes: tick list missed Hilal/Horizon/Honeycomb; RTL from app language; redraw on phone-language change
+- [ ] 3. Design system: tokens (light, dark, system, Material You on 12+), opacity, shared building blocks (nested RemoteViews)
+- [ ] 4. The 12 widgets, each with layouts per size (1x1 … 5x2/4x4), Android 12+ size maps and 8–11 size picking
+- [ ] 5. Widget settings when placing (theme, opacity, Hijri, sunrise, 12/24 h), reconfigurable
+- [ ] 6. Old providers: Mosaic, Honeycomb → Today; Lantern → Mihrab; Celestial → Hilal; Orbit → Day path; Shamsa → Countdown (kept, hidden from picker on 9+)
+- [ ] 7. Previews, TalkBack descriptions, texts in 5 languages (marked for native review)
+- [ ] 8. Tests: layout choice per size, texts per language, Hijri, next prayer across midnight/time zones; screenshot contact sheet; release build; app size
+- [ ] 9. Report `claude/widgets-report.md`, phone checklist `claude/widgets-phone-test.md`, version bump, release notes
+
+## Earlier: Qibla compass not moving on a Tecno phone (29 Nov 2026)
 
 📍 Now: Step 3 of 3 — Checks and docs
 📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
