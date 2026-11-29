@@ -4,20 +4,20 @@ Updated after every finished step. Newest task at the top.
 
 ## Current task: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
 
-📍 Now: Step 5 of 9 — Widget settings when placing
-📊 Progress: ▓▓▓▓▓▓░░░░ 55% done / 45% left
-✅ Just finished: v2 renderer wired in (Today, Countdown, Minimal, Glass, new Clock); 6 merged widgets keep working and are hidden; 10 old designs removed; CI green (release build too)
-⏭️ Next: settings screen when placing a widget; then theme options for Mihrab, Tile, Calendar, Hilal, Day path
+📍 Now: Step 4b of 9 — Theme options for Mihrab, Tile, Calendar, Hilal, Day path
+📊 Progress: ▓▓▓▓▓▓▓░░░ 65% done / 35% left
+✅ Just finished: widget settings screen (theme, background, Hijri, sunrise, live preview); right-to-left fixed for real (manifest lacked supportsRtl); CI green
+⏭️ Next: options for the 5 art widgets; midnight/time-zone tests; report and phone checklist
 ⚠️ Waiting for me: make the repo private again (it is still public); GitHub billing for CI after that
 ⏱️ Time left (estimate): 2–3 working sessions
 
 - [x] 1. Inventory of the 17 widgets; 12 approved; removed 6 stay working and hidden (Android 9+)
 - [x] 2. Baseline commit pushed (`4bbc85a`); branch `widgets-12`; draft PR #1; CI workflow added and green
-- [x] 2a. Live fixes: tick list missed Hilal/Horizon/Honeycomb; RTL from app language; redraw on phone-language change
+- [x] 2a. Live fixes: tick list missed Hilal/Horizon/Honeycomb; RTL (needed android:supportsRtl, added 29 Nov); redraw on phone-language change
 - [x] 3. Design system: tokens (light, dark, follow phone, Material You on 12+), opacity, blocks (`widget/v2/W2.kt`)
 - [x] 4. Today, Countdown, Minimal, Glass, Clock: a layout per size (1x1 … 4x4, 5x2); larger font → simpler layout
 - [ ] 4b. Mihrab, Tile, Calendar, Hilal, Day path: theme/opacity options and Hijri where room
-- [ ] 5. Widget settings when placing (theme, opacity, Hijri, sunrise), reconfigurable
+- [x] 5. Widget settings when placing (theme, opacity, Hijri, sunrise), reconfigurable; live preview
 - [x] 6. Old providers: Mosaic, Honeycomb → Today; Shamsa → Countdown; Lantern → Mihrab; Celestial → Hilal; Orbit → Day path (hidden on 9+)
 - [x] 7. Previews (rendered), TalkBack descriptions, names/descriptions in 5 languages (drafts for review)
 - [ ] 8. Tests: done so far — size choice, options, providers, resources, 900-render overflow check (5 languages × font 1.0/1.3/2.0); still to do — next prayer across midnight/time zones, contact sheet for the report
