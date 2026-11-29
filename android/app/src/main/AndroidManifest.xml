@@ -86,7 +86,7 @@
             android:name=".alarm.AlarmReceiver"
             android:exported="false" />
 
-        <!-- Boot / update / clock / timezone: re-arm alarms and refresh widgets. -->
+        <!-- Boot / update / clock / timezone: re-arm alarms and refresh widgets. Phone language: redraw widgets. -->
         <receiver
             android:name=".alarm.SystemEventReceiver"
             android:exported="true"
@@ -99,6 +99,7 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
                 <action android:name="android.intent.action.TIME_SET" />
                 <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
             </intent-filter>
         </receiver>
 
