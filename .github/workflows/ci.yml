@@ -44,7 +44,7 @@ jobs:
 
       - name: Kotlin unit tests
         working-directory: android
-        run: ./gradlew :app:testReleaseUnitTest --no-daemon
+        run: ./gradlew :app:testDebugUnitTest --no-daemon
 
       - name: APK sizes
         run: ls -l build/app/outputs/flutter-apk/*.apk
