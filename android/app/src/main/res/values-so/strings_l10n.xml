@@ -62,6 +62,9 @@
     <string name="rw_play_desc">Shid %1$s</string>
     <string name="n_ch_news">Ogeysiisyada guud</string>
     <string name="n_ch_news_desc">Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka</string>
+    <string name="w_daily_ayah">AAYADDA MAANTA</string>
+    <string name="w_daily_dua">DUCADA MAANTA</string>
+    <string name="w_daily_ref">%1$s %2$s</string>
     <plurals name="n_reminder_title">
         <item quantity="one">%2$s %1$s daqiiqo kadib</item>
         <item quantity="other">%2$s %1$s daqiiqo kadib</item>

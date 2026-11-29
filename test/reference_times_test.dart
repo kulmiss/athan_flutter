@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:athan/core/prayer/calculation_method.dart';
-import 'package:athan/core/prayer/prayer_calculator.dart';
+import 'package:salaad/core/prayer/calculation_method.dart';
+import 'package:salaad/core/prayer/prayer_calculator.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Compares the app's engine with the `adhan` reference library (Batoul Apps,

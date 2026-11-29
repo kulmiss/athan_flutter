@@ -58,3 +58,7 @@ android/*.keystore
 android/key.properties
 android/*.jks
 android/*.keystore
+
+# Local scratch (never committed)
+_to_delete/
+Claude outputs/

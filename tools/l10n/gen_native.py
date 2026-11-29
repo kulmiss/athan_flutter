@@ -34,6 +34,12 @@ def main():
                '<resources>']
         for k, v in table['strings'].items():
             out.append(f'    <string name="{k}">{esc(v[lang])}</string>')
+        # Ayah & Dua widget: the app's own words, so widget and app always match.
+        out.append(f'    <string name="w_daily_ayah">{esc(d["daily_ayah"])}</string>')
+        out.append(f'    <string name="w_daily_dua">{esc(d["daily_dua"])}</string>')
+        ref = d['daily_surah_ref'].replace('{surah}', '%1$s').replace('{ref}', '%2$s')
+        assert '%1$s' in ref and '%2$s' in ref, lang
+        out.append(f'    <string name="w_daily_ref">{esc(ref)}</string>')
         for k, v in table['plurals'].items():
             out.append(f'    <plurals name="{k}">')
             out += [f'        <item quantity="{q}">{esc(t)}</item>' for q, t in v[lang].items()]

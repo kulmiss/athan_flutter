@@ -28,7 +28,7 @@ val keyProps = Properties().apply {
 val hasReleaseKey = keyProps.getProperty("storeFile") != null
 
 android {
-    namespace = "com.kulmis.athan.athan"
+    namespace = "com.kulmis.salaad"
     // Google Play: new apps and updates must target Android 16 (API 36) from 31 Aug 2026.
     compileSdk = maxOf(36, flutter.compileSdkVersion)
     ndkVersion = flutter.ndkVersion
@@ -39,9 +39,8 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        // Play Store ID (permanent once uploaded). The Kotlin package / namespace
-        // stays com.kulmis.athan.athan; Android allows them to differ.
+        // Play Store ID (permanent once uploaded). Same as the namespace and the
+        // Kotlin package (com.kulmis.salaad).
         applicationId = "com.kulmis.salaad"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.

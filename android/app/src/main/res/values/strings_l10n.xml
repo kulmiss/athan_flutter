@@ -62,6 +62,9 @@
     <string name="rw_play_desc">Play %1$s</string>
     <string name="n_ch_news">Announcements</string>
     <string name="n_ch_news_desc">Eid, Ramadan and important app updates</string>
+    <string name="w_daily_ayah">AYAH OF THE DAY</string>
+    <string name="w_daily_dua">DUA OF THE DAY</string>
+    <string name="w_daily_ref">%1$s %2$s</string>
     <plurals name="n_reminder_title">
         <item quantity="one">%2$s in %1$s minute</item>
         <item quantity="other">%2$s in %1$s minutes</item>

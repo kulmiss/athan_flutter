@@ -1,5 +1,5 @@
-import 'package:athan/data/athan_catalog.dart';
-import 'package:athan/data/settings.dart';
+import 'package:salaad/data/athan_catalog.dart';
+import 'package:salaad/data/settings.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Default Athan: Nasser Al-Qatami (short), with fade-in at 80% volume.

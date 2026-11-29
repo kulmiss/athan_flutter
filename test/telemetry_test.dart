@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:athan/data/settings.dart';
-import 'package:athan/platform/telemetry.dart';
+import 'package:salaad/data/settings.dart';
+import 'package:salaad/platform/telemetry.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

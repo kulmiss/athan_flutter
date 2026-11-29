@@ -1,10 +1,12 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:athan/app.dart';
-import 'package:athan/data/settings.dart';
-import 'package:athan/l10n/tr.dart';
-import 'package:athan/state/providers.dart';
+import 'package:salaad/features/qibla/no_compass_dialog.dart';
+import 'package:salaad/app.dart';
+import 'package:salaad/data/settings.dart';
+import 'package:salaad/features/onboarding/basmalah_screen.dart';
+import 'package:salaad/l10n/tr.dart';
+import 'package:salaad/state/providers.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -25,6 +27,8 @@ class AppHarness {
 
   static Future<AppHarness> open(WidgetTester t, {Map<String, Object?> settings = const {}, Directory? dir}) async {
     late AppHarness h;
+    HomeWithBasmalah.debugReset(); // each test is a fresh app start
+    NoCompassDialog.shownThisRun = false;
     await t.runAsync(() async {
       final d = dir ?? Directory.systemTemp.createTempSync('salaad_test_');
       Hive.init(d.path);
@@ -33,6 +37,7 @@ class AppHarness {
       final c = await Hive.openBox<String>('cache_$suffix');
       final base = const AppSettings(
         onboarded: true,
+        basmalahShown: true, // an app that is already set up
         autoLocation: false,
         travelMode: false,
         location: SavedLocation(2.0469, 45.3182, 'Mogadishu, Somalia'),

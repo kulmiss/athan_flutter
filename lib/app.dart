@@ -6,7 +6,7 @@ import 'core/theme/app_theme.dart';
 import 'core/ui/perf.dart';
 import 'features/onboarding/language_screen.dart';
 import 'features/onboarding/onboarding_screen.dart';
-import 'features/shell/app_shell.dart';
+import 'features/onboarding/basmalah_screen.dart';
 import 'l10n/lang.dart';
 import 'l10n/tr.dart';
 import 'state/providers.dart';
@@ -69,7 +69,7 @@ class WaqtApp extends ConsumerWidget {
         duration: const Duration(milliseconds: 450),
         switchInCurve: Curves.easeOutCubic,
         child: onboarded
-            ? const AppShell()
+            ? const HomeWithBasmalah()
             : language.isEmpty
                 ? const LanguageScreen()
                 : const OnboardingScreen(),

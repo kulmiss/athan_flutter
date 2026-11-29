@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:athan/core/ui/widgets.dart';
-import 'package:athan/core/prayer/hijri.dart';
-import 'package:athan/core/prayer/prayer_calculator.dart';
-import 'package:athan/l10n/tr.dart';
+import 'package:salaad/core/ui/widgets.dart';
+import 'package:salaad/core/prayer/hijri.dart';
+import 'package:salaad/core/prayer/prayer_calculator.dart';
+import 'package:salaad/l10n/tr.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'flutter_test_config.dart';

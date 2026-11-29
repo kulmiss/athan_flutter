@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/ui/haptics.dart';
 import '../../core/ui/widgets.dart';
+import '../../data/settings.dart';
 import '../../platform/native_bridge.dart';
 import '../../state/providers.dart';
 import '../../l10n/tr.dart';
@@ -20,6 +21,18 @@ Future<void> showReliabilitySheet(BuildContext context) => showModalBottomSheet<
         child: ReliabilityChecklist(showIntro: true),
       ),
     );
+
+/// Everything on the Reliability page that is not on: the 3 Android
+/// permissions, Do Not Disturb access (only when full silence is used),
+/// "Maximum reliability" and "Keep the Athan running". Shown on the Settings
+/// top-card shield and the Reliability row. The home banner and the rating
+/// prompt still use [ReliabilityStatus.criticalIssues] (what can actually stop
+/// the Athan), so new users are not warned about an optional switch on home.
+int reliabilityPageIssues(ReliabilityStatus s, AppSettings a) =>
+    s.criticalIssues +
+    (a.silentEnabled && a.silentFull && !s.dndAccess ? 1 : 0) +
+    (a.alarmClockMode ? 0 : 1) +
+    (a.keepAlive ? 0 : 1);
 
 /// Compact home-screen nudge, only when something can delay the Athan.
 class ReliabilityBanner extends ConsumerWidget {

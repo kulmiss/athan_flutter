@@ -1,6 +1,6 @@
-import 'package:athan/core/prayer/calculation_method.dart';
-import 'package:athan/data/cities.dart';
-import 'package:athan/data/settings.dart';
+import 'package:salaad/core/prayer/calculation_method.dart';
+import 'package:salaad/data/cities.dart';
+import 'package:salaad/data/settings.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Defaults for the app's audience (Somali people and East Africa).

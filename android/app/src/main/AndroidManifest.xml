@@ -28,9 +28,10 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.VIBRATE" />
-    <!-- No REQUEST_IGNORE_BATTERY_OPTIMIZATIONS (Google Play limits it to a few app
-         types). The Reliability checklist opens the battery list instead. -->
-    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" tools:node="remove" />
+    <!-- Lets "Fix" (Unrestricted battery) show Android's one-tap "Allow" popup, so the
+         Athan isn't delayed in deep sleep. Google Play reviews this permission; see
+         tools/store/PLAY_RELEASE.md. Without it, Fix opens Salaad's battery page. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <!-- Auto-silent during prayer (full silent needs the user to grant DND access). -->
     <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
@@ -38,6 +39,9 @@
     <!-- Compass hardware is optional: the app still installs on phones without it. -->
     <uses-feature android:name="android.hardware.sensor.compass" android:required="false" />
     <uses-feature android:name="android.hardware.location" android:required="false" />
+    <!-- The app is portrait-only (screenOrientation below). Without this line Play
+         adds "portrait screen required" and hides the app from tablets, desktops and XR. -->
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false" />
 
     <application
         android:label="@string/app_name"

@@ -69,7 +69,7 @@ class VerseCard {
 /// text is written in the app; tools/quran/fetch_verses.py --verify checks
 /// every character against the sources.
 class DailyContent {
-  const DailyContent(this.ayahs, this.duas, this.surahs, this.translators);
+  const DailyContent(this.ayahs, this.duas, this.surahs, this.translators, {this.basmalah});
   final List<VerseCard> ayahs;
   final List<VerseCard> duas;
 
@@ -78,6 +78,10 @@ class DailyContent {
 
   /// App language -> translator / centre name (QuranEnc title).
   final Map<String, String> translators;
+
+  /// Qur'an 1:1 (Tanzil text and QuranEnc meanings, verbatim) for the
+  /// Basmalah screen.
+  final VerseCard? basmalah;
 
   static const asset = 'assets/data/daily_verses.json';
   static const empty = DailyContent([], [], [], {});
@@ -105,7 +109,17 @@ class DailyContent {
       final i = title.indexOf(' - ');
       return MapEntry('$lang', i < 0 ? title : title.substring(i + 3));
     });
-    return DailyContent(list('ayah'), list('dua'), surahs, names);
+    final b = j['basmalah'] as Map<String, Object?>?;
+    final basmalah = b == null
+        ? null
+        : VerseCard.fromJson('basmalah', {
+            'sura': b['sura'],
+            'from': b['aya'],
+            'to': b['aya'],
+            'ar': [b['ar']],
+            'tr': (b['tr'] as Map).map((k, v) => MapEntry('$k', [v])),
+          });
+    return DailyContent(list('ayah'), list('dua'), surahs, names, basmalah: basmalah);
   }
 
   /// "Al-Baqara" (or its Arabic name in Arabic).

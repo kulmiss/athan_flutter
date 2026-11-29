@@ -7,6 +7,7 @@
     android:orientation="vertical"
     android:padding="16dp">
     <TextView
+        android:id="@+id/daily_ayah_title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="AYAH OF THE DAY"
@@ -49,6 +50,7 @@
         android:background="@color/widget_stroke"
         android:importantForAccessibility="no" />
     <TextView
+        android:id="@+id/daily_dua_title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="DUA OF THE DAY"

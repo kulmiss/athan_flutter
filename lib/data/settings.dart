@@ -82,6 +82,8 @@ class AppSettings {
     this.haptics = true,
     this.ramadanIsha120 = true,
     this.onboarded = false,
+    this.basmalahShown = false,
+    this.basmalahOnOpen = false,
     this.language = '',
     this.arabicDigits = false,
     this.showDaily = true,
@@ -151,6 +153,12 @@ class AppSettings {
   final bool ramadanIsha120;
   final bool onboarded;
 
+  /// The Basmalah moment after the first-install walkthrough has been shown.
+  final bool basmalahShown;
+
+  /// Settings → Appearance: show the Basmalah (briefly) on every app start.
+  final bool basmalahOnOpen;
+
   /// App language: '' = not chosen yet (first start shows the picker),
   /// 'system' = follow the phone, or a code from [AppLang].
   final String language;
@@ -219,6 +227,8 @@ class AppSettings {
     bool? haptics,
     bool? ramadanIsha120,
     bool? onboarded,
+    bool? basmalahShown,
+    bool? basmalahOnOpen,
     String? language,
     bool? arabicDigits,
     bool? showDaily,
@@ -262,6 +272,8 @@ class AppSettings {
         haptics: haptics ?? this.haptics,
         ramadanIsha120: ramadanIsha120 ?? this.ramadanIsha120,
         onboarded: onboarded ?? this.onboarded,
+        basmalahShown: basmalahShown ?? this.basmalahShown,
+        basmalahOnOpen: basmalahOnOpen ?? this.basmalahOnOpen,
         language: language ?? this.language,
         arabicDigits: arabicDigits ?? this.arabicDigits,
         showDaily: showDaily ?? this.showDaily,
@@ -306,6 +318,8 @@ class AppSettings {
         'haptics': haptics,
         'ramadanIsha120': ramadanIsha120,
         'onboarded': onboarded,
+        'basmalahShown': basmalahShown,
+        'basmalahOnOpen': basmalahOnOpen,
         'language': language,
         'arabicDigits': arabicDigits,
         'showDaily': showDaily,
@@ -372,6 +386,9 @@ class AppSettings {
       haptics: pick('haptics', true),
       ramadanIsha120: pick('ramadanIsha120', true),
       onboarded: pick('onboarded', j['location'] != null), // upgrades skip the walkthrough
+      // Installs from before this setting (already past the walkthrough) skip it too.
+      basmalahShown: pick('basmalahShown', j['onboarded'] == true || (j['onboarded'] == null && j['location'] != null)),
+      basmalahOnOpen: pick('basmalahOnOpen', false),
       language: pick('language', ''),
       arabicDigits: pick('arabicDigits', false),
       showDaily: pick('showDaily', true),

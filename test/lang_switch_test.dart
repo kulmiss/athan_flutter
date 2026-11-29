@@ -1,11 +1,11 @@
 import 'dart:convert';
 
-import 'package:athan/features/onboarding/language_screen.dart';
-import 'package:athan/features/onboarding/onboarding_screen.dart';
-import 'package:athan/features/shell/app_shell.dart';
-import 'package:athan/l10n/lang.dart';
-import 'package:athan/l10n/tr.dart';
-import 'package:athan/state/providers.dart';
+import 'package:salaad/features/onboarding/language_screen.dart';
+import 'package:salaad/features/onboarding/onboarding_screen.dart';
+import 'package:salaad/features/shell/app_shell.dart';
+import 'package:salaad/l10n/lang.dart';
+import 'package:salaad/l10n/tr.dart';
+import 'package:salaad/state/providers.dart';
 // ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

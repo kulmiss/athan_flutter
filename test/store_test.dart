@@ -1,4 +1,4 @@
-import 'package:athan/platform/store.dart';
+import 'package:salaad/platform/store.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -127,7 +127,8 @@ def build():
     }
     # All meanings, fetched in parallel (about 500 small requests).
     jobs = sorted({(key, s, x) for kind in ('ayah', 'dua') for s, a, b in lists[kind]
-                   for x in range(a, b + 1) for key in TRANSLATIONS.values()})
+                   for x in range(a, b + 1) for key in TRANSLATIONS.values()}
+                  | {(key, 1, 1) for key in TRANSLATIONS.values()})
     with ThreadPoolExecutor(max_workers=12) as pool:
         got = dict(zip(jobs, pool.map(lambda j: aya_translation(*j), jobs)))
     for kind in ('ayah', 'dua'):
@@ -139,6 +140,9 @@ def build():
                 card['tr'][lang] = [got[(key, s, x)] for x in ayat]
             cards.append(card)
         out[kind] = cards
+    # The Basmalah screen (Qur'an 1:1): Tanzil text and the same meanings, verbatim.
+    out['basmalah'] = {'sura': 1, 'aya': 1, 'ar': text[(1, 1)],
+                       'tr': {lang: got[(key, 1, 1)] for lang, key in TRANSLATIONS.items()}}
     print(f'Fetched {len(jobs)} meanings from QuranEnc', flush=True)
     return out
 
@@ -163,7 +167,7 @@ def main():
             elif a != b:
                 problems.append(f'{path}: bundled {a!r} != source {b!r}')
 
-        for k in ('ayah', 'dua', 'surahs'):
+        for k in ('ayah', 'dua', 'surahs', 'basmalah'):
             cmp(k, bundled.get(k), fresh.get(k))
         cmp('sources.arabic.notice', bundled['sources']['arabic'].get('notice'), fresh['sources']['arabic']['notice'])
         for lang, t in fresh['sources']['meanings']['translations'].items():
@@ -174,7 +178,8 @@ def main():
             print('VERIFY FAILED:')
             print('\n'.join(problems[:50]))
             sys.exit(1)
-        print(f'VERIFY OK: {len(bundled["ayah"])} ayah cards and {len(bundled["dua"])} dua cards match their sources exactly.')
+        print(f'VERIFY OK: {len(bundled["ayah"])} ayah cards, {len(bundled["dua"])} dua cards and the Basmalah '
+              '(1:1) match their sources exactly.')
         return
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(fresh, ensure_ascii=False, indent=1), encoding='utf-8')

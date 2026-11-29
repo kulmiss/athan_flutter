@@ -91,6 +91,7 @@ class _DiagnosticsScreenState extends State<DiagnosticsScreen> {
       ..writeln('Alarm delay (due → app woken) ms: median ${_median(alarm) ?? '-'}, max ${_max(alarm) ?? '-'}, n=${alarm.length}')
       ..writeln('Cold start ms: median ${_median(_starts) ?? '-'}, all $_starts')
       ..writeln('Qibla fps: ${fps == null ? 'not measured' : fps.toStringAsFixed(0)}')
+      ..writeln('Qibla compass: ${QiblaScreen.compassSource ?? 'Qibla page not opened yet'}')
       ..writeln('Events (newest first):');
     for (final e in _events) {
       b.writeln('  ${e.kind} ${e.prayer < 0 ? 'test' : _names[e.prayer.clamp(0, 5)]} due ${_hms(e.due)} +${e.ms} ms');
@@ -155,6 +156,9 @@ class _DiagnosticsScreenState extends State<DiagnosticsScreen> {
         const SizedBox(height: 8),
         metric('Qibla smoothness', fps == null ? '–' : '${fps.toStringAsFixed(0)} fps',
             'Open the Qibla tab and turn the phone, then come back.'),
+        const SizedBox(height: 10),
+        metric('Qibla compass', QiblaScreen.compassSource ?? '–',
+            'Which sensors turn the dial. Without a gyroscope it uses accelerometer + magnetometer.'),
         const SizedBox(height: 16),
         FilledButton.icon(
           onPressed: () async {

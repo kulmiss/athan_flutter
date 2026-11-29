@@ -1,7 +1,7 @@
-import 'package:athan/core/prayer/calculation_method.dart';
-import 'package:athan/core/prayer/hijri.dart';
-import 'package:athan/core/prayer/prayer_calculator.dart';
-import 'package:athan/core/prayer/qibla.dart';
+import 'package:salaad/core/prayer/calculation_method.dart';
+import 'package:salaad/core/prayer/hijri.dart';
+import 'package:salaad/core/prayer/prayer_calculator.dart';
+import 'package:salaad/core/prayer/qibla.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Minutes after UTC midnight for each prayer (offset-free comparison).

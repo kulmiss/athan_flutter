@@ -2,10 +2,11 @@
 about_credits,Recording credits & licences,የቅጂዎች ምንጭ እና ፈቃዶች,,Settings > About,screenshots/am/16_about.png,
 about_how,How times are calculated,ሰዓቶቹ እንዴት እንደሚሰሉ,,Settings > About,screenshots/am/16_about.png,
 about_how_body,Times use the standard astronomical method with the calculation method you choose in Prayer times. Your local mosque may differ by a few minutes; you can adjust each prayer there.,ሰዓቶቹ በተለመደው የሥነ ፈለክ ዘዴ እና «የሶላት ሰዓቶች» ውስጥ በመረጡት የስሌት ዘዴ ይሰላሉ። የአካባቢዎ መስጂድ በጥቂት ደቂቃዎች ሊለይ ይችላል፤ እያንዳንዱን ሶላት እዚያ ማስተካከል ይችላሉ።,,Settings > About,screenshots/am/16_about.png,
+about_online,Read online,በኢንተርኔት ያንብቡ,,Settings > About,screenshots/am/16_about.png,
 about_oss,Open-source licences,የክፍት ምንጭ ፈቃዶች,,Settings > About,screenshots/am/16_about.png,
 about_privacy,Privacy policy,የግላዊነት ፖሊሲ,,Settings > About,screenshots/am/16_about.png,
 about_private,Private and offline,ግላዊ እና ያለ ኢንተርኔት,,Settings > About,screenshots/am/16_about.png,
-about_private_body,"Every time is worked out on your phone. There is no account and no ads, and prayer times, the Athan and the Qibla work without internet. Quran Radio, crash reports, usage statistics and announcements use the internet; you can turn the last three off in Settings → Privacy & data.",ሁሉም ሰዓቶች በስልክዎ ላይ ይሰላሉ። መለያ እና ማስታወቂያ የለም፣ የሶላት ሰዓቶች፣ አዛን እና ቂብላም ያለ ኢንተርኔት ይሰራሉ። የቁርኣን ሬዲዮ፣ የብልሽት ሪፖርቶች፣ የአጠቃቀም ስታቲስቲክስ እና ዜና ኢንተርኔት ይጠቀማሉ፤ የመጨረሻዎቹን ሦስቱን በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ።,,Settings > About,screenshots/am/16_about.png,
+about_private_body,"Every time is worked out on your phone. There is no account and no ads, and prayer times, the Athan and the Qibla work without internet. Quran Radio uses the internet. Crash reports, usage statistics and announcements use it too, when it is available; you can turn them off in Settings → Privacy & data.",ሁሉም ሰዓቶች በስልክዎ ላይ ይሰላሉ። መለያ እና ማስታወቂያ የለም፣ የሶላት ሰዓቶች፣ አዛን እና ቂብላም ያለ ኢንተርኔት ይሰራሉ። የቁርኣን ሬዲዮ ኢንተርኔት ይጠቀማል። የብልሽት ሪፖርቶች፣ የአጠቃቀም ስታቲስቲክስ እና ዜናም ኢንተርኔት ሲገኝ ይጠቀማሉ፤ በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ።,,Settings > About,screenshots/am/16_about.png,
 about_rate,Rate Salaad,Salaadን ይገምግሙ,,Settings > About,screenshots/am/16_about.png,
 about_rate_sub,On Google Play,በGoogle Play,,Settings > About,screenshots/am/16_about.png,
 about_tagline,Prayer times and the call to prayer,የሶላት ሰዓቶች እና አዛን,,Settings > About,screenshots/am/16_about.png,
@@ -62,6 +63,8 @@ compass_5,SW,ደ/ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla
 compass_6,W,ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
 compass_7,NW,ሰ/ምዕ,,Qibla compass and Home shortcut,screenshots/am/04_qibla.png,Shown in capitals.
 credits_athan_title,Athan recordings,የአዛን ቅጂዎች,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_basmalah,"Thuluth calligraphy by Abdelghani AZZI, public domain (Wikimedia Commons, File:Basmalah-1wm.svg). The Basmalah text (Qur'an 1:1) is from Tanzil and its meaning from QuranEnc.com, both used exactly as published.",የሱሉስ (Thuluth) ካሊግራፊ በAbdelghani AZZI፣ የሕዝብ ንብረት (Wikimedia Commons፣ File:Basmalah-1wm.svg)። የቢስሚላህ ጽሑፍ (ቁርኣን 1:1) ከTanzil፣ ትርጉሙም ከQuranEnc.com፣ ሁለቱም እንደታተሙት።,,Settings > About > Credits,screenshots/am/16_about.png,
+credits_basmalah_title,Basmalah calligraphy,የቢስሚላህ ካሊግራፊ,,Settings > About > Credits,screenshots/am/16_about.png,
 credits_count,"{n, plural, one{# recording.} other{# recordings.}}","{n, plural, one{# ቅጂ።} other{# ቅጂዎች።}}",,Settings > About > Credits,screenshots/am/16_about.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
 credits_licence,Licence: {licence},ፈቃድ፦ {licence},,Settings > About > Credits,screenshots/am/16_about.png,Keep exactly: {licence}
 credits_meanings,"Meanings from QuranEnc.com, used exactly as published and kept up to date: {list}",ትርጉሞቹ ከQuranEnc.com፣ እንደታተሙ ያለምንም ለውጥ እና በየጊዜው እየተዘመኑ፦ {list},,Settings > About > Credits,screenshots/am/16_about.png,Keep exactly: {list}
@@ -263,14 +266,24 @@ prayer_maghrib,Maghrib,መግሪብ,,Prayer names (everywhere),screenshots/am/02
 prayer_sunrise,Sunrise,ፀሐይ መውጫ,,Prayer names (everywhere),screenshots/am/02_home.png,ፀሐይ መውጫ = sunrise. Please confirm.
 privacy_changes,Changes,ለውጦች,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_changes_body,"If this policy changes, the new version will appear here with a new date.",ይህ ፖሊሲ ከተቀየረ፣ አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_children,Children,ልጆች,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_children_body,"Salaad is for a general audience and is not made for children under 13. It has no chat, profiles or ads, and it does not knowingly collect personal data from children. If you think a child's data was sent, email info@kulmiss.com and we will delete what we can find.",Salaad ለሁሉም ሰው የተዘጋጀ ሲሆን ከ13 ዓመት በታች ለሆኑ ልጆች አልተሰራም። ውይይት (chat)፣ መገለጫ ወይም ማስታወቂያ የለውም፤ ከልጆችም ሆን ብሎ የግል መረጃ አይሰበስብም። የልጅ መረጃ ተልኳል ብለው ካሰቡ ወደ info@kulmiss.com ኢሜይል ይላኩ፤ ያገኘነውን እንሰርዛለን።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_contact,Contact,ግንኙነት,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_contact_body,Questions about this policy or your data: info@kulmiss.com.,ስለዚህ ፖሊሲ ወይም ስለ መረጃዎ ጥያቄዎች፦ info@kulmiss.com።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_data,Your data on this phone,በዚህ ስልክ ላይ ያለው መረጃዎ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_data_body,"Your settings, including your location, are saved only on this phone. They are not copied to any cloud backup. When you move to a new phone with a cable or Wi-Fi transfer, Android can bring them along. Uninstalling the app or clearing its data removes them completely.",ቅንብሮችዎ፣ ቦታዎን ጨምሮ፣ በዚህ ስልክ ላይ ብቻ ይቀመጣሉ። ወደ ምንም የደመና (cloud) ምትኬ አይገለበጡም። በገመድ ወይም በWi-Fi ወደ አዲስ ስልክ ሲዛወሩ Android ሊያመጣቸው ይችላል። መተግበሪያውን ማራገፍ ወይም መረጃውን ማጽዳት ሙሉ በሙሉ ያጠፋቸዋል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_delete,Deleting your data,መረጃዎን መሰረዝ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_delete_body,"On your phone: uninstalling Salaad or clearing its data removes everything it saved.
+Crash reports and statistics: turn them off in Settings → Privacy & data and nothing more is sent. Turning off Announcements also deletes the app's token.
+Google deletes crash reports after 90 days and statistics after 2 months. Because there is no account, we can't tell which data is yours. To ask for it to be deleted sooner, email info@kulmiss.com with your phone model and the dates you used the app, and we will delete what we can find.","በስልክዎ ላይ፦ Salaadን ማራገፍ ወይም መረጃውን ማጽዳት ያስቀመጠውን ሁሉ ያጠፋል።
+የብልሽት ሪፖርቶች እና ስታቲስቲክስ፦ በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ያጥፏቸው፤ ከዚያ በኋላ ምንም አይላክም። ማስታወቂያዎችን ማጥፋት የመተግበሪያውን መለያ ቁጥር (token) ጭምር ይሰርዛል።
+Google የብልሽት ሪፖርቶችን ከ90 ቀናት፣ ስታቲስቲክስን ከ2 ወራት በኋላ ይሰርዛል። መለያ ስለሌለ የትኛው መረጃ የእርስዎ እንደሆነ ማወቅ አንችልም። ቀደም ብሎ እንዲሰረዝ ለመጠየቅ፣ የስልክዎን ዓይነት እና መተግበሪያውን የተጠቀሙባቸውን ቀናት ጽፈው ወደ info@kulmiss.com ኢሜይል ይላኩ፤ ያገኘነውን እንሰርዛለን።",,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_firebase,"Crash reports, statistics and announcements",የብልሽት ሪፖርቶች፣ ስታቲስቲክስ እና ዜና,,Settings > About > Privacy policy,screenshots/am/16_about.png,
-privacy_firebase_body,"Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data, and all three are on until you turn them off.
+privacy_firebase_body,"Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data. All three are on when you install the app, and you can turn any of them off at any time. They only use the internet when it is available; until then, reports and statistics wait on your phone.
 Crash reports (Firebase Crashlytics): when the app crashes, a report is sent with what went wrong, the phone model, the Android and app version, free memory and storage, and a random installation ID. Reports are kept for 90 days.
 Usage statistics (Google Analytics for Firebase): which screens are opened and which features are used (for example, changing an Athan setting or playing Quran Radio), the app version, phone model, language and a random app ID. Google works out your country or region from your internet connection. The advertising ID is not collected, and the data is not used for ads. Statistics are kept for 2 months.
 Announcements (Firebase Cloud Messaging): Google gives the app a random token so that messages can reach you. You receive messages for everyone, for app updates and for your language.
-Salaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy.","Salaad Google Firebaseን ለሦስት ነገሮች ይጠቀማል። እያንዳንዳቸው በቅንብሮች → ግላዊነት እና መረጃ ውስጥ የራሳቸው ማብሪያ አላቸው፣ እርስዎ እስኪያጠፏቸው ድረስ ሦስቱም በርተዋል።
+Salaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy.","Salaad Google Firebaseን ለሦስት ነገሮች ይጠቀማል። እያንዳንዳቸው በቅንብሮች → ግላዊነት እና መረጃ ውስጥ የራሳቸው ማብሪያ አላቸው። ሦስቱም መተግበሪያውን ሲጭኑ በርተዋል፣ ማንኛውንም በማንኛውም ጊዜ ማጥፋት ይችላሉ። ኢንተርኔት የሚጠቀሙት ሲገኝ ብቻ ነው፤ እስከዚያ ሪፖርቶች እና ስታቲስቲክስ በስልክዎ ላይ ይጠብቃሉ።
 የብልሽት ሪፖርቶች (Firebase Crashlytics)፦ መተግበሪያው ሲበላሽ ምን እንደተበላሸ፣ የስልክ ሞዴል፣ የAndroid እና የመተግበሪያው ስሪት፣ ነፃ ማህደረ ትውስታ እና ማከማቻ እንዲሁም በዘፈቀደ የተፈጠረ የጭነት መለያ የያዘ ሪፖርት ይላካል። ሪፖርቶች ለ90 ቀናት ይቀመጣሉ።
 የአጠቃቀም ስታቲስቲክስ (Google Analytics for Firebase)፦ የሚከፈቱ ገጾች እና የሚጠቀሙ ባህሪያት (ለምሳሌ የአዛን ቅንብር መቀየር ወይም የቁርኣን ሬዲዮ ማጫወት)፣ የመተግበሪያው ስሪት፣ የስልክ ሞዴል፣ ቋንቋ እና በዘፈቀደ የተፈጠረ የመተግበሪያ መለያ። Google አገርዎን ወይም ክልልዎን ከኢንተርኔት ግንኙነትዎ ይገምታል። የማስታወቂያ መለያ አይሰበሰብም፣ መረጃውም ለማስታወቂያ አይውልም። ስታቲስቲክስ ለ2 ወራት ይቀመጣል።
 ዜና እና ማሳሰቢያዎች (Firebase Cloud Messaging)፦ መልዕክቶች እንዲደርሱዎ Google ለመተግበሪያው በዘፈቀደ የተፈጠረ ቶከን ይሰጣል። ለሁሉም ሰው፣ ለመተግበሪያ ዝማኔዎች እና ለቋንቋዎ የሚላኩ መልዕክቶች ይደርሱዎታል።
@@ -295,9 +308,13 @@ privacy_play,Updates and ratings,ዝማኔዎች እና ደረጃ አሰጣጥ,,
 privacy_play_body,"Salaad asks the Google Play Store app on your phone whether a newer version is available. From time to time it may also show Google Play's rating window. Google Play handles both. Salaad sends no personal data and never sees your rating. A rating or review you leave goes to Google, under Google's privacy policy.",Salaad በስልክዎ ላይ ያለውን የGoogle Play Store መተግበሪያ አዲስ ስሪት መኖሩን ይጠይቃል። አልፎ አልፎ የGoogle Play የደረጃ መስጫ መስኮትንም ሊያሳይ ይችላል። ሁለቱንም Google Play ያስተናግዳል። Salaad ምንም የግል መረጃ አይልክም፣ የሰጡትን ደረጃም ፈጽሞ አያይም። የሚሰጡት ደረጃ ወይም አስተያየት በGoogle የግላዊነት ፖሊሲ መሠረት ወደ Google ይሄዳል።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_radio,Quran Radio,የቁርኣን ሬዲዮ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_radio_body,"Quran Radio is optional and only connects when you press play. It streams live audio from MP3Quran.net (qurango.net). Like any website, their servers see your IP address while you listen. Salaad sends them nothing else: no name, no location, no identifiers. See MP3Quran.net for their privacy policy.",የቁርኣን ሬዲዮ አማራጭ ነው፤ «አጫውት»ን ሲጫኑ ብቻ ይገናኛል። ከMP3Quran.net (qurango.net) በቀጥታ ድምፅ ያስተላልፋል። እንደ ማንኛውም ድረ ገጽ፣ ሲያዳምጡ የእነሱ ሰርቨሮች የIP አድራሻዎን ያያሉ። Salaad ሌላ ምንም አይልክም፦ ስም፣ ቦታ ወይም መለያ የለም። የግላዊነት ፖሊሲያቸውን በMP3Quran.net ይመልከቱ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_rights,Your rights,መብቶችዎ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_rights_body,"Wherever you live, you can ask to see, correct or delete data about you, or ask us to stop using it. Email info@kulmiss.com and we will answer within 30 days.
+We follow good practice such as the EU's GDPR and Ethiopia's Personal Data Protection Proclamation No. 1321/2024. In Ethiopia you can also complain to the Ethiopian Communications Authority; in the EU or the UK, to your data protection authority.","የትም ቢኖሩ ስለእርስዎ ያለውን መረጃ ለማየት፣ ለማስተካከል ወይም ለማስሰረዝ፣ ወይም መጠቀማችንን እንድናቆም መጠየቅ ይችላሉ። ወደ info@kulmiss.com ኢሜይል ይላኩ፤ በ30 ቀናት ውስጥ እንመልሳለን።
+እንደ የአውሮፓ ኅብረት GDPR እና የኢትዮጵያ የግል መረጃ ጥበቃ አዋጅ ቁጥር 1321/2024 ያሉ መልካም ልምዶችን እንከተላለን። በኢትዮጵያ ለኢትዮጵያ ኮሙኒኬሽን ባለሥልጣን ቅሬታ ማቅረብም ይችላሉ፤ በአውሮፓ ኅብረት ወይም በዩናይትድ ኪንግደም ደግሞ ለአገርዎ የመረጃ ጥበቃ ባለሥልጣን።",,Settings > About > Privacy policy,screenshots/am/16_about.png,
 privacy_short,In short,ባጭሩ,,Settings > About > Privacy policy,screenshots/am/16_about.png,
-privacy_short_body,"Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, it sends crash reports and usage statistics to Google Firebase, and it can receive announcements. You can turn each of these off in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline.",Salaad መለያ እና ማስታወቂያ የለውም፣ ስምዎን፣ ቦታዎን ወይም የሶላት ቅንብሮችዎን ፈጽሞ አይልክም። ስህተቶችን ለማስተካከል እና መተግበሪያውን ለማሻሻል የብልሽት ሪፖርቶችን እና የአጠቃቀም ስታቲስቲክስን ወደ Google Firebase ይልካል፣ ዜና እና ማሳሰቢያዎችንም ሊቀበል ይችላል። እያንዳንዳቸውን በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ። የሶላት ሰዓቶች፣ አዛን፣ ዊጀቶች እና ቂብላ ሙሉ በሙሉ ያለ ኢንተርኔት ይሰራሉ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
-privacy_updated,Last updated: 16 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 16 2026,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_short_body,"Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, Salaad sends crash reports and usage statistics to Google Firebase, and it can receive announcements. All three are on when you install the app, and you can turn each one off at any time in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline.",Salaad መለያ እና ማስታወቂያ የለውም፣ ስምዎን፣ ቦታዎን ወይም የሶላት ቅንብሮችዎን ፈጽሞ አይልክም። ስህተቶችን ለማስተካከል እና መተግበሪያውን ለማሻሻል Salaad የብልሽት ሪፖርቶችን እና የአጠቃቀም ስታቲስቲክስን ወደ Google Firebase ይልካል፣ ዜና እና ማሳሰቢያዎችንም ሊቀበል ይችላል። ሦስቱም መተግበሪያውን ሲጭኑ በርተዋል፣ እያንዳንዳቸውን በማንኛውም ጊዜ በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ። የሶላት ሰዓቶች፣ አዛን፣ ዊጀቶች እና ቂብላ ሙሉ በሙሉ ያለ ኢንተርኔት ይሰራሉ።,,Settings > About > Privacy policy,screenshots/am/16_about.png,
+privacy_updated,Last updated: 17 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 17 2026,,Settings > About > Privacy policy,screenshots/am/16_about.png,
 qibla_calibrate,Move your phone in a figure-8 to calibrate,ለማስተካከል ስልክዎን በ8 ቅርጽ ያንቀሳቅሱ,,Qibla,screenshots/am/04_qibla.png,
 qibla_direction,Direction,አቅጣጫ,,Qibla,screenshots/am/04_qibla.png,
 qibla_distance,Distance to Makkah,እስከ መካ ያለው ርቀት,,Qibla,screenshots/am/04_qibla.png,
@@ -307,6 +324,9 @@ qibla_hold_flat_hint,"Hold your phone flat, away from magnets and metal.",ስል
 qibla_km,{km} km,{km} ኪ.ሜ,,Qibla,screenshots/am/04_qibla.png,Keep exactly: {km}
 qibla_magnet,"Magnet or metal nearby: move away from speakers, laptops or a magnetic case",ማግኔት ወይም ብረት ቅርብ ነው፦ ከስፒከሮች፣ ከላፕቶፕ ወይም ከማግኔት ሽፋን ይራቁ,,Qibla,screenshots/am/04_qibla.png,
 qibla_makkah_hint,Showing Makkah until you set your city,ከተማዎን እስኪያዘጋጁ ድረስ መካን እያሳየን ነው,,Qibla,screenshots/am/04_qibla.png,
+qibla_nc_body,"Your phone doesn't have a compass sensor, so the dial can't turn with you. The Qibla direction for your city is still correct.",ስልክዎ የኮምፓስ ዳሳሽ የለውም፣ ስለዚህ መደወያው ከእርስዎ ጋር ሊዞር አይችልም። የከተማዎ የቂብላ አቅጣጫ አሁንም ትክክል ነው።,,Qibla,screenshots/am/04_qibla.png,
+qibla_nc_ok,Use the sun guide,የፀሐይ መመሪያውን ይጠቀሙ,,Qibla,screenshots/am/04_qibla.png,
+qibla_nc_tip,"Use the sun guide: face the sun, then turn as shown.",የፀሐይ መመሪያውን ይጠቀሙ፦ ወደ ፀሐይ ይዙሩ፣ ከዚያ እንደሚታየው ይዙሩ።,,Qibla,screenshots/am/04_qibla.png,
 qibla_no_compass,This phone has no compass,ይህ ስልክ ኮምፓስ የለውም,,Qibla,screenshots/am/04_qibla.png,
 qibla_set_city,Set your city,ከተማዎን ያዘጋጁ,,Qibla,screenshots/am/04_qibla.png,
 qibla_sun_ahead,Face the sun: the Qibla is straight ahead.,ወደ ፀሐይ ይዙሩ፦ ቂብላ በቀጥታ ፊት ለፊትዎ ነው።,,Qibla,screenshots/am/04_qibla.png,
@@ -348,7 +368,7 @@ rel_ago,{t} ago,ከ{t} በፊት,,Settings > Reliability,screenshots/am/14_relia
 rel_alarms,Alarms & reminders,ማንቂያዎች እና አስታዋሾች,,Settings > Reliability,screenshots/am/14_reliability.png,
 rel_alarms_body,Lets the Athan start at the exact minute.,አዛኑ በትክክለኛው ደቂቃ እንዲጀምር ያደርጋል።,,Settings > Reliability,screenshots/am/14_reliability.png,
 rel_battery,Unrestricted battery,ገደብ የሌለው ባትሪ,,Settings > Reliability,screenshots/am/14_reliability.png,
-rel_battery_body,"Stops Android from delaying the Athan in deep sleep. Tap Fix, then choose Allow.",Android በጥልቅ እንቅልፍ ጊዜ አዛኑን እንዳያዘገይ ያደርጋል። «አስተካክል»ን ይንኩ፣ ከዚያ «ፍቀድ»ን ይምረጡ።,,Settings > Reliability,screenshots/am/14_reliability.png,
+rel_battery_body,"Stops Android from delaying the Athan in deep sleep. Tap Fix, then Allow. If Salaad's battery page opens instead, choose ""Unrestricted"".",Android በጥልቅ እንቅልፍ ጊዜ አዛኑን እንዳያዘገይ ያደርጋል። «አስተካክል»ን ይንኩ፣ ከዚያ «ፍቀድ» (Allow)ን ይንኩ። በምትኩ የSalaad የባትሪ ገጽ ከተከፈተ «ያልተገደበ» (Unrestricted)ን ይምረጡ።,,Settings > Reliability,screenshots/am/14_reliability.png,
 rel_dnd,Do Not Disturb access,የ«አትረብሽ» ፈቃድ,,Settings > Reliability,screenshots/am/14_reliability.png,
 rel_dnd_body,Needed to fully silence the phone during prayer (vibrate works without it).,በሶላት ጊዜ ስልኩን ሙሉ በሙሉ ጸጥ ለማድረግ ያስፈልጋል (ንዝረት ያለ እሱ ይሰራል)።,,Settings > Reliability,screenshots/am/14_reliability.png,
 rel_fix,Fix,አስተካክል,,Settings > Reliability,screenshots/am/14_reliability.png,
@@ -395,6 +415,8 @@ set_auto_colour,Auto colour,ራስ-ሰር ቀለም,,Settings,screenshots/am/05_
 set_auto_colour_sub,"Changes with each prayer: dawn, day, afternoon, sunset, night",በእያንዳንዱ ሶላት ይቀየራል፦ ንጋት፣ ቀን፣ ከሰዓት፣ ጀምበር ስትጠልቅ፣ ሌሊት,,Settings,screenshots/am/05_settings.png,
 set_auto_location,Update automatically,በራስ-ሰር አዘምን,,Settings,screenshots/am/05_settings.png,
 set_auto_location_sub,Refresh your location when you open the app,መተግበሪያውን ሲከፍቱ ቦታዎን ያዘምኑ,,Settings,screenshots/am/05_settings.png,
+set_basmalah,Show Basmalah when the app opens,መተግበሪያው ሲከፈት ቢስሚላህን አሳይ,,Settings,screenshots/am/05_settings.png,
+set_basmalah_sub,A short moment (about one second) each time you open Salaad.,Salaadን በከፈቱ ቁጥር አጭር ጊዜ (አንድ ሰከንድ ገደማ)።,,Settings,screenshots/am/05_settings.png,
 set_before_imsak,"{n, plural, one{# minute before Imsak} other{# minutes before Imsak}}","{n, plural, one{ከኢምሳክ # ደቂቃ በፊት} other{ከኢምሳክ # ደቂቃ በፊት}}",,Settings,screenshots/am/05_settings.png,"Keep exactly: {n} Number form: keep the ""one{...} other{...}"" structure; # is the number."
 set_daily,Ayah & Dua of the Day,የዕለቱ አንቀጽ እና ዱዓ,,Settings,screenshots/am/05_settings.png,
 set_daily_hint,"Qur'an text from Tanzil.net and meanings from QuranEnc.com, both used exactly as published. The lists were approved by the app owner.",የቁርኣን ጽሑፍ ከTanzil.net፣ ትርጉሙ ከQuranEnc.com፣ ሁለቱም እንደታተሙ ያለምንም ለውጥ። ዝርዝሮቹ በመተግበሪያው ባለቤት ጸድቀዋል።,,Settings,screenshots/am/05_settings.png,
@@ -517,11 +539,25 @@ terms_alarms,Alarms and your phone,ማንቂያዎች እና ስልክዎ,,Setti
 terms_alarms_body,"Salaad does its best to play the Athan on time, but your phone's battery saving, settings or system updates can delay or block alarms. Use the Reliability checklist to reduce this. Salaad is not responsible for a missed or late Athan.",Salaad አዛኑን በሰዓቱ ለማሰማት የተቻለውን ያደርጋል፤ ነገር ግን የስልክዎ ባትሪ ቆጣቢ፣ ቅንብሮች ወይም የሲስተም ዝማኔዎች ማንቂያዎችን ሊያዘገዩ ወይም ሊያግዱ ይችላሉ። ይህን ለመቀነስ የ«አስተማማኝነት» ዝርዝሩን ይጠቀሙ። Salaad ላመለጠ ወይም ለዘገየ አዛን ኃላፊነት አይወስድም።,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_changes,Changes,ለውጦች,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_changes_body,These terms may be updated. The new version will appear here with a new date.,እነዚህ ደንቦች ሊዘምኑ ይችላሉ። አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_contact,Contact,ግንኙነት,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_contact_body,Questions about these terms: info@kulmiss.com.,ስለእነዚህ ደንቦች ጥያቄዎች፦ info@kulmiss.com።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_free,Free,ነፃ,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_free_body,"Salaad is free. It has no ads, no in-app purchases and no account.",Salaad ነፃ ነው። ማስታወቂያ፣ በመተግበሪያ ውስጥ ግዢ እና መለያ የለውም።,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_licences,Credits and licences,ምስጋና እና ፈቃዶች,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_licences_body,"Qur'an text: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Meanings: QuranEnc.com. Both are used exactly as published.
+Basmalah calligraphy: Abdelghani AZZI, public domain (Wikimedia Commons).
+Quran Radio: live streams from MP3Quran.net.
+Fonts: Amiri Quran and Noto Sans Ethiopic, SIL Open Font License.
+Athan recordings: their sources and licence notes are listed in Settings → About → Recording credits & licences.","የቁርኣን ጽሑፍ፦ Tanzil Quran Text (Uthmani)፣ tanzil.net፣ Creative Commons Attribution 3.0። ትርጉሞች፦ QuranEnc.com። ሁለቱም እንደታተሙት ሳይለወጡ ጥቅም ላይ ውለዋል።
+የቢስሚላህ ካሊግራፊ፦ Abdelghani AZZI፣ የሕዝብ ንብረት (Wikimedia Commons)።
+የቁርኣን ሬዲዮ፦ ከMP3Quran.net የቀጥታ ስርጭት።
+ፊደላት፦ Amiri Quran እና Noto Sans Ethiopic፣ SIL Open Font License።
+የአዛን ቅጂዎች፦ ምንጮቻቸው እና የፈቃድ ማስታወሻዎቻቸው በቅንብሮች → ስለ መተግበሪያው → የቅጂዎች ምንጭ እና ፈቃዶች ውስጥ ተዘርዝረዋል።",,Settings > About > Terms,screenshots/am/16_about.png,
 terms_recordings,Recordings,ቅጂዎች,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_recordings_body,The Athan recordings belong to their owners and are used under the licences listed in Recording credits & licences.,የአዛን ቅጂዎቹ የባለቤቶቻቸው ናቸው፤ በ«የቅጂዎች ምንጭ እና ፈቃዶች» በተዘረዘሩት ፈቃዶች መሰረት ይጠቀሙባቸዋል።,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_times,Prayer times,የሶላት ሰዓቶች,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_times_body,"Times are calculated astronomically and may differ from your local mosque or authority. Please check with your local mosque when in doubt, and adjust the times in Settings if needed.",ሰዓቶቹ በሥነ ፈለክ ይሰላሉ፤ ከአካባቢዎ መስጂድ ወይም ባለሥልጣን ሊለዩ ይችላሉ። ጥርጣሬ ካለዎት መስጂድዎን ይጠይቁ፤ ካስፈለገም ሰዓቶቹን ከቅንብሮች ያስተካክሉ።,,Settings > About > Terms,screenshots/am/16_about.png,
-terms_updated,Last updated: 7 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 7 2026,,Settings > About > Terms,screenshots/am/16_about.png,
+terms_updated,Last updated: 17 November 2026,ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 17 2026,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_using,Using Salaad,Salaadን መጠቀም,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_using_body,Salaad is provided to help you keep track of prayer times. By using it you agree to these terms.,Salaad የሶላት ሰዓቶችን እንዲከታተሉ ለማገዝ የቀረበ ነው። ሲጠቀሙበት በእነዚህ ደንቦች ይስማማሉ።,,Settings > About > Terms,screenshots/am/16_about.png,
 terms_warranty,No warranty,ዋስትና የለም,,Settings > About > Terms,screenshots/am/16_about.png,

@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:athan/l10n/tr.dart';
+import 'package:salaad/l10n/tr.dart';
 
 /// Runs before every test file: tests see the English strings, exactly as the
 /// app does on an English phone. Language-specific tests switch with

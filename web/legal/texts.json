@@ -1,0 +1,515 @@
+{
+ "appName": "Salaad: Athan & Qibla",
+ "contactEmail": "info@kulmiss.com",
+ "languageNames": {
+  "en": "English",
+  "ar": "العربية",
+  "so": "Soomaali",
+  "om": "Afaan Oromoo",
+  "am": "አማርኛ"
+ },
+ "privacy": {
+  "en": {
+   "title": "Privacy policy",
+   "updated": "Last updated: 17 November 2026",
+   "sections": [
+    {
+     "title": "In short",
+     "body": "Salaad has no account and no ads, and never sends your name, location or prayer settings. To fix bugs and improve the app, Salaad sends crash reports and usage statistics to Google Firebase, and it can receive announcements. All three are on when you install the app, and you can turn each one off at any time in Settings → Privacy & data. Prayer times, the Athan, widgets and the Qibla work fully offline."
+    },
+    {
+     "title": "Quran Radio",
+     "body": "Quran Radio is optional and only connects when you press play. It streams live audio from MP3Quran.net (qurango.net). Like any website, their servers see your IP address while you listen. Salaad sends them nothing else: no name, no location, no identifiers. See MP3Quran.net for their privacy policy."
+    },
+    {
+     "title": "Updates and ratings",
+     "body": "Salaad asks the Google Play Store app on your phone whether a newer version is available. From time to time it may also show Google Play's rating window. Google Play handles both. Salaad sends no personal data and never sees your rating. A rating or review you leave goes to Google, under Google's privacy policy."
+    },
+    {
+     "title": "Crash reports, statistics and announcements",
+     "body": "Salaad uses Google Firebase for three things. Each one has its own switch in Settings → Privacy & data. All three are on when you install the app, and you can turn any of them off at any time. They only use the internet when it is available; until then, reports and statistics wait on your phone.\nCrash reports (Firebase Crashlytics): when the app crashes, a report is sent with what went wrong, the phone model, the Android and app version, free memory and storage, and a random installation ID. Reports are kept for 90 days.\nUsage statistics (Google Analytics for Firebase): which screens are opened and which features are used (for example, changing an Athan setting or playing Quran Radio), the app version, phone model, language and a random app ID. Google works out your country or region from your internet connection. The advertising ID is not collected, and the data is not used for ads. Statistics are kept for 2 months.\nAnnouncements (Firebase Cloud Messaging): Google gives the app a random token so that messages can reach you. You receive messages for everyone, for app updates and for your language.\nSalaad never sends your name, your exact location, your prayer times or your settings. Google processes this data for the developer under the Firebase terms; see firebase.google.com/support/privacy."
+    },
+    {
+     "title": "Location",
+     "body": "Your approximate location is used only to work out prayer times and the Qibla direction. It is stored on your phone and never sent anywhere. You can choose a city instead of sharing your location."
+    },
+    {
+     "title": "Permissions",
+     "body": "Notifications: to show the Athan and its Stop button.\nAlarms & reminders: to play the Athan at the exact minute.\nBattery: so the phone does not delay the Athan while saving power.\nDo Not Disturb access (optional): to silence the phone during prayer.\nLocation (optional): to find your prayer times automatically.\nInternet: for Quran Radio while it plays, and for crash reports, usage statistics and announcements when they are on."
+    },
+    {
+     "title": "Your data on this phone",
+     "body": "Your settings, including your location, are saved only on this phone. They are not copied to any cloud backup. When you move to a new phone with a cable or Wi-Fi transfer, Android can bring them along. Uninstalling the app or clearing its data removes them completely."
+    },
+    {
+     "title": "Deleting your data",
+     "body": "On your phone: uninstalling Salaad or clearing its data removes everything it saved.\nCrash reports and statistics: turn them off in Settings → Privacy & data and nothing more is sent. Turning off Announcements also deletes the app's token.\nGoogle deletes crash reports after 90 days and statistics after 2 months. Because there is no account, we can't tell which data is yours. To ask for it to be deleted sooner, email info@kulmiss.com with your phone model and the dates you used the app, and we will delete what we can find."
+    },
+    {
+     "title": "Children",
+     "body": "Salaad is for a general audience and is not made for children under 13. It has no chat, profiles or ads, and it does not knowingly collect personal data from children. If you think a child's data was sent, email info@kulmiss.com and we will delete what we can find."
+    },
+    {
+     "title": "Your rights",
+     "body": "Wherever you live, you can ask to see, correct or delete data about you, or ask us to stop using it. Email info@kulmiss.com and we will answer within 30 days.\nWe follow good practice such as the EU's GDPR and Ethiopia's Personal Data Protection Proclamation No. 1321/2024. In Ethiopia you can also complain to the Ethiopian Communications Authority; in the EU or the UK, to your data protection authority."
+    },
+    {
+     "title": "Links to other websites",
+     "body": "Some help links (for example, battery guides for your phone brand) open in your browser. Those websites have their own privacy policies."
+    },
+    {
+     "title": "Changes",
+     "body": "If this policy changes, the new version will appear here with a new date."
+    },
+    {
+     "title": "Contact",
+     "body": "Questions about this policy or your data: info@kulmiss.com."
+    }
+   ]
+  },
+  "ar": {
+   "title": "سياسة الخصوصية",
+   "updated": "آخر تحديث: 17 نوفمبر 2026",
+   "sections": [
+    {
+     "title": "باختصار",
+     "body": "لا حساب في Salaad ولا إعلانات، ولا يرسل أبدًا اسمك أو موقعك أو إعدادات صلاتك. لإصلاح الأخطاء وتحسين التطبيق يرسل Salaad تقارير الأعطال وإحصاءات الاستخدام إلى Google Firebase، ويمكنه استقبال الأخبار والتنبيهات. الثلاثة مفعّلة عند تثبيت التطبيق، ويمكنك إيقاف كلٍّ منها في أي وقت من «الخصوصية والبيانات» في الإعدادات. أوقات الصلاة والأذان والأدوات والقبلة تعمل دون إنترنت تمامًا."
+    },
+    {
+     "title": "إذاعة القرآن",
+     "body": "إذاعة القرآن اختيارية، ولا تتصل إلا عند الضغط على تشغيل. تبث الصوت مباشرة من MP3Quran.net (qurango.net). وكأي موقع، ترى خوادمهم عنوان IP الخاص بك أثناء الاستماع. لا يرسل Salaad إليهم أي شيء آخر: لا اسم ولا موقع ولا معرّفات. راجع MP3Quran.net لسياسة خصوصيتهم."
+    },
+    {
+     "title": "التحديثات والتقييمات",
+     "body": "يسأل Salaad تطبيق متجر Google Play على هاتفك عن توفر إصدار أحدث. وقد يعرض أحيانًا نافذة التقييم الخاصة بـ Google Play. يتولى Google Play الأمرين. لا يرسل Salaad أي بيانات شخصية ولا يرى تقييمك أبدًا. أي تقييم أو مراجعة تتركها تذهب إلى Google وفق سياسة خصوصية Google."
+    },
+    {
+     "title": "تقارير الأعطال والإحصاءات والأخبار",
+     "body": "يستخدم Salaad خدمة Google Firebase لثلاثة أمور. لكلٍّ منها مفتاح خاص في «الخصوصية والبيانات» ضمن الإعدادات. الثلاثة مفعّلة عند تثبيت التطبيق، ويمكنك إيقاف أيٍّ منها في أي وقت. لا تستخدم الإنترنت إلا عند توفره، وحتى ذلك الحين تنتظر التقارير والإحصاءات على هاتفك.\nتقارير الأعطال (Firebase Crashlytics): عند تعطّل التطبيق يُرسَل تقرير فيه ما الذي حدث، وطراز الهاتف، وإصدار Android والتطبيق، والذاكرة والمساحة المتاحة، ومعرّف تثبيت عشوائي. تُحفظ التقارير 90 يومًا.\nإحصاءات الاستخدام (Google Analytics for Firebase): الشاشات التي تُفتح والميزات التي تُستخدم (مثل تغيير إعداد الأذان أو تشغيل إذاعة القرآن)، وإصدار التطبيق، وطراز الهاتف، واللغة، ومعرّف تطبيق عشوائي. تستنتج Google بلدك أو منطقتك من اتصالك بالإنترنت. لا يُجمع المعرّف الإعلاني، ولا تُستخدم البيانات للإعلانات. تُحفظ الإحصاءات شهرين.\nالأخبار والتنبيهات (Firebase Cloud Messaging): تعطي Google التطبيق رمزًا عشوائيًا لتصلك الرسائل. تصلك الرسائل الموجّهة للجميع، ورسائل تحديثات التطبيق، ورسائل لغتك.\nلا يرسل Salaad أبدًا اسمك أو موقعك الدقيق أو أوقات صلاتك أو إعداداتك. تعالج Google هذه البيانات لصالح المطوّر وفق شروط Firebase؛ راجع firebase.google.com/support/privacy."
+    },
+    {
+     "title": "الموقع",
+     "body": "يُستخدم موقعك التقريبي فقط لحساب أوقات الصلاة واتجاه القبلة. يُحفظ على هاتفك ولا يُرسل إلى أي مكان. يمكنك اختيار مدينة بدلًا من مشاركة موقعك."
+    },
+    {
+     "title": "الأذونات",
+     "body": "الإشعارات: لإظهار الأذان وزر إيقافه.\nالمنبّهات والتذكيرات: لرفع الأذان في دقيقته بالضبط.\nالبطارية: كي لا يؤخر الهاتف الأذان أثناء توفير الطاقة.\nالوصول إلى «عدم الإزعاج» (اختياري): لإسكات الهاتف أثناء الصلاة.\nالموقع (اختياري): لمعرفة أوقات صلاتك تلقائيًا.\nالإنترنت: لإذاعة القرآن أثناء التشغيل، ولتقارير الأعطال وإحصاءات الاستخدام والأخبار عندما تكون مفعّلة."
+    },
+    {
+     "title": "بياناتك على هذا الهاتف",
+     "body": "تُحفظ إعداداتك، ومنها موقعك، على هذا الهاتف فقط، ولا تُنسخ إلى أي نسخة احتياطية سحابية. عند الانتقال إلى هاتف جديد بالكابل أو عبر Wi-Fi قد ينقلها أندرويد معك. حذف التطبيق أو مسح بياناته يزيلها تمامًا."
+    },
+    {
+     "title": "حذف بياناتك",
+     "body": "على هاتفك: إلغاء تثبيت Salaad أو مسح بياناته يحذف كل ما حفظه.\nتقارير الأعطال والإحصاءات: أوقفها من الإعدادات ← الخصوصية والبيانات ولن يُرسل شيء بعد ذلك. وإيقاف الإعلانات يحذف أيضًا رمز التطبيق.\nتحذف Google تقارير الأعطال بعد 90 يومًا والإحصاءات بعد شهرين. ولأنه لا يوجد حساب، لا نستطيع معرفة البيانات التي تخصك. لتطلب حذفها قبل ذلك، راسل info@kulmiss.com واذكر نوع هاتفك والتواريخ التي استخدمت فيها التطبيق، وسنحذف ما نجده."
+    },
+    {
+     "title": "الأطفال",
+     "body": "Salaad موجّه لعامة الناس وليس مصممًا للأطفال دون 13 عامًا. ليس فيه محادثة ولا ملفات شخصية ولا إعلانات، ولا يجمع عن قصد بيانات شخصية من الأطفال. إذا ظننت أن بيانات طفل قد أُرسلت، راسل info@kulmiss.com وسنحذف ما نجده."
+    },
+    {
+     "title": "حقوقك",
+     "body": "أينما كنت، يمكنك أن تطلب الاطلاع على البيانات التي تخصك أو تصحيحها أو حذفها، أو أن تطلب منا التوقف عن استخدامها. راسل info@kulmiss.com وسنرد خلال 30 يومًا.\nنتبع الممارسات الجيدة مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي (GDPR) وإعلان حماية البيانات الشخصية الإثيوبي رقم 1321/2024. وفي إثيوبيا يمكنك أيضًا تقديم شكوى إلى هيئة الاتصالات الإثيوبية، وفي الاتحاد الأوروبي أو المملكة المتحدة إلى هيئة حماية البيانات لديك."
+    },
+    {
+     "title": "روابط لمواقع أخرى",
+     "body": "بعض روابط المساعدة (مثل أدلة البطارية لنوع هاتفك) تُفتح في المتصفح، ولتلك المواقع سياسات خصوصية خاصة بها."
+    },
+    {
+     "title": "التغييرات",
+     "body": "إذا تغيّرت هذه السياسة فستظهر النسخة الجديدة هنا بتاريخ جديد."
+    },
+    {
+     "title": "التواصل",
+     "body": "للأسئلة عن هذه السياسة أو عن بياناتك: info@kulmiss.com."
+    }
+   ]
+  },
+  "so": {
+   "title": "Qaanuunka sirta",
+   "updated": "Waxaa la cusbooneysiiyay: 17 Nofembar 2026",
+   "sections": [
+    {
+     "title": "Kooban",
+     "body": "Salaad ma laha akoon iyo xayeysiis, weligiisna ma diro magacaaga, goobtaada ama dejinta salaaddaada. Si cilladaha loo hagaajiyo oo app-ka loo wanaajiyo, Salaad wuxuu Google Firebase u diraa warbixinnada cilladaha iyo tirakoobka isticmaalka, wuxuuna heli karaa ogeysiisyo. Saddexduba way shidan yihiin marka aad rakibto app-ka, mid kastana waad dami kartaa wakhti kasta Dejinta → Asturnaanta iyo xogta. Waqtiyada salaadda, aadaanka, widgets-ka iyo qiblada gebi ahaanba internet la'aan ayay shaqeeyaan."
+    },
+    {
+     "title": "Raadiyaha Quraanka",
+     "body": "Raadiyaha Quraanka waa ikhtiyaari, wuxuuna xiriir sameeyaa marka aad riixdo shid oo kaliya. Wuxuu toos uga sii daayaa MP3Quran.net (qurango.net). Sida bog kasta, server-yadoodu waxay arkayaan IP-gaaga inta aad dhegeysanayso. Salaad wax kale uma diro: magac, goob iyo aqoonsi midna. Qaanuunka sirtooda ka eeg MP3Quran.net."
+    },
+    {
+     "title": "Cusbooneysiinta iyo qiimeynta",
+     "body": "Salaad wuxuu app-ka Google Play Store ee taleefankaaga weydiiyaa haddii nooc ka cusub la heli karo. Mararka qaarkood wuxuu kaloo tusi karaa daaqadda qiimeynta ee Google Play. Labadaba Google Play ayaa maamula. Salaad ma diro xog shakhsi ah, mana arko qiimeyntaada. Qiimeyn ama faallo aad dhaafto waxay tagtaa Google, iyadoo raacaysa qaanuunka sirta ee Google."
+    },
+    {
+     "title": "Warbixinnada cilladaha, tirakoobka iyo ogeysiisyada",
+     "body": "Salaad wuxuu Google Firebase u isticmaalaa saddex shay. Mid kasta wuxuu leeyahay fure u gaar ah oo ku jira Dejinta → Asturnaanta iyo xogta. Saddexduba way shidan yihiin marka aad rakibto app-ka, mid kastana waad dami kartaa wakhti kasta. Internetka waxay isticmaalaan oo kaliya marka uu jiro; ilaa markaas warbixinnada iyo tirakoobku taleefankaaga ayay ku sugaan.\nWarbixinnada cilladaha (Firebase Crashlytics): marka app-ku xumaado, warbixin ayaa la diraa oo ka kooban waxa khaldamay, nooca taleefanka, nooca Android iyo app-ka, xusuusta iyo kaydka bannaan, iyo aqoonsi rakibid oo aan kala sooc lahayn (random). Warbixinnada waxaa la hayaa 90 maalmood.\nTirakoobka isticmaalka (Google Analytics for Firebase): shaashadaha la furo iyo adeegyada la isticmaalo (tusaale ahaan, beddelidda dejinta aadaanka ama shidista Raadiyaha Quraanka), nooca app-ka, nooca taleefanka, luqadda, iyo aqoonsi app oo random ah. Google waxay dalkaaga ama gobolkaaga ka ogaataa xiriirka internetkaaga. Aqoonsiga xayeysiiska lama ururiyo, xogtana looma isticmaalo xayeysiis. Tirakoobka waxaa la hayaa 2 bilood.\nOgeysiisyada (Firebase Cloud Messaging): Google waxay app-ka siisaa calaamad (token) random ah si farriimuhu kuu soo gaaraan. Waxaad heleysaa farriimaha qof walba, cusbooneysiinta app-ka iyo luqaddaada.\nSalaad weligiis ma diro magacaaga, goobtaada saxda ah, waqtiyada salaaddaada ama dejintaada. Google waxay xogtan u maamushaa horumariyaha iyadoo raacaysa shuruudaha Firebase; eeg firebase.google.com/support/privacy."
+    },
+    {
+     "title": "Goobta",
+     "body": "Goobtaada qiyaasta ah waxaa loo isticmaalaa oo kaliya xisaabinta waqtiyada salaadda iyo jihada qiblada. Waxay ku kaydsan tahay taleefankaaga, meelna looma diro. Waxaad dooran kartaa magaalo halkii aad goobtaada wadaagi lahayd."
+    },
+    {
+     "title": "Oggolaanshaha",
+     "body": "Ogeysiisyada: si loo muujiyo aadaanka iyo badhankiisa Jooji.\nAlaarmiga iyo xasuusinta: si aadaanku daqiiqadiisa saxda ah ugu dhawaaqo.\nBatariga: si taleefanku uusan aadaanka u daahin marka uu tamar keydinayo.\nOggolaanshaha Ha-i-dhibin (ikhtiyaari): si taleefanka loo aamusiyo inta salaadda lagu jiro.\nGoobta (ikhtiyaari): si waqtiyada salaaddaada si toos ah loo helo.\nInternetka: Raadiyaha Quraanka inta uu shidan yahay, iyo warbixinnada cilladaha, tirakoobka iyo ogeysiisyada marka ay shidan yihiin."
+    },
+    {
+     "title": "Xogtaada taleefankan ku jirta",
+     "body": "Dejintaada, oo ay ku jirto goobtaadu, waxay ku kaydsan yihiin taleefankan oo kaliya. Laguma koobiyeeyo kayd daruuraha (cloud) ah. Markaad u guurto taleefan cusub adigoo isticmaalaya fiilo ama Wi-Fi, Android wuu kuu soo raacin karaa. Haddii aad tirtirto app-ka ama aad nadiifiso xogtiisa, gebi ahaanba way tirtirmayaan."
+    },
+    {
+     "title": "Tirtirista xogtaada",
+     "body": "Taleefankaaga: haddii aad Salaad ka saarto ama aad tirtirto xogtiisa, wax kasta oo uu kaydiyay waa baaba'aan.\nWarbixinnada cilladaha iyo tirakoobka: ka dami Dejinta → Asturnaanta iyo xogta, wax dambe lama diri doono. Haddii aad damiso Ogeysiisyada, calaamadda (token) app-ka sidoo kale waa la tirtiraa.\nGoogle wuxuu tirtiraa warbixinnada cilladaha 90 maalmood kadib, tirakoobkana 2 bilood kadib. Maadaama aan akoon jirin, ma garan karno xogta adiga kuu gaarka ah. Haddii aad rabto in si ka dhakhso badan loo tirtiro, iimayl u dir info@kulmiss.com, kuna qor nooca taleefankaaga iyo taariikhaha aad app-ka isticmaashay, waxaanu tirtiri doonnaa waxa aan helno."
+    },
+    {
+     "title": "Carruurta",
+     "body": "Salaad waxaa loogu talagalay dadka guud, looma samayn carruurta ka yar 13 sano. Sheeko (chat), bogag shakhsi ah iyo xayeysiis midna ma leh, si ula kac ahna xog shakhsi ah kama ururiyo carruurta. Haddii aad u malaynayso in xogta ilmo la diray, iimayl u dir info@kulmiss.com, waxaanu tirtiri doonnaa waxa aan helno."
+    },
+    {
+     "title": "Xuquuqdaada",
+     "body": "Meel kasta oo aad joogto, waxaad codsan kartaa inaad aragto, saxdo ama tirtirto xogta kugu saabsan, ama inaan joojinno isticmaalkeeda. Iimayl u dir info@kulmiss.com, 30 maalmood gudahood ayaanu kuugu jawaabi doonnaa.\nWaxaan raacnaa hab-dhaqanka wanaagsan sida GDPR-ka Midowga Yurub iyo Xeerka Ilaalinta Xogta Shakhsiga ee Itoobiya Lambar 1321/2024. Itoobiya gudaheeda waxaad kaloo cabasho u gudbin kartaa Hay'adda Isgaarsiinta Itoobiya; Midowga Yurub ama Boqortooyada Ingiriiska, hay'adda ilaalinta xogta ee dalkaaga."
+    },
+    {
+     "title": "Xiriirinta bogag kale",
+     "body": "Xiriirinta caawinta qaarkood (tusaale ahaan, hagaha batariga ee nooca taleefankaaga) waxay ka furmaan browser-kaaga. Bogaggaas waxay leeyihiin qaanuun sir oo iyaga u gaar ah."
+    },
+    {
+     "title": "Isbeddellada",
+     "body": "Haddii qaanuunkan la beddelo, nuqulka cusub halkan ayuu ka soo bixi doonaa isagoo wata taariikh cusub."
+    },
+    {
+     "title": "Xiriir",
+     "body": "Su'aalaha ku saabsan qaanuunkan ama xogtaada: info@kulmiss.com."
+    }
+   ]
+  },
+  "om": {
+   "title": "Imaammata dhuunfaa",
+   "updated": "Kan haaromfame: 17 Sadaasa 2026",
+   "sections": [
+    {
+     "title": "Gabaabumatti",
+     "body": "Salaad herregaa fi beeksisa daldalaa hin qabu, maqaa kee, bakka kee ykn qindaa'ina salaataa kee gonkumaa hin ergu. Dogoggora sirreessuu fi appicha fooyyessuuf, Salaad gabaasa dogoggoraa fi istaatiksii fayyadamaa gara Google Firebase erga, odeeffannoos fudhachuu danda'a. Sadanuu yeroo appicha feetu banaa dha, tokkoon tokkoon isaanii yeroo barbaadde Qindaa'ina → Dhuunfaa fi daataa keessatti dhaamsuu dandeessa. Yeroon salaataa, azaanni, widgets fi qiblaan guutummaatti interneetii malee hojjetu."
+    },
+    {
+     "title": "Raadiyoo Qur'aanaa",
+     "body": "Raadiyoon Qur'aanaa filannoo dha; yeroo taphachiisi tuqxu qofa wal qunnama. MP3Quran.net (qurango.net) irraa kallattiin darba. Akkuma marsariitii kamiyyuu, sarvarri isaanii yeroo ati dhaggeeffattu IP kee arga. Salaad waan biraa homaa hin ergu: maqaa, bakka ykn eenyummaa hin ergu. Imaammata dhuunfaa isaanii MP3Quran.net irratti ilaali."
+    },
+    {
+     "title": "Haaromsaa fi madaallii",
+     "body": "Salaad appii Google Play Store bilbila kee irra jiru gosti haaraan jiraachuu isaa gaafata. Yeroo tokko tokko foddaa madaallii Google Play siif agarsiisuu danda'a. Lachuu Google Play tu hoggana. Salaad daataa dhuunfaa hin ergu, madaallii kees gonkumaa hin argu. Madaalliin ykn yaadni ati kennitu gara Google deema, imaammata dhuunfaa Google jalatti."
+    },
+    {
+     "title": "Gabaasa dogoggoraa, istaatiksii fi odeeffannoo",
+     "body": "Salaad waan sadiif Google Firebase fayyadama. Tokkoon tokkoon isaanii Qindaa'ina → Dhuunfaa fi daataa keessatti furtuu mataa isaa qaba. Sadanuu yeroo appicha feetu banaa dha, tokkoon tokkoon isaanii yeroo barbaadde dhaamsuu dandeessa. Interneetii yeroo jiru qofa fayyadamu; hanga sanaatti gabaasni fi istaatiksiin bilbila kee irratti eeggatu.\nGabaasa dogoggoraa (Firebase Crashlytics): yeroo appichi cabu, gabaasni maaltu dogoggore, gosa bilbilaa, gosa Android fi appichaa, yaadannoo fi kuusaa duwwaa, akkasumas eenyummaa fe'iinsaa carraan uumame of keessaa qabu ni ergama. Gabaasni guyyaa 90f kuufama.\nIstaatiksii fayyadamaa (Google Analytics for Firebase): iskiriinota banaman fi tajaajila fayyadaman (fkn. qindaa'ina azaanaa jijjiiruu ykn Raadiyoo Qur'aanaa taphachiisuu), gosa appichaa, gosa bilbilaa, afaan, akkasumas eenyummaa appii carraan uumame. Google biyya ykn naannoo kee walqunnamtii interneetii keetii irraa beeka. Eenyummaan beeksisa daldalaa hin sassaabamu, daataan kunis beeksisa daldalaaf hin oolu. Istaatiksiin ji'a 2f kuufama.\nOdeeffannoo (Firebase Cloud Messaging): Google akka ergaan siif ga'uuf appichaaf mallattoo (token) carraan uumame kenna. Ergaa nama hundaaf, haaromsa appichaa fi afaan keetiif dhufu ni argatta.\nSalaad maqaa kee, bakka kee sirrii, yeroo salaataa kee ykn qindaa'ina kee gonkumaa hin ergu. Google daataa kana hojjetaa appichaaf haala Firebase tiin hojjeta; firebase.google.com/support/privacy ilaali."
+    },
+    {
+     "title": "Bakka",
+     "body": "Bakki kee tilmaamaa yeroo salaataa fi kallattii qiblaa herreguuf qofa oola. Bilbila kee irratti kuufama, eessayyuu hin ergamu. Bakka kee qooduu mannaa magaalaa filachuu dandeessa."
+    },
+    {
+     "title": "Hayyama",
+     "body": "Beeksisa: azaanaa fi qabduu isaa Dhaabi agarsiisuuf.\nAlaarmii fi yaadachiisa: azaana daqiiqaa sirrii isaatti dhageessisuuf.\nBaatirii: bilbilli humna qusachaa azaana akka hin tursiifne.\nHayyama \"Hin Jeeqin\" (filannoo): yeroo salaataa bilbila callisuuf.\nBakka (filannoo): yeroo salaataa kee ofumaan argachuuf.\nInterneetii: Raadiyoo Qur'aanaaf yeroo inni taphatu, akkasumas gabaasa dogoggoraa, istaatiksii fi odeeffannoof yeroo isaan hojii irra jiran."
+    },
+    {
+     "title": "Daataa kee bilbila kana irra jiru",
+     "body": "Qindaa'inni kee, bakka kee dabalatee, bilbila kana qofa irratti kuufama. Kuusaa duraa (cloud) tokkoottillee hin garagalfamu. Yeroo kebeleedhaan ykn Wi-Fi'n gara bilbila haaraatti ce'itu, Android si waliin geessuu danda'a. Appii haquun ykn daataa isaa qulqulleessuun guutummaatti isaan balleessa."
+    },
+    {
+     "title": "Daataa kee haquu",
+     "body": "Bilbila kee irratti: Salaad balleessuun ykn daataa isaa haquun waan inni kuuse hunda ni balleessa.\nGabaasa rakkoo fi istaatiksii: Qindaa'ina → Dhuunfaa fi daataa keessatti cufi; sana booda homtuu hin ergamu. Beeksisa cufuunis mallattoo (token) appichaa ni haqa.\nGoogle gabaasa rakkoo guyyaa 90 booda, istaatiksii immoo ji'a 2 booda ni haqa. Herregni waan hin jirreef, daataan kam kan kee akka ta'e beekuu hin dandeenyu. Dafee akka haqamu gaafachuuf, gosa bilbila keetii fi guyyoota appicha itti fayyadamte barreessitee gara info@kulmiss.com imeelii ergi; waan argannu ni haqna."
+    },
+    {
+     "title": "Daa'imman",
+     "body": "Salaad namoota hundaaf kan qophaa'e yoo ta'u, daa'imman umuriin isaanii waggaa 13 gadiitiif hin hojjetamne. Haasawa (chat), piroofaayilii fi beeksisa hin qabu; daa'imman irraa daataa dhuunfaa beekaa hin sassaabu. Yoo daataan daa'imaa ergameera jettee yaadde, gara info@kulmiss.com imeelii ergi; waan argannu ni haqna."
+    },
+    {
+     "title": "Mirga kee",
+     "body": "Bakka jirtu kamittuu, daataa waa'ee kee ilaaluu, sirreessuu ykn haquu, ykn akka itti fayyadamuu dhaabnu gaafachuu dandeessa. Gara info@kulmiss.com imeelii ergi; guyyaa 30 keessatti deebii siif kennina.\nGochaalee gaarii kanneen akka GDPR Gamtaa Awurooppaa fi Labsii Eegumsa Daataa Dhuunfaa Itoophiyaa Lakk. 1321/2024 ni hordofna. Itoophiyaa keessatti Abbaa Taayitaa Komunikeeshinii Itoophiyaatti komii dhiyeessuu dandeessa; Gamtaa Awurooppaa ykn UK keessatti immoo qaama eegumsa daataa biyya keetiitti."
+    },
+    {
+     "title": "Geessituu marsariitii biraa",
+     "body": "Geessituuwwan gargaarsaa tokko tokko (fkn. qajeelfama baatirii gosa bilbila keetiif) brawuzara kee keessatti banamu. Marsariitiiwwan sun imaammata dhuunfaa mataa isaanii qabu."
+    },
+    {
+     "title": "Jijjiirama",
+     "body": "Imaammanni kun yoo jijjiirame, gosti haaraan guyyaa haaraa wajjin as irratti mul'ata."
+    },
+    {
+     "title": "Quunnamtii",
+     "body": "Gaaffii imaammata kanaa ykn daataa kee ilaalchisee: info@kulmiss.com."
+    }
+   ]
+  },
+  "am": {
+   "title": "የግላዊነት ፖሊሲ",
+   "updated": "ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 17 2026",
+   "sections": [
+    {
+     "title": "ባጭሩ",
+     "body": "Salaad መለያ እና ማስታወቂያ የለውም፣ ስምዎን፣ ቦታዎን ወይም የሶላት ቅንብሮችዎን ፈጽሞ አይልክም። ስህተቶችን ለማስተካከል እና መተግበሪያውን ለማሻሻል Salaad የብልሽት ሪፖርቶችን እና የአጠቃቀም ስታቲስቲክስን ወደ Google Firebase ይልካል፣ ዜና እና ማሳሰቢያዎችንም ሊቀበል ይችላል። ሦስቱም መተግበሪያውን ሲጭኑ በርተዋል፣ እያንዳንዳቸውን በማንኛውም ጊዜ በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ማጥፋት ይችላሉ። የሶላት ሰዓቶች፣ አዛን፣ ዊጀቶች እና ቂብላ ሙሉ በሙሉ ያለ ኢንተርኔት ይሰራሉ።"
+    },
+    {
+     "title": "የቁርኣን ሬዲዮ",
+     "body": "የቁርኣን ሬዲዮ አማራጭ ነው፤ «አጫውት»ን ሲጫኑ ብቻ ይገናኛል። ከMP3Quran.net (qurango.net) በቀጥታ ድምፅ ያስተላልፋል። እንደ ማንኛውም ድረ ገጽ፣ ሲያዳምጡ የእነሱ ሰርቨሮች የIP አድራሻዎን ያያሉ። Salaad ሌላ ምንም አይልክም፦ ስም፣ ቦታ ወይም መለያ የለም። የግላዊነት ፖሊሲያቸውን በMP3Quran.net ይመልከቱ።"
+    },
+    {
+     "title": "ዝማኔዎች እና ደረጃ አሰጣጥ",
+     "body": "Salaad በስልክዎ ላይ ያለውን የGoogle Play Store መተግበሪያ አዲስ ስሪት መኖሩን ይጠይቃል። አልፎ አልፎ የGoogle Play የደረጃ መስጫ መስኮትንም ሊያሳይ ይችላል። ሁለቱንም Google Play ያስተናግዳል። Salaad ምንም የግል መረጃ አይልክም፣ የሰጡትን ደረጃም ፈጽሞ አያይም። የሚሰጡት ደረጃ ወይም አስተያየት በGoogle የግላዊነት ፖሊሲ መሠረት ወደ Google ይሄዳል።"
+    },
+    {
+     "title": "የብልሽት ሪፖርቶች፣ ስታቲስቲክስ እና ዜና",
+     "body": "Salaad Google Firebaseን ለሦስት ነገሮች ይጠቀማል። እያንዳንዳቸው በቅንብሮች → ግላዊነት እና መረጃ ውስጥ የራሳቸው ማብሪያ አላቸው። ሦስቱም መተግበሪያውን ሲጭኑ በርተዋል፣ ማንኛውንም በማንኛውም ጊዜ ማጥፋት ይችላሉ። ኢንተርኔት የሚጠቀሙት ሲገኝ ብቻ ነው፤ እስከዚያ ሪፖርቶች እና ስታቲስቲክስ በስልክዎ ላይ ይጠብቃሉ።\nየብልሽት ሪፖርቶች (Firebase Crashlytics)፦ መተግበሪያው ሲበላሽ ምን እንደተበላሸ፣ የስልክ ሞዴል፣ የAndroid እና የመተግበሪያው ስሪት፣ ነፃ ማህደረ ትውስታ እና ማከማቻ እንዲሁም በዘፈቀደ የተፈጠረ የጭነት መለያ የያዘ ሪፖርት ይላካል። ሪፖርቶች ለ90 ቀናት ይቀመጣሉ።\nየአጠቃቀም ስታቲስቲክስ (Google Analytics for Firebase)፦ የሚከፈቱ ገጾች እና የሚጠቀሙ ባህሪያት (ለምሳሌ የአዛን ቅንብር መቀየር ወይም የቁርኣን ሬዲዮ ማጫወት)፣ የመተግበሪያው ስሪት፣ የስልክ ሞዴል፣ ቋንቋ እና በዘፈቀደ የተፈጠረ የመተግበሪያ መለያ። Google አገርዎን ወይም ክልልዎን ከኢንተርኔት ግንኙነትዎ ይገምታል። የማስታወቂያ መለያ አይሰበሰብም፣ መረጃውም ለማስታወቂያ አይውልም። ስታቲስቲክስ ለ2 ወራት ይቀመጣል።\nዜና እና ማሳሰቢያዎች (Firebase Cloud Messaging)፦ መልዕክቶች እንዲደርሱዎ Google ለመተግበሪያው በዘፈቀደ የተፈጠረ ቶከን ይሰጣል። ለሁሉም ሰው፣ ለመተግበሪያ ዝማኔዎች እና ለቋንቋዎ የሚላኩ መልዕክቶች ይደርሱዎታል።\nSalaad ስምዎን፣ ትክክለኛ ቦታዎን፣ የሶላት ሰዓቶችዎን ወይም ቅንብሮችዎን ፈጽሞ አይልክም። Google ይህን መረጃ ለገንቢው በFirebase ውሎች መሠረት ያስተናግዳል፤ firebase.google.com/support/privacyን ይመልከቱ።"
+    },
+    {
+     "title": "ቦታ",
+     "body": "ግምታዊ ቦታዎ የሶላት ሰዓቶችን እና የቂብላን አቅጣጫ ለማስላት ብቻ ያገለግላል። በስልክዎ ላይ ይቀመጣል፣ ወደ የትም አይላክም። ቦታዎን ከማጋራት ይልቅ ከተማ መምረጥ ይችላሉ።"
+    },
+    {
+     "title": "ፈቃዶች",
+     "body": "ማሳወቂያዎች፦ አዛኑን እና የ«አቁም» ቁልፉን ለማሳየት።\nማንቂያዎች እና አስታዋሾች፦ አዛኑን በትክክለኛው ደቂቃ ለማሰማት።\nባትሪ፦ ስልኩ ኃይል ሲቆጥብ አዛኑን እንዳያዘገይ።\nየ«አትረብሽ» ፈቃድ (አማራጭ)፦ በሶላት ጊዜ ስልኩን ጸጥ ለማድረግ።\nቦታ (አማራጭ)፦ የሶላት ሰዓቶችዎን በራስ-ሰር ለማግኘት።\nኢንተርኔት፦ ለቁርኣን ሬዲዮ በሚጫወትበት ጊዜ፣ እንዲሁም ለብልሽት ሪፖርቶች፣ ለስታቲስቲክስ እና ለዜና ሲበሩ።"
+    },
+    {
+     "title": "በዚህ ስልክ ላይ ያለው መረጃዎ",
+     "body": "ቅንብሮችዎ፣ ቦታዎን ጨምሮ፣ በዚህ ስልክ ላይ ብቻ ይቀመጣሉ። ወደ ምንም የደመና (cloud) ምትኬ አይገለበጡም። በገመድ ወይም በWi-Fi ወደ አዲስ ስልክ ሲዛወሩ Android ሊያመጣቸው ይችላል። መተግበሪያውን ማራገፍ ወይም መረጃውን ማጽዳት ሙሉ በሙሉ ያጠፋቸዋል።"
+    },
+    {
+     "title": "መረጃዎን መሰረዝ",
+     "body": "በስልክዎ ላይ፦ Salaadን ማራገፍ ወይም መረጃውን ማጽዳት ያስቀመጠውን ሁሉ ያጠፋል።\nየብልሽት ሪፖርቶች እና ስታቲስቲክስ፦ በቅንብሮች → ግላዊነት እና መረጃ ውስጥ ያጥፏቸው፤ ከዚያ በኋላ ምንም አይላክም። ማስታወቂያዎችን ማጥፋት የመተግበሪያውን መለያ ቁጥር (token) ጭምር ይሰርዛል።\nGoogle የብልሽት ሪፖርቶችን ከ90 ቀናት፣ ስታቲስቲክስን ከ2 ወራት በኋላ ይሰርዛል። መለያ ስለሌለ የትኛው መረጃ የእርስዎ እንደሆነ ማወቅ አንችልም። ቀደም ብሎ እንዲሰረዝ ለመጠየቅ፣ የስልክዎን ዓይነት እና መተግበሪያውን የተጠቀሙባቸውን ቀናት ጽፈው ወደ info@kulmiss.com ኢሜይል ይላኩ፤ ያገኘነውን እንሰርዛለን።"
+    },
+    {
+     "title": "ልጆች",
+     "body": "Salaad ለሁሉም ሰው የተዘጋጀ ሲሆን ከ13 ዓመት በታች ለሆኑ ልጆች አልተሰራም። ውይይት (chat)፣ መገለጫ ወይም ማስታወቂያ የለውም፤ ከልጆችም ሆን ብሎ የግል መረጃ አይሰበስብም። የልጅ መረጃ ተልኳል ብለው ካሰቡ ወደ info@kulmiss.com ኢሜይል ይላኩ፤ ያገኘነውን እንሰርዛለን።"
+    },
+    {
+     "title": "መብቶችዎ",
+     "body": "የትም ቢኖሩ ስለእርስዎ ያለውን መረጃ ለማየት፣ ለማስተካከል ወይም ለማስሰረዝ፣ ወይም መጠቀማችንን እንድናቆም መጠየቅ ይችላሉ። ወደ info@kulmiss.com ኢሜይል ይላኩ፤ በ30 ቀናት ውስጥ እንመልሳለን።\nእንደ የአውሮፓ ኅብረት GDPR እና የኢትዮጵያ የግል መረጃ ጥበቃ አዋጅ ቁጥር 1321/2024 ያሉ መልካም ልምዶችን እንከተላለን። በኢትዮጵያ ለኢትዮጵያ ኮሙኒኬሽን ባለሥልጣን ቅሬታ ማቅረብም ይችላሉ፤ በአውሮፓ ኅብረት ወይም በዩናይትድ ኪንግደም ደግሞ ለአገርዎ የመረጃ ጥበቃ ባለሥልጣን።"
+    },
+    {
+     "title": "ወደ ሌሎች ድረ ገጾች የሚወስዱ አገናኞች",
+     "body": "አንዳንድ የእገዛ አገናኞች (ለምሳሌ ለስልክዎ ዓይነት የባትሪ መመሪያዎች) በአሳሽዎ ይከፈታሉ። እነዚያ ድረ ገጾች የራሳቸው የግላዊነት ፖሊሲ አላቸው።"
+    },
+    {
+     "title": "ለውጦች",
+     "body": "ይህ ፖሊሲ ከተቀየረ፣ አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።"
+    },
+    {
+     "title": "ግንኙነት",
+     "body": "ስለዚህ ፖሊሲ ወይም ስለ መረጃዎ ጥያቄዎች፦ info@kulmiss.com።"
+    }
+   ]
+  }
+ },
+ "terms": {
+  "en": {
+   "title": "Terms of use",
+   "updated": "Last updated: 17 November 2026",
+   "sections": [
+    {
+     "title": "Using Salaad",
+     "body": "Salaad is provided to help you keep track of prayer times. By using it you agree to these terms."
+    },
+    {
+     "title": "Free",
+     "body": "Salaad is free. It has no ads, no in-app purchases and no account."
+    },
+    {
+     "title": "Prayer times",
+     "body": "Times are calculated astronomically and may differ from your local mosque or authority. Please check with your local mosque when in doubt, and adjust the times in Settings if needed."
+    },
+    {
+     "title": "Alarms and your phone",
+     "body": "Salaad does its best to play the Athan on time, but your phone's battery saving, settings or system updates can delay or block alarms. Use the Reliability checklist to reduce this. Salaad is not responsible for a missed or late Athan."
+    },
+    {
+     "title": "Recordings",
+     "body": "The Athan recordings belong to their owners and are used under the licences listed in Recording credits & licences."
+    },
+    {
+     "title": "Credits and licences",
+     "body": "Qur'an text: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Meanings: QuranEnc.com. Both are used exactly as published.\nBasmalah calligraphy: Abdelghani AZZI, public domain (Wikimedia Commons).\nQuran Radio: live streams from MP3Quran.net.\nFonts: Amiri Quran and Noto Sans Ethiopic, SIL Open Font License.\nAthan recordings: their sources and licence notes are listed in Settings → About → Recording credits & licences."
+    },
+    {
+     "title": "No warranty",
+     "body": "The app is provided \"as is\", without warranties of any kind, to the extent the law allows."
+    },
+    {
+     "title": "Changes",
+     "body": "These terms may be updated. The new version will appear here with a new date."
+    },
+    {
+     "title": "Contact",
+     "body": "Questions about these terms: info@kulmiss.com."
+    }
+   ]
+  },
+  "ar": {
+   "title": "شروط الاستخدام",
+   "updated": "آخر تحديث: 17 نوفمبر 2026",
+   "sections": [
+    {
+     "title": "استخدام Salaad",
+     "body": "يُقدَّم Salaad لمساعدتك على متابعة أوقات الصلاة. باستخدامه فأنت توافق على هذه الشروط."
+    },
+    {
+     "title": "مجاني",
+     "body": "Salaad مجاني. ليس فيه إعلانات ولا مشتريات داخل التطبيق ولا حساب."
+    },
+    {
+     "title": "أوقات الصلاة",
+     "body": "تُحسب الأوقات فلكيًا وقد تختلف عن مسجدك أو الجهة الرسمية في بلدك. يُرجى التأكد من مسجدك عند الشك، وضبط الأوقات من الإعدادات عند الحاجة."
+    },
+    {
+     "title": "المنبّهات وهاتفك",
+     "body": "يبذل Salaad جهده لرفع الأذان في وقته، لكن توفير البطارية أو إعدادات الهاتف أو تحديثات النظام قد تؤخر المنبّهات أو تمنعها. استخدم قائمة «الموثوقية» للحد من ذلك. Salaad غير مسؤول عن أذان فائت أو متأخر."
+    },
+    {
+     "title": "التسجيلات",
+     "body": "تسجيلات الأذان ملك لأصحابها، وتُستخدم وفق التراخيص المذكورة في «التسجيلات وتراخيصها»."
+    },
+    {
+     "title": "الاعتمادات والتراخيص",
+     "body": "نص القرآن: Tanzil Quran Text (الرسم العثماني)، tanzil.net، برخصة المشاع الإبداعي نسب المصنف 3.0. المعاني: QuranEnc.com. وكلاهما مستخدم كما نُشر تمامًا.\nخط البسملة: عبد الغني عزي، ملكية عامة (ويكيميديا كومنز).\nإذاعة القرآن: بث مباشر من MP3Quran.net.\nالخطوط: Amiri Quran وNoto Sans Ethiopic، برخصة SIL Open Font.\nتسجيلات الأذان: مصادرها وملاحظات تراخيصها مذكورة في الإعدادات ← حول التطبيق ← التسجيلات وتراخيصها."
+    },
+    {
+     "title": "دون ضمان",
+     "body": "يُقدَّم التطبيق «كما هو» دون أي ضمانات، في الحدود التي يسمح بها القانون."
+    },
+    {
+     "title": "التغييرات",
+     "body": "قد تُحدَّث هذه الشروط، وستظهر النسخة الجديدة هنا بتاريخ جديد."
+    },
+    {
+     "title": "التواصل",
+     "body": "للأسئلة عن هذه الشروط: info@kulmiss.com."
+    }
+   ]
+  },
+  "so": {
+   "title": "Shuruudaha isticmaalka",
+   "updated": "Waxaa la cusbooneysiiyay: 17 Nofembar 2026",
+   "sections": [
+    {
+     "title": "Isticmaalka Salaad",
+     "body": "Salaad waxaa loo sameeyay inuu kaa caawiyo la socodka waqtiyada salaadda. Markaad isticmaasho, waxaad oggolaatay shuruudahan."
+    },
+    {
+     "title": "Bilaash",
+     "body": "Salaad waa bilaash. Xayeysiis, wax iibsi gudaha app-ka iyo akoon midna ma leh."
+    },
+    {
+     "title": "Waqtiyada salaadda",
+     "body": "Waqtiyada waxaa lagu xisaabiyaa xiddigis ahaan, waxaana laga yaabaa inay ka duwanaadaan masjidkaaga ama hay'adda deegaankaaga. Fadlan la hubi masjidkaaga haddii aad shaki qabto, haddii loo baahdana waqtiyada ka hagaaji Dejinta."
+    },
+    {
+     "title": "Alaarmiga iyo taleefankaaga",
+     "body": "Salaad wuxuu ku dadaalaa inuu aadaanka waqtigiisa ku dhawaaqo, laakiin keydinta batariga, dejinta ama cusboonaysiinta nidaamka taleefankaagu waxay daahin karaan ama joojin karaan alaarmiga. Isticmaal liiska Kalsoonida si aad tan u yareyso. Salaad mas'uul kama aha aadaan lumay ama daahay."
+    },
+    {
+     "title": "Codadka",
+     "body": "Codadka aadaanka waxaa iska leh milkiilayaashooda, waxaana loo isticmaalaa shatiyada ku qoran Codadka iyo shatiyadooda."
+    },
+    {
+     "title": "Mahadnaq iyo shatiyo",
+     "body": "Qoraalka Quraanka: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Macnayaasha: QuranEnc.com. Labaduba waxaa loo isticmaalay sida ay u daabaceen.\nFarta Bismillaahiga: Abdelghani AZZI, hanti guud (Wikimedia Commons).\nRaadiyaha Quraanka: baahin toos ah oo ka timid MP3Quran.net.\nFarta: Amiri Quran iyo Noto Sans Ethiopic, SIL Open Font License.\nCodadka aadaanka: ilahooda iyo xogta shatiyadooda waxay ku qoran yihiin Dejinta → Ku saabsan → Codadka iyo shatiyadooda."
+    },
+    {
+     "title": "Dammaanad la'aan",
+     "body": "App-ka waxaa la bixiyaa \"sida uu yahay\", dammaanad nooc kasta ah la'aan, ilaa inta sharcigu oggol yahay."
+    },
+    {
+     "title": "Isbeddellada",
+     "body": "Shuruudahan waa la cusboonaysiin karaa. Nuqulka cusub halkan ayuu ka soo bixi doonaa isagoo wata taariikh cusub."
+    },
+    {
+     "title": "Xiriir",
+     "body": "Su'aalaha ku saabsan shuruudahan: info@kulmiss.com."
+    }
+   ]
+  },
+  "om": {
+   "title": "Haala itti fayyadamaa",
+   "updated": "Kan haaromfame: 17 Sadaasa 2026",
+   "sections": [
+    {
+     "title": "Salaad fayyadamuu",
+     "body": "Salaad yeroo salaataa akka hordofattuuf qophaa'e. Itti fayyadamuun haala kanaaf walii galta."
+    },
+    {
+     "title": "Bilisa",
+     "body": "Salaad bilisa dha. Beeksisa, bittaa appicha keessaa fi herrega hin qabu."
+    },
+    {
+     "title": "Yeroo salaataa",
+     "body": "Yeroowwan urjiidhaan herregamu, masjiida kee ykn qaama naannoo keetii irraa adda ta'uu danda'u. Yoo shakkite masjiida kee gaafadhu; yoo barbaachise Qindaa'ina keessatti yeroo sirreessi."
+    },
+    {
+     "title": "Alaarmii fi bilbila kee",
+     "body": "Salaad azaana yeroo isaatti dhageessisuuf ni carraaqa, garuu qusannaan baatirii, qindaa'inni ykn haaromsi sirnaa bilbila keetii alaarmii tursiisuu ykn dhorkuu danda'a. Kana hir'isuuf tarree Amanamummaa fayyadami. Salaad azaana hafe ykn tursiifameef itti gaafatamaa miti."
+    },
+    {
+     "title": "Sagaleewwan waraabaman",
+     "body": "Sagaleewwan azaanaa kan abbootii isaaniiti; hayyama \"Sagaleewwan waraabaman fi hayyama isaanii\" keessatti tarreeffameen fayyadamamu."
+    },
+    {
+     "title": "Galateeffannaa fi hayyama",
+     "body": "Barreeffama Qur'aanaa: Tanzil Quran Text (Uthmani), tanzil.net, Creative Commons Attribution 3.0. Hiika: QuranEnc.com. Lamaanuu akkuma maxxanfametti fayyadamaniiru.\nBarreeffama Basmalaa: Abdelghani AZZI, qabeenya uummataa (Wikimedia Commons).\nRaadiyoo Qur'aanaa: tamsaasa kallattii MP3Quran.net irraa.\nQubee: Amiri Quran fi Noto Sans Ethiopic, SIL Open Font License.\nSagalee azaanaa: maddi isaanii fi yaadannoon hayyamaa Qindaa'ina → Waa'ee → Sagaleewwan waraabaman fi hayyama isaanii keessatti tarreeffameera."
+    },
+    {
+     "title": "Wabii malee",
+     "body": "Appiin \"akkuma jiruutti\", wabii gosa kamiiyyuu malee, hanga seerri hayyamutti kenname."
+    },
+    {
+     "title": "Jijjiirama",
+     "body": "Haalli kun haaromfamuu danda'a. Gosti haaraan guyyaa haaraa wajjin as irratti mul'ata."
+    },
+    {
+     "title": "Quunnamtii",
+     "body": "Gaaffii haala kanaa ilaalchisee: info@kulmiss.com."
+    }
+   ]
+  },
+  "am": {
+   "title": "የአጠቃቀም ደንቦች",
+   "updated": "ለመጨረሻ ጊዜ የተሻሻለው፦ ኖቬምበር 17 2026",
+   "sections": [
+    {
+     "title": "Salaadን መጠቀም",
+     "body": "Salaad የሶላት ሰዓቶችን እንዲከታተሉ ለማገዝ የቀረበ ነው። ሲጠቀሙበት በእነዚህ ደንቦች ይስማማሉ።"
+    },
+    {
+     "title": "ነፃ",
+     "body": "Salaad ነፃ ነው። ማስታወቂያ፣ በመተግበሪያ ውስጥ ግዢ እና መለያ የለውም።"
+    },
+    {
+     "title": "የሶላት ሰዓቶች",
+     "body": "ሰዓቶቹ በሥነ ፈለክ ይሰላሉ፤ ከአካባቢዎ መስጂድ ወይም ባለሥልጣን ሊለዩ ይችላሉ። ጥርጣሬ ካለዎት መስጂድዎን ይጠይቁ፤ ካስፈለገም ሰዓቶቹን ከቅንብሮች ያስተካክሉ።"
+    },
+    {
+     "title": "ማንቂያዎች እና ስልክዎ",
+     "body": "Salaad አዛኑን በሰዓቱ ለማሰማት የተቻለውን ያደርጋል፤ ነገር ግን የስልክዎ ባትሪ ቆጣቢ፣ ቅንብሮች ወይም የሲስተም ዝማኔዎች ማንቂያዎችን ሊያዘገዩ ወይም ሊያግዱ ይችላሉ። ይህን ለመቀነስ የ«አስተማማኝነት» ዝርዝሩን ይጠቀሙ። Salaad ላመለጠ ወይም ለዘገየ አዛን ኃላፊነት አይወስድም።"
+    },
+    {
+     "title": "ቅጂዎች",
+     "body": "የአዛን ቅጂዎቹ የባለቤቶቻቸው ናቸው፤ በ«የቅጂዎች ምንጭ እና ፈቃዶች» በተዘረዘሩት ፈቃዶች መሰረት ይጠቀሙባቸዋል።"
+    },
+    {
+     "title": "ምስጋና እና ፈቃዶች",
+     "body": "የቁርኣን ጽሑፍ፦ Tanzil Quran Text (Uthmani)፣ tanzil.net፣ Creative Commons Attribution 3.0። ትርጉሞች፦ QuranEnc.com። ሁለቱም እንደታተሙት ሳይለወጡ ጥቅም ላይ ውለዋል።\nየቢስሚላህ ካሊግራፊ፦ Abdelghani AZZI፣ የሕዝብ ንብረት (Wikimedia Commons)።\nየቁርኣን ሬዲዮ፦ ከMP3Quran.net የቀጥታ ስርጭት።\nፊደላት፦ Amiri Quran እና Noto Sans Ethiopic፣ SIL Open Font License።\nየአዛን ቅጂዎች፦ ምንጮቻቸው እና የፈቃድ ማስታወሻዎቻቸው በቅንብሮች → ስለ መተግበሪያው → የቅጂዎች ምንጭ እና ፈቃዶች ውስጥ ተዘርዝረዋል።"
+    },
+    {
+     "title": "ዋስትና የለም",
+     "body": "መተግበሪያው «እንዳለ»፣ ሕጉ በሚፈቅደው መጠን ምንም ዓይነት ዋስትና ሳይኖረው ይቀርባል።"
+    },
+    {
+     "title": "ለውጦች",
+     "body": "እነዚህ ደንቦች ሊዘምኑ ይችላሉ። አዲሱ ስሪት ከአዲስ ቀን ጋር እዚህ ይታያል።"
+    },
+    {
+     "title": "ግንኙነት",
+     "body": "ስለእነዚህ ደንቦች ጥያቄዎች፦ info@kulmiss.com።"
+    }
+   ]
+  }
+ }
+}

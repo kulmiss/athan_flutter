@@ -4,8 +4,8 @@ library;
 import 'dart:io';
 import 'dart:ui' as ui;
 
-import 'package:athan/app.dart';
-import 'package:athan/l10n/tr.dart';
+import 'package:salaad/app.dart';
+import 'package:salaad/l10n/tr.dart';
 // ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
@@ -53,7 +53,10 @@ void main() {
     await family('NotoSansArabic', ['$extra/NotoSansArabic.ttf', '$extra/NotoSansArabic-Bold.ttf']);
     await family('NotoSansEthiopic', ['assets/fonts/NotoSansEthiopic.ttf', '$extra/NotoSansEthiopic-Bold.ttf']);
     await family('AmiriQuran', ['assets/fonts/AmiriQuran.ttf']);
-    WaqtApp.debugFonts = ['Roboto', 'NotoSansArabic', 'NotoSansEthiopic'];
+    // Flag emoji on the language picker (Android has its own emoji font).
+    final emoji = File('$extra/NotoColorEmoji.ttf').existsSync();
+    if (emoji) await family('NotoColorEmoji', ['$extra/NotoColorEmoji.ttf']);
+    WaqtApp.debugFonts = ['Roboto', 'NotoSansArabic', 'NotoSansEthiopic', if (emoji) 'NotoColorEmoji'];
   });
 
   Future<void> shot(WidgetTester t, String lang, String name) async {
@@ -103,6 +106,35 @@ void main() {
     });
   }
 
+  // The Basmalah moment after the walkthrough: light and dark, small and big
+  // phones, portrait and landscape, with a meaning line (English) and without
+  // (Arabic). Fails on any layout error.
+  for (final mode in [ThemeMode.light, ThemeMode.dark]) {
+    for (final (lang, size) in [
+      ('en', const Size(360, 780)),
+      ('en', const Size(430, 932)),
+      ('en', const Size(780, 360)),
+      ('ar', const Size(360, 780)),
+    ]) {
+      final name = 'basmalah_${mode.name}_${lang}_${size.width.toInt()}x${size.height.toInt()}';
+      testWidgets(name, (t) async {
+        final h = await AppHarness.open(t, settings: {'basmalahShown': false, 'themeMode': mode.index, 'language': lang});
+        await h.pump(t, key: key, size: size);
+        for (var i = 0; i < 40 && find.byKey(const ValueKey('basmalah')).evaluate().isEmpty; i++) {
+          await t.pump(const Duration(milliseconds: 20));
+        }
+        for (var i = 0; i < 40; i++) {
+          await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 10)));
+          await t.pump(const Duration(milliseconds: 25)); // fade-in done, before it leaves
+        }
+        expect(find.byKey(const ValueKey('basmalah')), findsOneWidget);
+        expect(t.takeException(), isNull);
+        await shot(t, 'all', name);
+        await AppHarness.close(t);
+      });
+    }
+  }
+
   // Both daily cards in full (tall phone), for the owner's review.
   for (final lang in [AppLang.so, AppLang.en, AppLang.ar, AppLang.om, AppLang.am]) {
     testWidgets('cards ${lang.code}', (t) async {
@@ -145,14 +177,10 @@ void main() {
         await settle(t);
         check('onboarding');
         await shot(t, lang.code, n('01_onboarding'));
-        // The consent step and the last (setup) step, with the long
-        // "Continue with Makkah" button beside six dots.
+        // The last (setup) step, with the long "Continue with Makkah"
+        // button beside five dots.
         final onb = t.widget<PageView>(find.byType(PageView)).controller!;
         onb.jumpToPage(4);
-        await settle(t);
-        check('onboarding consent');
-        await shot(t, lang.code, n('01b_onboarding_consent'));
-        onb.jumpToPage(5);
         await settle(t);
         check('onboarding setup');
         await shot(t, lang.code, n('01c_onboarding_setup'));
@@ -184,6 +212,12 @@ void main() {
 
         await t.tap(find.descendant(of: find.byType(NavigationBar), matching: find.byIcon(Icons.explore_outlined)));
         await settle(t);
+        // The test phone has no compass: the no-compass dialog opens first.
+        check('qibla no-compass dialog');
+        expect(find.byKey(const ValueKey('no_compass_dialog')), findsOneWidget);
+        await shot(t, lang.code, n('04b_qibla_no_compass'));
+        await t.tap(find.byKey(const ValueKey('no_compass_ok')));
+        await settle(t);
         check('qibla');
         await shot(t, lang.code, n('04_qibla'));
 
@@ -192,7 +226,9 @@ void main() {
         check('settings');
         await shot(t, lang.code, n('05_settings'));
 
+        // Same order as the Settings list (it is scrolled downwards only).
         final pages = {
+          'set_appearance': '15_appearance',
           'set_athan': '06_athan',
           'set_times': '07_prayer_times',
           'set_alerts': '08_reminders',
@@ -202,7 +238,6 @@ void main() {
           'set_timetable': '12_timetable',
           'set_ramadan': '13_ramadan',
           'set_reliability': '14_reliability',
-          'set_appearance': '15_appearance',
           'set_about': '16_about',
         };
         for (final e in pages.entries) {

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 // ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
@@ -44,6 +45,10 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
   LocationFailure? _failure;
   bool _notifications = false;
 
+  /// The notification permission is asked by itself once, right after the
+  /// location step, so the user goes from one Android dialog to the next.
+  bool _askedNotifications = false;
+
   /// Back from a system settings screen: refresh the ticks.
   late final AppLifecycleListener _life = AppLifecycleListener(onResume: () {
     if (!mounted) return;
@@ -53,7 +58,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
     });
   });
 
-  static const _pages = 6;
+  static const _pages = 5;
 
   @override
   void initState() {
@@ -79,6 +84,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
   Future<void> _locate() async {
     if (ref.read(settingsProvider).location != null) {
       setState(() => _loc = _LocState.done);
+      unawaited(_askNotificationsNext());
       return;
     }
     setState(() => _loc = _LocState.locating);
@@ -95,6 +101,29 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
         _failure = r.failure;
       });
     }
+    unawaited(_askNotificationsNext());
+  }
+
+  /// Next Android dialog after location: notifications (Android 13+; on older
+  /// phones they are already allowed and nothing shows). Only on the setup
+  /// page, only once, and never if they are already allowed.
+  Future<void> _askNotificationsNext() async {
+    if (_askedNotifications || _notifications || _page != _pages - 1) return;
+    _askedNotifications = true;
+    // A short pause so the location result is seen before the next dialog.
+    await Future<void>.delayed(const Duration(milliseconds: 700));
+    if (!mounted || _page != _pages - 1) {
+      _askedNotifications = false; // left the page: ask when they come back
+      return;
+    }
+    final already = (await NativeBridge.status()).notifications;
+    if (!mounted) return;
+    if (already) {
+      setState(() => _notifications = true);
+      return;
+    }
+    final ok = await NativeBridge.requestNotifications();
+    if (mounted) setState(() => _notifications = ok);
   }
 
   void _next() {
@@ -169,6 +198,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
                     Future.delayed(const Duration(milliseconds: 600), () {
                       if (mounted && _page == _pages - 1) _locate();
                     });
+                  } else if (i == _pages - 1 && ref.read(settingsProvider).location != null) {
+                    unawaited(_askNotificationsNext());
                   }
                 },
                 children: [
@@ -200,13 +231,15 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
                     title: tr('onb_widgets'),
                     body: tr('onb_widgets_body'),
                   ),
-                  const _ConsentPage(),
                   _SetupPage(
                     loc: _loc,
                     failure: _failure,
                     notifications: _notifications,
                     onLocate: _locate,
-                    onChooseCity: () => LocationSheet.show(context),
+                    onChooseCity: () async {
+                      await LocationSheet.show(context);
+                      if (mounted && ref.read(settingsProvider).location != null) unawaited(_askNotificationsNext());
+                    },
                     onNotifications: () async {
                       Haptics.tap();
                       final ok = await NativeBridge.requestNotifications();
@@ -242,7 +275,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> with Single
                 ),
                 const SizedBox(width: 12),
                 // Long labels ("Continue with Makkah" in some languages, large
-                // text) shrink to fit beside the six dots instead of overflowing.
+                // text) shrink to fit beside the five dots instead of overflowing.
                 Expanded(
                   child: Align(
                     alignment: AlignmentDirectional.centerEnd,
@@ -549,59 +582,6 @@ class _WidgetsArt extends StatelessWidget {
 
 // ------------------------------------------------------------------- setup
 
-/// "Help improve Salaad": crash reports, usage statistics and announcements.
-/// All on by default; the user can turn any of them off here or later in
-/// Settings → Privacy & data.
-class _ConsentPage extends ConsumerWidget {
-  const _ConsentPage();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final s = ref.watch(settingsProvider);
-    final n = ref.read(settingsProvider.notifier);
-    final c = context.waqt;
-    final t = Theme.of(context).textTheme;
-    // A Material (not a decorated Container) so the tap ripple stays visible.
-    Widget row(String title, String sub, bool value, void Function(bool) set) => Padding(
-          padding: const EdgeInsets.only(bottom: 12),
-          child: Material(
-            color: c.card,
-            clipBehavior: Clip.antiAlias,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(20),
-              side: BorderSide(color: value ? c.emerald.withValues(alpha: 0.6) : c.cardBorder),
-            ),
-            child: SwitchListTile(
-              contentPadding: const EdgeInsetsDirectional.fromSTEB(16, 6, 10, 6),
-              title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Padding(
-                padding: const EdgeInsets.only(top: 4),
-                child: Text(sub, style: TextStyle(color: c.muted, height: 1.35)),
-              ),
-              value: value,
-              onChanged: (v) {
-                Haptics.tap();
-                set(v);
-              },
-            ),
-          ),
-        );
-    return ListView(
-      key: const ValueKey('onb_consent'),
-      padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-      children: [
-        Text(tr('con_title'), style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w700)),
-        const SizedBox(height: 6),
-        Text(tr('con_body'), style: t.bodyLarge?.copyWith(color: c.muted, height: 1.4)),
-        const SizedBox(height: 20),
-        row(tr('set_data_crash'), tr('set_data_crash_sub'), s.crashReports, (v) => n.setPrivacy(crashReports: v)),
-        row(tr('set_data_usage'), tr('set_data_usage_sub'), s.usageStats, (v) => n.setPrivacy(usageStats: v)),
-        row(tr('set_data_news'), tr('set_data_news_sub'), s.announcements, (v) => n.setPrivacy(announcements: v)),
-      ],
-    );
-  }
-}
-
 class _SetupPage extends ConsumerWidget {
   const _SetupPage({
     required this.loc,
@@ -746,7 +726,12 @@ class _StepCard extends StatelessWidget {
           padding: const EdgeInsetsDirectional.only(start: 50, top: 6, end: 8),
           child: Text(subtitle, style: TextStyle(color: c.muted, height: 1.35)),
         ),
-        Row(mainAxisAlignment: MainAxisAlignment.end, children: actions),
+        // Wrap, not Row: two long buttons (e.g. Oromo at large text) move to a
+        // second line instead of overflowing.
+        Align(
+          alignment: AlignmentDirectional.centerEnd,
+          child: Wrap(alignment: WrapAlignment.end, children: actions),
+        ),
       ]),
     );
   }

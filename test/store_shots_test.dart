@@ -4,9 +4,9 @@ library;
 import 'dart:io';
 import 'dart:ui' as ui;
 
-import 'package:athan/app.dart';
-import 'package:athan/core/prayer/qibla.dart';
-import 'package:athan/l10n/tr.dart';
+import 'package:salaad/app.dart';
+import 'package:salaad/core/prayer/qibla.dart';
+import 'package:salaad/l10n/tr.dart';
 // ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
@@ -18,11 +18,17 @@ import 'app_harness.dart';
 /// Raw app screens for the Google Play screenshots (1080 x 2340 px), framed
 /// afterwards by tools/store/screenshots.py. Does nothing unless asked:
 ///
-///   TZ=Africa/Mogadishu SALAAD_STORE=build/store_raw SALAAD_STORE_LANG=en \
+///   TZ=Africa/Mogadishu SALAAD_STORE=build/store_raw SALAAD_STORE_LANG=en [SALAAD_STORE_THEME=dark] \
 ///     flutter test test/store_shots_test.dart
 void main() {
   final out = Platform.environment['SALAAD_STORE'];
   final lang = Tr.resolve(Platform.environment['SALAAD_STORE_LANG'] ?? 'en');
+  // SALAAD_STORE_THEME=dark (or light) for the website's light and dark screenshots.
+  final theme = switch (Platform.environment['SALAAD_STORE_THEME']) {
+    'dark' => {'themeMode': ThemeMode.dark.index},
+    'light' => {'themeMode': ThemeMode.light.index},
+    _ => const <String, Object>{},
+  };
   final key = GlobalKey();
   if (out == null) {
     test('store screenshots (set SALAAD_STORE to make them)', () {}, skip: true);
@@ -47,7 +53,10 @@ void main() {
     await family('NotoSansArabic', ['$extra/NotoSansArabic.ttf', '$extra/NotoSansArabic-Bold.ttf']);
     await family('NotoSansEthiopic', ['assets/fonts/NotoSansEthiopic.ttf', '$extra/NotoSansEthiopic-Bold.ttf']);
     await family('AmiriQuran', ['assets/fonts/AmiriQuran.ttf']);
-    WaqtApp.debugFonts = ['Roboto', 'NotoSansArabic', 'NotoSansEthiopic'];
+    // Flag emoji on the language picker (Android has its own emoji font).
+    final emoji = File('$extra/NotoColorEmoji.ttf').existsSync();
+    if (emoji) await family('NotoColorEmoji', ['$extra/NotoColorEmoji.ttf']);
+    WaqtApp.debugFonts = ['Roboto', 'NotoSansArabic', 'NotoSansEthiopic', if (emoji) 'NotoColorEmoji'];
   });
 
   Future<void> settle(WidgetTester t, [int frames = 8]) async {
@@ -99,7 +108,7 @@ void main() {
   }
 
   testWidgets('home', (t) async {
-    final h = await AppHarness.open(t, settings: {'language': lang.code});
+    final h = await AppHarness.open(t, settings: {'language': lang.code, ...theme});
     await h.pump(t, key: key);
     await settle(t);
     await shot(t, '1_home');
@@ -107,7 +116,7 @@ void main() {
   });
 
   testWidgets('daily cards', (t) async {
-    final h = await AppHarness.open(t, settings: {'language': lang.code});
+    final h = await AppHarness.open(t, settings: {'language': lang.code, ...theme});
     await h.pump(t, key: key);
     final cards = find.byKey(const ValueKey('daily_ayah'), skipOffstage: false);
     await waitFor(t, cards);
@@ -119,7 +128,7 @@ void main() {
   });
 
   testWidgets('radio', (t) async {
-    final h = await AppHarness.open(t, settings: {'language': lang.code});
+    final h = await AppHarness.open(t, settings: {'language': lang.code, ...theme});
     await h.pump(t, key: key, radio: {'state': 'playing', 'id': 'mishary_alafasi'});
     await settle(t);
     final radio = find.byWidgetPredicate((w) => w.runtimeType.toString() == 'RadioCard');
@@ -129,7 +138,7 @@ void main() {
   });
 
   testWidgets('qibla', (t) async {
-    final h = await AppHarness.open(t, settings: {'language': lang.code});
+    final h = await AppHarness.open(t, settings: {'language': lang.code, ...theme});
     await h.pump(t, key: key, heading: Qibla.bearing(2.0469, 45.3182));
     await settle(t);
     await tab(t, Icons.explore_outlined);
@@ -139,7 +148,8 @@ void main() {
   });
 
   testWidgets('athan, timetable, reliability', (t) async {
-    final h = await AppHarness.open(t, settings: {'language': lang.code});
+    // Store picture of a fully set-up phone: "Keep the Athan running" on too.
+    final h = await AppHarness.open(t, settings: {'language': lang.code, 'keepAlive': true, ...theme});
     await h.pump(t, key: key);
     await settle(t);
     await tab(t, Icons.tune_outlined);
@@ -160,7 +170,7 @@ void main() {
   });
 
   testWidgets('language picker', (t) async {
-    final h = await AppHarness.open(t, settings: {'onboarded': false, 'language': '', 'location': null});
+    final h = await AppHarness.open(t, settings: {'onboarded': false, 'language': '', 'location': null, ...theme});
     await h.pump(t, key: key);
     await settle(t);
     for (var i = 0; i < 40 && find.textContaining('Soo dhowow').evaluate().isEmpty; i++) {

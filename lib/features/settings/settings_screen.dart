@@ -9,6 +9,7 @@ import '../../core/theme/app_theme.dart';
 import '../../core/ui/haptics.dart';
 import '../../core/ui/perf.dart';
 import '../../core/ui/widgets.dart';
+import '../../core/website.dart';
 import '../../data/athan_catalog.dart';
 import '../../data/settings.dart';
 import '../../state/providers.dart';
@@ -34,7 +35,8 @@ class SettingsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final s = ref.watch(settingsProvider);
     final status = ref.watch(reliabilityProvider).value;
-    final issues = status?.criticalIssues ?? 0;
+    // Every item on the Reliability page, switches included.
+    final issues = reliabilityPageIssues(status ?? ReliabilityStatus.unknown, s);
     final c = context.waqt;
 
     void push(Widget page) {
@@ -72,6 +74,13 @@ class SettingsScreen extends ConsumerWidget {
           // ------------------------------------------------ most used
           _GroupLabel(tr('set_group_most')),
           _Section(children: [
+            _NavRow(
+              icon: Icons.palette_rounded,
+              tint: const Color(0xFF4FB3D9),
+              title: tr('set_appearance'),
+              value: '$theme · ${s.use24h ? tr('set_24h_short') : tr('set_12h_short')}',
+              onTap: () => push(const _AppearancePage()),
+            ),
             _NavRow(
               icon: Icons.graphic_eq_rounded,
               tint: c.gold,
@@ -163,13 +172,6 @@ class SettingsScreen extends ConsumerWidget {
               onTap: () => push(const _ReliabilityPage()),
             ),
             _NavRow(
-              icon: Icons.palette_rounded,
-              tint: const Color(0xFF4FB3D9),
-              title: tr('set_appearance'),
-              value: '$theme · ${s.use24h ? tr('set_24h_short') : tr('set_12h_short')}',
-              onTap: () => push(const _AppearancePage()),
-            ),
-            _NavRow(
               icon: Icons.info_outline_rounded,
               tint: c.muted,
               title: tr('set_about'),
@@ -213,7 +215,6 @@ class _SummaryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.waqt;
     final ok = issues == 0;
-    final chip = ok ? c.emerald : c.gold;
     return SoftCard(
       padding: EdgeInsets.zero,
       onTap: onLocation,
@@ -238,20 +239,25 @@ class _SummaryCard extends StatelessWidget {
             ]),
           ),
           const SizedBox(width: 8),
-          Material(
-            color: chip.withValues(alpha: 0.15),
-            borderRadius: BorderRadius.circular(12),
-            child: InkWell(
-              borderRadius: BorderRadius.circular(12),
-              onTap: onReliability,
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                child: Row(mainAxisSize: MainAxisSize.min, children: [
-                  Icon(ok ? Icons.check_circle_rounded : Icons.error_rounded, size: 15, color: chip),
-                  const SizedBox(width: 5),
-                  Text(ok ? tr('set_reliable') : tr('set_to_fix', {'n': issues}),
-                      style: TextStyle(color: chip, fontSize: 12, fontWeight: FontWeight.w700)),
-                ]),
+          // Reliability at a glance, icon only: green shield = all good,
+          // gold warning shield = something to fix. Screen readers hear the words.
+          Semantics(
+            container: true, // its own item for screen readers, not merged into the card
+            button: true,
+            label: ok ? tr('set_reliable') : tr('set_to_fix', {'n': issues}),
+            excludeSemantics: true,
+            child: Material(
+              key: const ValueKey('reliability_badge'),
+              color: (ok ? c.emerald : c.gold).withValues(alpha: 0.15),
+              shape: const CircleBorder(),
+              child: InkWell(
+                customBorder: const CircleBorder(),
+                onTap: onReliability,
+                child: Padding(
+                  padding: const EdgeInsets.all(9),
+                  child: Icon(ok ? Icons.verified_user_rounded : Icons.gpp_maybe_rounded,
+                      size: 22, color: ok ? c.emerald : c.gold),
+                ),
               ),
             ),
           ),
@@ -734,6 +740,12 @@ class _AppearancePage extends ConsumerWidget {
           value: s.haptics,
           onChanged: (v) => n.update((x) => x.copyWith(haptics: v)),
         ),
+        _SwitchRow(
+          title: tr('set_basmalah'),
+          subtitle: tr('set_basmalah_sub'),
+          value: s.basmalahOnOpen,
+          onChanged: (v) => n.update((x) => x.copyWith(basmalahOnOpen: v)),
+        ),
       ]),
       _Label(tr('set_performance')),
       _Section(children: [
@@ -946,6 +958,7 @@ class _PrivacyText extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         _DocMeta(tr('privacy_updated')),
+        const _OnlineLink('privacy'),
         _DocSection(
           title: tr('privacy_short'),
           body: tr('privacy_short_body'),
@@ -957,6 +970,10 @@ class _PrivacyText extends StatelessWidget {
         _DocSection(
           title: tr('privacy_play'),
           body: tr('privacy_play_body'),
+        ),
+        _DocSection(
+          title: tr('privacy_firebase'),
+          body: tr('privacy_firebase_body'),
         ),
         _DocSection(
           title: tr('privacy_location'),
@@ -971,12 +988,28 @@ class _PrivacyText extends StatelessWidget {
           body: tr('privacy_data_body'),
         ),
         _DocSection(
+          title: tr('privacy_delete'),
+          body: tr('privacy_delete_body'),
+        ),
+        _DocSection(
+          title: tr('privacy_children'),
+          body: tr('privacy_children_body'),
+        ),
+        _DocSection(
+          title: tr('privacy_rights'),
+          body: tr('privacy_rights_body'),
+        ),
+        _DocSection(
           title: tr('privacy_links'),
           body: tr('privacy_links_body'),
         ),
         _DocSection(
           title: tr('privacy_changes'),
           body: tr('privacy_changes_body'),
+        ),
+        _DocSection(
+          title: tr('privacy_contact'),
+          body: tr('privacy_contact_body'),
         ),
       ]);
 }
@@ -987,9 +1020,14 @@ class _TermsText extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         _DocMeta(tr('terms_updated')),
+        const _OnlineLink('terms'),
         _DocSection(
           title: tr('terms_using'),
           body: tr('terms_using_body'),
+        ),
+        _DocSection(
+          title: tr('terms_free'),
+          body: tr('terms_free_body'),
         ),
         _DocSection(
           title: tr('terms_times'),
@@ -1004,12 +1042,20 @@ class _TermsText extends StatelessWidget {
           body: tr('terms_recordings_body'),
         ),
         _DocSection(
+          title: tr('terms_licences'),
+          body: tr('terms_licences_body'),
+        ),
+        _DocSection(
           title: tr('terms_warranty'),
           body: tr('terms_warranty_body'),
         ),
         _DocSection(
           title: tr('terms_changes'),
           body: tr('terms_changes_body'),
+        ),
+        _DocSection(
+          title: tr('terms_contact'),
+          body: tr('terms_contact_body'),
         ),
       ]);
 }
@@ -1029,6 +1075,8 @@ class _CreditsText extends ConsumerWidget {
       _Hint(tr('credits_quran')),
       if (ref.watch(dailyContentProvider).value case final d?)
         _Hint(tr('credits_meanings', {'list': [for (final e in d.translators.entries) '${_langName(e.key)}: ${e.value}'].join(' · ')})),
+      _Label(tr('credits_basmalah_title')),
+      _Hint(tr('credits_basmalah')),
       _Label(tr('credits_athan_title')),
       _Hint(shorts > 0
           ? '${tr('credits_count', {'n': full.length})} ${tr('credits_shorts', {'n': shorts})}'
@@ -1094,6 +1142,25 @@ class _DocMeta extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(8, 4, 8, 8),
         child: Text(text, style: TextStyle(color: context.waqt.muted, fontSize: 12.5)),
+      );
+}
+
+/// "Read online": opens the same policy on the Salaad website, in the app's language.
+class _OnlineLink extends StatelessWidget {
+  const _OnlineLink(this.page);
+  final String page;
+
+  @override
+  Widget build(BuildContext context) => Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: TextButton.icon(
+          onPressed: () {
+            Haptics.tap();
+            NativeBridge.openUrl(Website.page(page));
+          },
+          icon: const Icon(Icons.open_in_new_rounded, size: 18),
+          label: Text(tr('about_online')),
+        ),
       );
 }
 

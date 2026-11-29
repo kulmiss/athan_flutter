@@ -1,15 +1,15 @@
 import 'dart:io';
 
-import 'package:athan/core/theme/app_theme.dart';
-import 'package:athan/data/daily_content.dart';
-import 'package:athan/features/home/daily_card.dart';
-import 'package:athan/l10n/tr.dart';
+import 'package:salaad/core/theme/app_theme.dart';
+import 'package:salaad/data/daily_content.dart';
+import 'package:salaad/features/home/daily_card.dart';
+import 'package:salaad/l10n/tr.dart';
 // ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive_ce.dart';
-import 'package:athan/state/providers.dart';
+import 'package:salaad/state/providers.dart';
 
 import 'flutter_test_config.dart';
 

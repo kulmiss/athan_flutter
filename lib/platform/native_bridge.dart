@@ -60,7 +60,7 @@ class NativeBridge {
     try {
       return await _ch.invokeMethod<T>(method, args);
     } on PlatformException catch (e) {
-      debugPrint('NativeBridge.$method failed: ${e.message}');
+      if (kDebugMode) debugPrint('NativeBridge.$method failed: ${e.message}');
       return null;
     } on MissingPluginException {
       return null; // tests / non-Android
@@ -151,13 +151,15 @@ class NativeBridge {
 
   /// True-north heading in degrees, magnetometer accuracy (0..3) and
   /// whether a nearby magnet/metal is distorting the compass.
-  static Stream<({double heading, int accuracy, bool interference})> heading(double lat, double lng) =>
+  /// [source] names the sensors used (for Diagnostics), e.g. "accel+mag (no gyroscope)".
+  static Stream<({double heading, int accuracy, bool interference, String source})> heading(double lat, double lng) =>
       _heading.receiveBroadcastStream({'lat': lat, 'lng': lng}).map((e) {
         final m = e as Map<Object?, Object?>;
         return (
           heading: (m['h'] as num).toDouble(),
           accuracy: (m['a'] as num).toInt(),
           interference: m['i'] == true,
+          source: '${m['s'] ?? ''}',
         );
       });
 }

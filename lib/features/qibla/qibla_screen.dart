@@ -14,6 +14,7 @@ import '../../core/ui/haptics.dart';
 import '../../platform/native_bridge.dart';
 import '../../state/providers.dart';
 import '../settings/location_sheet.dart';
+import 'no_compass_dialog.dart';
 import '../../l10n/tr.dart';
 
 /// Qibla compass, smooth and clean.
@@ -29,6 +30,12 @@ class QiblaScreen extends ConsumerStatefulWidget {
   /// Frames per second the dial actually animated at, measured while it was
   /// turning (for Settings → About → Diagnostics). null until measured.
   static double? measuredFps;
+
+  /// Sensors the heading came from, or why there is none (for Diagnostics).
+  static String? compassSource;
+
+  /// No reading this long after starting: the compass is treated as missing.
+  static const silentLimit = Duration(seconds: 5);
   final bool active;
 
   @override
@@ -40,7 +47,8 @@ class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProv
   final _offBy = ValueNotifier<int?>(null); // whole degrees to turn, signed; null until first reading
   final _accuracy = ValueNotifier<int>(3);
   final _interference = ValueNotifier<bool>(false);
-  StreamSubscription<({double heading, int accuracy, bool interference})>? _sub;
+  StreamSubscription<({double heading, int accuracy, bool interference, String source})>? _sub;
+  Timer? _silent;
   late final Ticker _ticker = createTicker(_onFrame);
   Duration _last = Duration.zero;
   double _target = 0;
@@ -68,19 +76,47 @@ class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProv
     final loc = ref.read(settingsProvider).effectiveLocation;
     _qibla = Qibla.bearing(loc.lat, loc.lng);
     _sub?.cancel();
+    _silent?.cancel();
+    // A compass that is listed but never reports (seen on some budget phones)
+    // must not leave a frozen dial: after a few silent seconds, use the sun guide.
+    _silent = Timer(QiblaScreen.silentLimit, () {
+      QiblaScreen.compassSource = 'no reading after ${QiblaScreen.silentLimit.inSeconds} s';
+      _noCompassFound();
+    });
     _sub = NativeBridge.heading(loc.lat, loc.lng).listen(
       (e) {
+        _silent?.cancel();
+        if (e.source.isNotEmpty) QiblaScreen.compassSource = e.source;
+        if (_noCompass && mounted) setState(() => _noCompass = false); // it woke up after all
         _interference.value = e.interference;
         _onReading(e.heading, e.accuracy);
       },
       // Many budget phones ship without a magnetometer: show the sun guide.
       onError: (Object _) {
-        if (mounted) setState(() => _noCompass = true);
+        _silent?.cancel();
+        QiblaScreen.compassSource = 'no compass sensor';
+        _noCompassFound();
       },
     );
   }
 
+  void _noCompassFound() {
+    if (!mounted) return;
+    setState(() => _noCompass = true);
+    _explainNoCompass();
+  }
+
+  /// A friendly dialog the first time the Qibla page opens without a compass.
+  void _explainNoCompass() {
+    if (NoCompassDialog.shownThisRun || !widget.active) return;
+    NoCompassDialog.shownThisRun = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && widget.active) NoCompassDialog.show(context);
+    });
+  }
+
   void _stop() {
+    _silent?.cancel();
     _sub?.cancel();
     _sub = null;
     _primed = false;

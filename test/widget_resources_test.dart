@@ -9,7 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// definition points to exists.
 void main() {
   const res = 'android/app/src/main/res';
-  final widgetsKt = File('android/app/src/main/kotlin/com/kulmis/athan/athan/widget/Widgets.kt').readAsStringSync();
+  final widgetsKt = File('android/app/src/main/kotlin/com/kulmis/salaad/widget/Widgets.kt').readAsStringSync();
   final manifest = File('android/app/src/main/AndroidManifest.xml').readAsStringSync();
 
   Set<String> idsIn(String layout) {
@@ -107,7 +107,7 @@ void main() {
   });
 
   test('every widget receiver class exists in Kotlin', () {
-    final all = Directory('android/app/src/main/kotlin/com/kulmis/athan/athan/widget')
+    final all = Directory('android/app/src/main/kotlin/com/kulmis/salaad/widget')
         .listSync(recursive: true)
         .whereType<File>()
         .where((f) => f.path.endsWith('.kt'))

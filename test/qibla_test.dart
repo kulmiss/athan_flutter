@@ -1,4 +1,4 @@
-import 'package:athan/core/prayer/qibla.dart';
+import 'package:salaad/core/prayer/qibla.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Qibla bearings, distance and the sun guide used on phones without a

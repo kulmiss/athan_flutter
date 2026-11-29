@@ -85,7 +85,7 @@ class Store {
       }
     } catch (e) {
       // Not installed from Play, Play Store missing, offline... never a problem.
-      debugPrint('in-app update skipped: $e');
+      _log('in-app update skipped: $e');
     }
   }
 
@@ -95,7 +95,7 @@ class Store {
     try {
       await InAppUpdate.completeFlexibleUpdate();
     } catch (e) {
-      debugPrint('complete update failed: $e');
+      _log('complete update failed: $e');
     }
   }
 
@@ -124,7 +124,7 @@ class Store {
       await review.requestReview();
       return true;
     } catch (e) {
-      debugPrint('in-app review skipped: $e');
+      _log('in-app review skipped: $e');
       return false;
     }
   }
@@ -134,7 +134,7 @@ class Store {
     try {
       await InAppReview.instance.openStoreListing();
     } catch (e) {
-      debugPrint('open store failed: $e');
+      _log('open store failed: $e');
     }
   }
 }
@@ -298,4 +298,9 @@ class ReviewPolicy {
     if (last != null && now.difference(last).inDays < gapDays) return false;
     return true;
   }
+}
+
+/// Error notes for development only; release builds print nothing.
+void _log(String message) {
+  if (kDebugMode) debugPrint(message);
 }

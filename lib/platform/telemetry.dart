@@ -54,7 +54,7 @@ class Telemetry {
       await Firebase.initializeApp();
       _ready = true;
     } catch (e) {
-      debugPrint('Firebase not configured: $e');
+      _log('Firebase not configured: $e');
       return;
     }
     // Errors are only sent when crash reports are on (Crashlytics checks).
@@ -87,7 +87,7 @@ class Telemetry {
       }
       await FirebaseCrashlytics.instance.setCustomKey('app_language', s.appLang.name);
     } catch (e) {
-      debugPrint('Firebase settings not applied: $e');
+      _log('Firebase settings not applied: $e');
     }
     // Crash reports and statistics need no internet now: Firebase keeps them on
     // the phone and sends them when a connection is available. Only the
@@ -97,7 +97,7 @@ class Telemetry {
       _topicsPending = false;
     } catch (e) {
       _topicsPending = true;
-      debugPrint('Announcement topics not synced yet (offline?): $e');
+      _log('Announcement topics not synced yet (offline?): $e');
     }
   }
 
@@ -185,4 +185,9 @@ class PushTopics {
     if (uri == null || uri.scheme != 'https' || uri.host.isEmpty) return null;
     return uri;
   }
+}
+
+/// Error notes for development only; release builds print nothing.
+void _log(String message) {
+  if (kDebugMode) debugPrint(message);
 }

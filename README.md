@@ -5,7 +5,7 @@
 | **Play Store name** | Salaad: Athan & Qibla |
 | **Launcher name** | Salaad (`res/values/strings.xml` → `app_name`) |
 | **Package (applicationId)** | `com.kulmis.salaad`, permanent once uploaded |
-| **Kotlin package / namespace** | `com.kulmis.athan.athan` (internal only; may differ from the applicationId) |
+| **Dart package / Kotlin package / namespace** | `salaad` / `com.kulmis.salaad` / `com.kulmis.salaad` (one name everywhere) |
 
 > Why not "Athan Pro": that name belongs to an existing app by Quanticapps
 > (`com.quanticapps.athan`), so it would risk rejection for impersonation.
@@ -22,31 +22,33 @@ widgets and Qibla never need the internet; only the optional **Quran Radio** str
 2. [Features](#features)
 3. [Languages](#languages)
 4. [Ayah and Dua of the Day](#ayah-and-dua-of-the-day)
-5. [Design](#design)
-6. [Athan audio](#athan-audio)
-7. [Quran Radio](#quran-radio)
-8. [Home-screen widgets](#home-screen-widgets)
-9. [Reliability: why the Athan always sounds](#reliability-why-the-athan-always-sounds)
-10. [Performance and low-end phones](#performance-and-low-end-phones)
-11. [Updates and ratings (Google Play)](#updates-and-ratings-google-play)
-12. [Firebase: crash reports, statistics, announcements](#firebase-crash-reports-statistics-announcements)
-13. [Security and privacy](#security-and-privacy)
-14. [Project structure](#project-structure)
-15. [Accuracy](#accuracy)
-16. [Icons](#icons)
-17. [Google Play checklist](#google-play-checklist)
+5. [Basmalah screen](#basmalah-screen)
+6. [Design](#design)
+7. [Athan audio](#athan-audio)
+8. [Quran Radio](#quran-radio)
+9. [Home-screen widgets](#home-screen-widgets)
+10. [Reliability: why the Athan always sounds](#reliability-why-the-athan-always-sounds)
+11. [Performance and low-end phones](#performance-and-low-end-phones)
+12. [Updates and ratings (Google Play)](#updates-and-ratings-google-play)
+13. [Firebase: crash reports, statistics, announcements](#firebase-crash-reports-statistics-announcements)
+14. [Security and privacy](#security-and-privacy)
+15. [Project structure](#project-structure)
+16. [Accuracy](#accuracy)
+17. [Icons](#icons)
+18. [Google Play checklist](#google-play-checklist)
+19. [Website](#website)
 
 ---
 
 ## Quick start
 
-From `C:\Users\faadi\StudioProjects\athan`:
+From the project folder (`C:\Users\faadi\StudioProjects\salaad` once renamed):
 
 ```powershell
 flutter pub get
 dart run flutter_launcher_icons   # launcher, adaptive and themed icons
-flutter analyze                   # should report no errors or warnings
-flutter test                      # 190+ tests: accuracy, defaults, Qibla, guards
+flutter analyze                   # must report "No issues found!"
+flutter test                      # 400+ tests: accuracy, defaults, Qibla, Play rules, guards
 flutter run                       # debug on a phone
 flutter run --release             # fast build, closest to what users get
 
@@ -69,6 +71,11 @@ Budget phones (Tecno, Infinix, itel, Samsung A, Redmi) are almost all
 
 If a package version can't be resolved: `flutter pub upgrade --major-versions`.
 
+> **Flutter version.** Built with Flutter 3.47.7 (also checked on 3.50). From Flutter 3.47,
+> `package:flutter/material.dart` is marked as moving to the separate `material_ui` package.
+> Each such import has a one-line `// ignore: deprecated_member_use` so the analyzer stays at
+> zero issues. To move later: `dart fix --apply --code=migrate_design_widgets`, then retest.
+
 ---
 
 ## Features
@@ -78,7 +85,7 @@ If a package version can't be resolved: `flutter pub upgrade --major-versions`.
 | **Home** | Location and date bar (Gregorian date, and the Hijri date with its year, e.g. "17 Jumada al-Ula 1448 AH"); the sun (or moon at night) travelling along the day's arc with a large live countdown; a **Today** row of equal prayer cards (icon, name, Arabic, time; the next one tinted gold with a countdown badge, passed ones dimmed; opens scrolled to the next prayer); 2×2 tiles with live info (Qibla bearing, the next prayer's Athan, the month, Silent on/off); the **Quran Radio** card; the **Ayah of the Day** and **Dua of the Day** cards. The previous design is saved in `backup/home_ui_2026-11-08/`. |
 | **Athan page** | A one-line summary ("The Athan plays for 4 of 5 prayers"), then one card per prayer: icon, name, Arabic, time and "in 1h 24m" (the next prayer is outlined in gold); a coloured **Athan / Notify / Off** choice (Off dims the card); and that prayer's muezzin with ▶ to listen. Tapping the muezzin opens a sheet with Full / Short, the voices (tap to choose, ▶ to listen; Fajr recordings first for Fajr), **Apply to all** (Fajr gets the matching Fajr recording) and **Done**. Sunrise has a compact card. Previews play inside the app with **no notification** (`alarm/PreviewPlayer.kt`). Older designs are in `backup/`. |
 | **Stop with volume buttons** | While an Athan plays, pressing volume up or down fades it out over 1.5 s and stops it. Works on the lock screen. |
-| **Qibla** | True north (magnetic declination from your location), fused rotation-vector sensor (accelerometer + magnetometer on phones without a gyro), tilt-proof heading, a red warning when a magnet or metal distorts the compass, and the figure-8 calibration hint. **No compass sensor** (common on budget phones): a still dial with North at the top and the Kaaba at the Qibla bearing, plus "Face the sun, then turn 120° left" (sun position from the clock and location; at night, degrees from North). A clean dial with the Kaaba on the rim and a ±3° target zone; the middle shows "Turn right 24°" or a green check with "Facing the Qibla" (with a gentle vibration). The dial glides at the screen's frame rate (readings set a target, a ticker eases toward it and stops when still). Direction and distance to Makkah sit below; a calibration hint appears only when the compass needs it. Tap the city to change it. |
+| **Qibla** | True north (magnetic declination from your location), fused rotation-vector sensor on phones with a gyroscope; accelerometer + magnetometer on phones without one (Tecno, Infinix, itel and other budget phones list a rotation vector that is often a stub), and also when the rotation vector stays silent for 1.5 s (`CompassSource` in `HeadingStreamHandler.kt`, `CompassSourceTest.kt`). If no reading arrives within 5 s, the sun guide takes over. Diagnostics shows which sensors are used ("Qibla compass"), tilt-proof heading, a red warning when a magnet or metal distorts the compass, and the figure-8 calibration hint. **No compass sensor** (common on budget phones): a friendly dialog the first time the Qibla page opens in each app run (gently swinging compass, why the dial can't turn, "Use the sun guide"; `no_compass_dialog.dart`, tested in `no_compass_dialog_test.dart`), then a still dial with North at the top and the Kaaba at the Qibla bearing, plus "Face the sun, then turn 120° left" (sun position from the clock and location; at night, degrees from North). A clean dial with the Kaaba on the rim and a ±3° target zone; the middle shows "Turn right 24°" or a green check with "Facing the Qibla" (with a gentle vibration). The dial glides at the screen's frame rate (readings set a target, a ticker eases toward it and stops when still). Direction and distance to Makkah sit below; a calibration hint appears only when the compass needs it. Tap the city to change it. |
 | **Monthly timetable** | Opened from the Month quick action or Settings. Cached offline for 2 months. |
 | **Default Athan** | **Nasser Al-Qatami, short** (the first two takbeers, about 13 s) for every prayer, shown at the top of the Short list with a *Default* tag. A saved "default" or a missing file also plays it (`AthanSound.defaultId` in Dart, `Sounds.DEFAULT` in Kotlin). |
 | **Athan volume and fade-in** | On the Athan page: a volume slider (10–100% of the phone's alarm volume, previews play at that level) and **Fade in**, which starts the Athan softly and rises to your volume over a quarter of the recording (about 3 s for a short Athan, at most 10 s for a full one). **Defaults: 80% volume, fade-in on.** The volume-button fade-out still works. |
@@ -91,8 +98,8 @@ If a package version can't be resolved: `flutter pub upgrade --major-versions`.
 | **Languages** | English, العربية, Soomaali, Afaan Oromoo, አማርኛ. Picked on first start, changed any time in Settings, switched instantly in place. See [Languages](#languages). |
 | **Updates and ratings** | Google Play's in-app update (downloads in the background, then "Restart") and its rating window (only for regular users whose Athan works). "Rate Salaad" in Settings → About. See [Updates and ratings](#updates-and-ratings-google-play). |
 | **Firebase** | Crash reports (Crashlytics), usage statistics (Analytics) and announcements (Cloud Messaging), each with its own switch in **Settings → Privacy & data**. On by default. See [Firebase](#firebase-crash-reports-statistics-announcements). |
-| **Onboarding** | Animated 5-page walkthrough. Location is asked only on the step that needs it. |
-| **Settings** | Flat: every row opens one page, with nothing deeper. Under a summary card (location, method, reliability): **Most used** — *Athan*, *Prayer times* (method, Asr, fine-tune, Hijri date correction), *Reminders & notification* (reminder before prayer, play on silent, sticky notification), *Silent during prayer*; **More** — *Language*, *Ayah & Dua of the Day* (show/hide, saved verses), *Privacy & data* (crash reports, usage statistics, announcements), *Monthly timetable*, *Ramadan*, *Reliability*, *Appearance & widgets* (theme, clock, haptics, performance, widget colours), *About* (about, plus fold-out privacy policy, terms and recording credits). The monthly timetable also opens from the home screen's Month tile. |
+| **Onboarding** | Animated 5-page walkthrough. Location is asked only on the step that needs it; right after it (GPS allowed, refused, or a city chosen), Android's notification permission is asked by itself, once, unless it is already allowed (`onboarding_notifications_test.dart`). |
+| **Settings** | Flat: every row opens one page, with nothing deeper. Under a summary card (location and method, with an icon-only reliability badge: a green shield when every item on the Reliability page is on (permissions, Do Not Disturb access when full silence is used, Maximum reliability, Keep the Athan running), a gold warning shield otherwise; tap it for Reliability. The home banner only warns about the 3 permissions): **Most used** — *Appearance & widgets* (theme, clock, haptics, performance, widget colours), *Athan*, *Prayer times* (method, Asr, fine-tune, Hijri date correction), *Reminders & notification* (reminder before prayer, play on silent, sticky notification), *Silent during prayer*; **More** — *Language*, *Ayah & Dua of the Day* (show/hide, saved verses), *Privacy & data* (crash reports, usage statistics, announcements), *Monthly timetable*, *Ramadan*, *Reliability*, *About* (about, plus fold-out privacy policy, terms and recording credits). The monthly timetable also opens from the home screen's Month tile. |
 | **Appearance** | Light/dark/system theme, 24-hour clock, haptics, Performance (Auto/Lite/Full). Widget colours are under **Widgets**. |
 
 **Default method by region** (until the user picks one in Settings → Prayer times):
@@ -111,8 +118,10 @@ Gaalkacyo, Kismaayo, Baydhabo, Jabuuti*) and "Somaliland" / "Puntland".
 English, Arabic (العربية), Somali (Soomaali), Afaan Oromo (Afaan Oromoo) and Amharic (አማርኛ).
 
 **For users**
-- **First start:** the first screen lists every language in its own script, each with a welcome line. The phone's
-  language is pre-selected if it is one of the five, otherwise English.
+- **First start:** the first screen lists every language in its own script, each with a flag and a welcome line
+  (all rows aligned to the same side; Arabic still reads right-to-left). The phone's language is pre-selected if it
+  is one of the five, otherwise English. The same list is in Settings → Language. Order: English, العربية,
+  Soomaali, አማርኛ, Afaan Oromoo (`languageOrder` in `language_screen.dart`).
 - **Picking a language:** one tap switches the whole app, then onboarding continues in that language. The picker is
   shown once.
 - **Changing it later:** Settings → Language, or *Use phone language*. Arabic also offers Western (0123, the
@@ -138,6 +147,8 @@ English, Arabic (العربية), Somali (Soomaali), Afaan Oromo (Afaan Oromoo) 
   `tools/l10n/gen_native.py` from `tools/l10n/native_strings.json`. Prayer, month and Hijri names come from the app's
   JSON, so both sides match.
   - Kotlin reads the language the app chose, not the phone's: `L10n.kt`.
+    It overrides only the language, and rebuilds its cached text if Android ever resets it, so widgets
+    and notifications stay in that language on every later refresh (`L10nCacheTest.kt`).
 - **Fonts:**
   - Noto Sans Ethiopic is bundled and loaded only when Amharic is used or the language list opens (no flash of
   boxes).
@@ -236,6 +247,30 @@ python3 tools/quran/fetch_verses.py --verify   # download again, compare every c
 - Tested in all languages at 360 px and up to 2× text.
 
 **What's off.** The Daily home-screen widget is still off, because it uses the old format.
+
+---
+
+## Basmalah screen
+
+A short, calm Basmalah screen before the home screen (the calligraphy artwork, not AI text).
+
+| When | What happens |
+| --- | --- |
+| **First install** | After the walkthrough, the Basmalah fades in for about 2.6 s, then home appears. Shown **once**. |
+| **Every open (optional)** | Settings → Appearance → **Show Basmalah when the app opens**. **Off** by default. At most 1.4 s. |
+| **Tap** | Skips it at once. |
+
+- **Never delays the Athan.** It is only a layer over the home screen inside the app. Alarms, notifications and widgets run in Android and don't wait for it.
+- **Artwork:** public-domain Thuluth calligraphy by Abdelghani AZZI (Wikimedia Commons). Drawn as a vector in the theme colour: dark ink in light mode, gold in dark mode, no white box. See [CREDITS.md](CREDITS.md).
+- **Text:** the screen-reader label (and a fallback if the artwork can't load) is Qur'an 1:1 copied exactly from Tanzil, like the Ayah card.
+- **Meaning line:** QuranEnc's meaning of 1:1, copied exactly, for English, Afaan Oromoo and Amharic. None for Arabic; none for Somali because QuranEnc's Somali file has English text for 1:1 (see `QUESTIONS.md` #13).
+- **Fits every screen:** small phones (360 px), big phones, tablets, portrait and landscape.
+- **Reduce motion:** with Android's "Remove animations" on, it appears without fading.
+- **Size:** about 32 KB (15 KB compressed). Works offline.
+
+Files: `lib/features/onboarding/basmalah_screen.dart`, `lib/data/basmalah.dart`, `assets/data/basmalah_art.json`.
+To rebuild the artwork: `python3 tools/basmalah/make_basmalah_art.py --check`.
+Tests: `test/basmalah_test.dart`.
 
 ---
 
@@ -382,6 +417,7 @@ resources exist.
 | Line, Pill | Minimal |
 | **Orbit** | A true circle at any size (the face is one bitmap drawn by `OrbitDial`, shown fitCenter). A **24-hour ring**: midnight at the top, noon at the bottom; each prayer is a dot (Sunrise small and gold), the next prayer's dot is larger with a halo, a marker shows **now**, and an emerald arc fills from the last prayer to now, with a soft arc on to the next. Inside: **1×1** next prayer + "01:24" → **2×2** + "at 3:37" → **3×3+** adds the city and the Hijri date. Redrawn each minute. |
 | **Shamsa** | An **eight-point Islamic star** (gold rim, deep emerald face, fine inner star line), always in proportion. **1×1 / 2×2**: the star with the next prayer and countdown → **wide**: star on the left, the day's six times on the right (current highlighted) → **tall**: star on top, times below. |
+| **Ayah & Dua of the Day** | The same Ayah and Dua as the app's home cards on the same day (`daily_verses.json`, same selection formula, checked by `daily_widget_parity_test.dart` and `DailyWidgetTest.kt`). Headings, meaning and reference follow the app language ("Al-Baqara 2:45", "سورة البقرة ٢:٤٥"); in Arabic only the Qur'an text is shown, as in the app. Text is used exactly as bundled. `widget/Widgets.kt` → `DailyContent`. |
 | **Quran Radio** *(new)* | Live recitation from the home screen: a deep-emerald card with a gold **play / stop** button. **1×1**: the button and the reciter → **2×1**: + live status ("Live", "Connecting…" with a spinner ring, "Paused for the Athan") → **4×1 and wider**: + the Arabic name and riwayah, a red **live dot**, and **◀ ▶** to change reciter. The buttons start or stop the radio directly (no need to open the app); the widget updates the moment the radio starts, stops or changes station, from anywhere (app, notification or widget). It remembers the last reciter played. `widget/RadioWidget.kt`, stations in `alarm/RadioStations.kt` (kept identical to the app's list by `radio_stations_parity_test.dart`). |
 | **Hilal** *(new)* | A **crescent moon** whose shape follows tonight's Hijri day: thin at the start of the month, fuller toward the middle, lit on the right while waxing and on the left while waning, with two small stars in the night sky. The text sits in the dark part of the moon (its padding follows the phase). **1×1**: next prayer + "01:24" → **2×2**: + "at 3:37" → **wide**: the moon beside the Hijri date (big gold day number), the next prayer and its time on a night panel. |
 | **Horizon** *(new)* | A **sky dome** (half circle) on a green ground base, like a mosque dome. The sun moves along its path from sunrise (left) to sunset (right); at night a small moon crosses a night sky. Marks on the path: Sunrise, Dhuhr, Asr, Maghrib, with Fajr and Isha on the horizon; the next prayer's mark is gold. **1×1**: dome + countdown → **2×2**: + next prayer and time → **wide**: dome on the left, the next prayer and today's sunrise / sunset on the right. |
@@ -415,7 +451,7 @@ never lag on budget devices.
 3. **Athan playback** runs in a short-lived `mediaPlayback` foreground service. It stops
    when the Athan ends, after 7 minutes, when you tap Stop, or when you press a volume
    button.
-4. **Keep Athan running** (on by default): a small native foreground service with a pinned,
+4. **Keep Athan running** (off by default; the user turns it on in Reliability, as Google Play wants for this `specialUse` service): a small native foreground service with a pinned,
    silent notification:
    - **Collapsed** (standard Android layout): city · "Maghrib 6:02 PM" · live countdown,
      then "28 min left" on the second line.
@@ -436,6 +472,17 @@ never lag on budget devices.
    a **Test the Athan** button that plays a real Athan 10 seconds later. Aggressive
    brands (Tecno / Infinix / itel, Xiaomi / Redmi / Poco, Samsung, Oppo / Realme, Vivo,
    Huawei / Honor, OnePlus…) get their autostart screen and a dontkillmyapp.com guide.
+
+   **Unrestricted battery → Fix** works in two steps (`BatteryFix.kt`):
+
+   | Step | What the user sees |
+   | --- | --- |
+   | 1. Popup | Android's "Let Salaad always run in the background?" → **Allow**. Done in one tap. |
+   | 2. Backup | If they tap Deny (next Fix tap), the popup did nothing, or the phone has no popup: **Salaad's own battery page** opens, where they choose **Unrestricted**. No searching a list. |
+
+   If that page isn't on the phone, App info opens instead, then Android's battery list as a last
+   resort. The tick turns green by itself when the user comes back. Android never lets an app
+   remove its own battery limits without a tap.
 6. **Diagnostics** (Settings → About → tap *Version* 7 times): measured on the phone itself:
    Athan delay (due time → first sound, target < 1 s), alarm delivery delay, cold start
    (process start → first frame) and Qibla fps, plus a 15-second lock-screen Athan test and
@@ -482,16 +529,18 @@ only for prayer-time or Athan fixes that must reach everyone.
 
 Shown 8 seconds after Home opens, only when **all** of these are true:
 
-- the app was used on at least **5 different days**, and at least **7 days** have passed since the first;
+- at least **7 days** since the first open, and **10 or more app opens**;
 - the reliability check is all green (nobody is asked while their Athan is being blocked);
-- at least **120 days** since the last ask, and at most **3 asks** ever;
+- **not close to an Athan**: not from a prayer time until 10 minutes later, not in the 3 minutes
+  before the next one, and not while any recording is playing;
+- at least **90 days** (3 months) since the last ask, and at most **3 asks** ever;
 - the person is still on Home.
 
 Google also limits how often the window really appears, so sometimes nothing shows. That is
 normal. **Settings → About → Rate Salaad** always opens the Play Store page.
 
 What Salaad stores (Hive `settings` box, key `store_state`, on the phone only): first day of
-use, number of days used, last rating ask, number of asks, last update check, and a declined
+use, number of app opens, number of days used, last rating ask, number of asks, last update check, and a declined
 version. The rules are pure functions (`ReviewPolicy`, `UpdatePolicy`) tested in
 `test/store_test.dart`.
 
@@ -519,6 +568,13 @@ Firebase stays off (the Gradle plugins are applied only when the file exists).
 | `athan_mode_set` | `prayer`, `mode` |
 | `radio_play` | `station`, `started` (1/0) |
 | `daily_share`, `daily_copy`, `daily_bookmark` | `kind` (ayah / dua) |
+
+**All on by default, no extra onboarding page.** The user can turn any of them off any time in
+Settings → Privacy & data. The privacy policy explains each one.
+
+**Uses the internet only when it is there.** Crash reports and statistics wait on the phone
+and are sent when a connection is available. Announcement topic changes made offline are
+retried when the app comes back to the front (and give up after 20 s instead of waiting).
 
 **Nothing is sent before the switches are read.** All three are off in
 `AndroidManifest.xml`; the app turns each one on (or keeps it off) after the first frame.
@@ -564,7 +620,9 @@ budget phone). The Dart part runs after the first frame, so the first screen is 
 - **Permissions:** coarse location only (precise and background location are explicitly
   removed from the merged manifest), internet for Quran Radio and Firebase, no advertising
   ID (`AD_ID` removed), and the alarm,
-  notification and foreground-service permissions the Athan needs.
+  notification and foreground-service permissions the Athan needs. Exact alarms use
+  `SCHEDULE_EXACT_ALARM` (not `USE_EXACT_ALARM`); `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` for the
+  one-tap battery "Allow" popup (your choice; Play reviews it); no full-screen-intent permission. Full list with reasons: `tools/store/PLAY_RELEASE.md`, section 2.
 - **No cloud backup:** settings include your location, so Google cloud backup is off
   (`allowBackup=false`, `res/xml/data_extraction_rules.xml`); phone-to-phone transfer
   still copies settings.
@@ -581,6 +639,9 @@ budget phone). The Dart part runs after the first frame, so the first screen is 
   `google-services.json` holds only public client identifiers; it is safe in the repo.
 - In-app update and the rating window go through the Google Play Store app, not through
   Salaad's internet use. The privacy policy has a section on this ("Updates and ratings").
+- **Privacy policy sections:** short version, Quran Radio, updates and ratings, Firebase, location,
+  permissions, your data on this phone, deleting your data, children, your rights (GDPR-style and
+  Ethiopia's Proclamation No. 1321/2024), links, changes, contact. The website shows the same texts.
 
 ---
 
@@ -606,8 +667,9 @@ lib/
     radio/                     Quran Radio card, station list
     qibla/, timetable/, onboarding/, shell/
 
-android/app/src/main/kotlin/com/kulmis/athan/athan/
+android/app/src/main/kotlin/com/kulmis/salaad/
   MainActivity.kt              Method and event channels
+  BatteryFix.kt                What "Fix" opens for Unrestricted battery, in order
   OemSettings.kt               Brand-specific battery/autostart help
   engine/                      Kotlin mirror of the prayer engine + settings snapshot
   alarm/AlarmScheduler.kt      Exact alarms, watchdog, widget tick
@@ -626,7 +688,14 @@ android/app/src/main/kotlin/com/kulmis/athan/athan/
 tools/make_short_athans.py     Builds the short (takbeer) Athans
 tools/make_reference_times.py  Builds test/fixtures/reference_times.json (adhan library)
 tools/pending_review/          AI-drafted Daily Ayah & Dua, NOT shipped (see its README)
-test/                          Dart tests (engine vs reference, defaults, Qibla, widget layouts, guards)
+tools/store/                   Play listing (en, so), PLAY_RELEASE.md, screenshot/graphic/privacy-page scripts
+store/play_v2/                 Play screenshots (light), feature graphics, promo videos
+store/screenshots_dark/en/     Play screenshots, dark theme (8, 1080×1920: gold-rimmed phone + pop-out close-up; tools/store/screenshots_dark.py)
+web/legal/                     Public privacy policy and terms (PHP, 5 languages, from the app's texts)
+docs/privacy/, docs/terms/     The same pages as static HTML (for hosts without PHP)
+lib/core/website.dart          The website address; "Read online" opens /<language>/privacy/ and /terms/
+QUESTIONS.md                   Decisions taken during the final Play check
+test/                          Dart tests (engine vs reference, defaults, Qibla, widget layouts, Play rules, guards)
 android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, Orbit dial)
 backup/                        Earlier UI designs, kept for reference (not compiled)
 ```
@@ -669,42 +738,71 @@ checked against published times for London, Oslo and the Makkah Umm al-Qura time
 
 ## Google Play checklist
 
-- [ ] Declare `USE_EXACT_ALARM` in the Play Console (allowed for alarm apps).
-- [ ] Justify `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` (time-critical alarms).
-- [ ] Declare `FOREGROUND_SERVICE_SPECIAL_USE` (Keep Athan running) with a description and
-      a short video.
-- [ ] **Release signing:** create an upload key and `android/key.properties` (see the comment
-      at the top of `android/app/build.gradle.kts`). Without it the release build is signed
-      with the debug key, which Play rejects.
-- [ ] `USE_EXACT_ALARM` is reserved for alarm-clock / calendar apps. If Play doesn't accept
-      an Athan app under it, switch to `SCHEDULE_EXACT_ALARM` (user-granted; the reliability
-      checklist already guides the user to allow it).
-- [x] `applicationId` set to `com.kulmis.salaad`; app name "Salaad" (Play title "Salaad: Athan & Qibla").
-- [x] iOS bundle ID also set to `com.kulmis.salaad` (iOS build itself is not ready yet).
-- [x] App icon recoloured to the app's navy theme (`#1B3854` → `#0B1220`) with the same gold mosque; Play icon ready at `assets/icon/play_store_icon_512.png`.
-- [x] Play listing text (simple English): `tools/store/listing_en.md` (name, short and full description).
-- [x] 8 phone screenshots (1080×1920) in `store/screenshots/en/`. To remake them after UI changes:
-      `TZ=Africa/Mogadishu SALAAD_STORE=build/store_raw SALAAD_STORE_LANG=en flutter test test/store_shots_test.dart`,
-      then `python3 tools/store/screenshots.py en` (captions are at the top of that script).
-- [x] Play store art in `assets/icon/512/`: `play_store_icon_512.png` (app icon) and `play_feature_graphic_1024x500.png` (featured graphic; made by `tools/store/feature_graphic.py`).
-- [x] Launch (splash) icon now matches the app icon: navy disc + gold mosque, same on Android 7–11 and 12+ (`drawable/ic_splash.xml`).
-- [ ] Confirm the licence of every bundled recording.
-- [ ] Quran Radio: send MP3Quran.net (mp3quran.net@gmail.com) a short courtesy note that
-      the app uses their public radio API, with credit.
-- [ ] **Data safety form (changed by Firebase).** Declare as *collected*, not shared, encrypted in
-      transit, processed by a service provider (Google), and that users can turn it off:
-      - App info and performance: **Crash logs**, **Diagnostics** (purpose: analytics / app functionality).
-      - App activity: **App interactions** (purpose: analytics).
-      - Device or other IDs: **Device or other IDs** (Firebase installation ID; purpose: analytics, app functionality / messaging).
-      - Location: **no** (Google's country estimate from IP is not app-collected location).
-      - Not collected: advertising ID, name, email, precise or approximate location from the app.
-      In-app update and review are Google Play features and don't change this.
-- [ ] Play Console → App content → **Advertising ID**: "No" (the permission is removed).
-- [ ] Firebase console: Analytics data retention **2 months**; Google signals **off**.
-- [x] Firebase (Crashlytics, Analytics, Cloud Messaging) added with switches; privacy policy,
-      About and footer updated in all 5 languages.
-- [x] In-app update and in-app review added (`lib/platform/store.dart`). Test them on an
-      internal testing track; set `inAppUpdatePriority` 4–5 only for critical fixes.
-- [ ] Foreground service type `mediaPlayback` is used by both the Athan and the radio.
-- [ ] Review the in-app **Privacy policy** and **Terms of use** (Settings → About) with someone qualified,
-      add a contact email, and link the same privacy policy in the Play Console.
+The full step-by-step guide, with every text to paste into the Play Console, is
+**[`tools/store/PLAY_RELEASE.md`](tools/store/PLAY_RELEASE.md)**. Choices made during the final check
+are logged in **[`QUESTIONS.md`](QUESTIONS.md)**.
+
+**Done in the app**
+
+- [x] Targets **Android 16 (API 36)** (`compileSdk`/`targetSdk` at least 36), as Play requires for new apps.
+- [x] Exact alarms use **`SCHEDULE_EXACT_ALARM`** (user-granted, asked in onboarding and Reliability);
+      `USE_EXACT_ALARM` is removed, so no exact-alarm declaration is needed.
+- [ ] `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` is declared (one-tap "Allow" popup, your choice).
+      Play may ask why: see `tools/store/PLAY_RELEASE.md` section 1. If Play rejects it, remove
+      the line from the manifest; Fix then opens Salaad's battery page and nothing else changes.
+- [x] No full-screen intent; the Athan uses a heads-up notification with Stop.
+- [x] Foreground services: `mediaPlayback` (Athan, radio) and `specialUse` ("Keep the Athan running",
+      **off by default**, the user turns it on).
+- [x] Coarse location only; no precise or background location; no advertising ID.
+- [x] Firebase (Crashlytics, Analytics, Cloud Messaging): on by default, each can be turned off
+      in Settings → Privacy & data, explained in the privacy policy.
+- [x] In-app update and in-app review (`lib/platform/store.dart`).
+- [x] Privacy policy and terms on the website: `https://salaad.kulmiss.com/en/privacy/` and `/en/terms/` (see [Website](#website)). The older PHP pages (`web/legal/`) and static pages (`docs/`) still work as a backup.
+      matches what the app does, in all 5 languages.
+- [x] Basmalah artwork credit (public domain) in Settings → About → Credits and in `CREDITS.md`.
+- [x] Tanzil and QuranEnc credits in Settings → About → Recording credits & licences; no ads anywhere.
+- [x] Upload key `android/upload-keystore.jks` + `android/key.properties` (both git-ignored; back them up).
+- [x] `applicationId` `com.kulmis.salaad`; iOS bundle ID the same (iOS build not ready yet).
+- [x] Store art: dark-theme screenshots in `store/screenshots_dark/en/` (8, the ones to upload), light ones in `store/play_v2/`, feature graphics, promo videos; icon in `assets/icon/512/`.
+- [x] Listing text: `tools/store/listing_en.md` and `tools/store/listing_so.md` (Somali, needs a native read).
+- [x] `test/play_policy_test.dart` fails if any of the rules above come back.
+
+**You must do** (details in `tools/store/PLAY_RELEASE.md`)
+
+- [ ] Put the website online (site folder `docs/deploy.md`), then paste
+      `https://salaad.kulmiss.com/en/privacy/` in the Play Console.
+- [ ] Data safety form, foreground-service declarations (+ demo video), content rating, target
+      audience (13+), ads = No: answers in PLAY_RELEASE.md sections 3–5.
+- [ ] Personal account created after 13 Nov 2023: closed test with 12+ testers for 14 days first.
+- [ ] Build the AAB, upload, accept Play App Signing; check "Memory page size" (16 KB) in the
+      App bundle explorer; upload Crashlytics symbols.
+- [ ] Firebase console: Analytics data retention **2 months**, Google signals **off**.
+- [ ] Confirm the licence of every bundled recording (including use in the promo video).
+- [ ] Quran Radio: send MP3Quran.net a short courtesy note that the app uses their public radio API, with credit.
+- [ ] Have native speakers review the so/om/am/ar texts (`tools/l10n/review/`).
+- [ ] Test on your phones: PLAY_RELEASE.md section 10.
+
+---
+
+## Website
+
+The landing page, privacy policy and terms live in a separate project: **`C:\laragon\www\salaad`**
+(its own README explains everything). Address: **https://salaad.kulmiss.com**.
+
+| | |
+| --- | --- |
+| **Pages** | `/<lang>/` home, `/<lang>/privacy/`, `/<lang>/terms/` in en, ar, so, om, am |
+| **Play Console links** | Privacy `https://salaad.kulmiss.com/en/privacy/` · Terms `https://salaad.kulmiss.com/en/terms/` |
+| **Same texts as the app** | The privacy policy and terms on the site are this app's `privacy_*` / `terms_*` texts, copied by the site's `tools/sync_app_texts.py --app <this folder>`; a site test fails if they differ |
+| **From the app** | Settings → About → Privacy policy / Terms → **Read online** opens the page in the app's language (`lib/core/website.dart`) |
+| **Screenshots** | Real app screens from `test/store_shots_test.dart` (`SALAAD_STORE_THEME=light` or `dark` for the site) |
+| **Preview** | In the site folder: `python3 build.py`, then open http://salaad.test (Laragon) |
+| **Put online** | The site's `docs/deploy.md`: Cloudflare Pages, GitHub Pages or shared hosting |
+
+When you change a privacy or terms text here, run in the site folder:
+
+```
+python3 tools/sync_app_texts.py --app C:\Users\faadi\StudioProjects\salaad
+python3 build.py
+```
+
