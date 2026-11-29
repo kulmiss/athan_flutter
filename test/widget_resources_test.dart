@@ -62,7 +62,28 @@ void main() {
 
   final all = specs();
 
-  test('Widgets.kt specs were found', () => expect(all.length, greaterThan(40)));
+  // Mihrab 3, Tile 6, Calendar 4, Hilal 3, Horizon 3 (the other designs use the v2 renderer).
+  test('Widgets.kt specs were found', () => expect(all.length, 19));
+
+  test('v2 widgets: every layout and view the renderer uses exists', () {
+    final w2 = File('android/app/src/main/kotlin/com/kulmis/salaad/widget/v2/W2.kt').readAsStringSync();
+    final layouts = RegExp(r'R\.layout\.(w2_\w+)').allMatches(w2).map((m) => m.group(1)!).toSet();
+    expect(layouts.length, greaterThan(10));
+    final ids = <String>{for (final l in layouts) ...idsIn(l)};
+    for (final m in RegExp(r'R\.id\.(w2_\w+)').allMatches(w2)) {
+      expect(ids, contains(m.group(1)), reason: 'W2.kt writes to a view no w2_ layout has: ${m.group(1)}');
+    }
+    for (final l in layouts) {
+      final xml = File('$res/layout/$l.xml').readAsStringSync();
+      for (final m in RegExp(r'@(color|drawable|string|dimen)/(\w+)').allMatches(xml)) {
+        if (m.group(1) == 'dimen') {
+          expect(File('$res/values/w2.xml').readAsStringSync(), contains('name="${m.group(2)}"'));
+        } else {
+          expect(exists(m.group(1)!, m.group(2)!), isTrue, reason: '$l → @${m.group(1)}/${m.group(2)}');
+        }
+      }
+    }
+  });
 
   for (final a in all) {
     final layout = a[0].replaceFirst('R.layout.', '');
@@ -76,14 +97,12 @@ void main() {
       if (flag(4, 'header')) need.addAll(['location', 'hijri']);
       if (flag(5, 'arabic')) need.add('next_ar');
       if (flag(6, 'nextTime')) need.add('next_time');
-      if (flag(-1, 'dial')) need.add('orbit_dial');
       if (flag(-1, 'calendar')) {
         need.addAll(['cal_day', 'cal_month']);
         if (!flag(-1, 'calendarDayOnly')) need.add('cal_week');
       }
       if (flag(-1, 'art')) need.add('shape_art');
       if (flag(-1, 'moonPad')) need.add('text_box');
-      if (flag(-1, 'hex')) need.addAll([for (var k = 0; k < 6; k++) 'hex_$k']);
       if (flag(-1, 'sunLine')) need.add('sun_line');
       final tile = a.firstWhere((x) => x.startsWith('tileSize'), orElse: () => '');
       if (tile.contains('"m"') || tile.contains('"w"')) need.add('tile_date');
@@ -137,7 +156,6 @@ void main() {
     for (final layout in [
       'widget_hilal_s', 'widget_hilal_m', 'widget_hilal_w',
       'widget_horizon_s', 'widget_horizon_m', 'widget_horizon_w',
-      'widget_honeycomb_s', 'widget_honeycomb_m', 'widget_honeycomb_w', 'widget_honeycomb_l',
     ]) {
       test(layout, () {
         final xml = File('$res/layout/$layout.xml').readAsStringSync();
