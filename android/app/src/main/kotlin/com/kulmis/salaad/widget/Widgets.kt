@@ -343,23 +343,32 @@ object WidgetUpdater {
     /** Drawn art is 360 px across: sharp up to ~4 cells, ~0.5 MB per bitmap. */
     private const val ART_PX = 360
 
+    /**
+     * Every prayer-widget provider, one per [Design]. The single list for
+     * updates AND for the minute tick: before, the tick check missed Hilal,
+     * Horizon and Honeycomb, so a home screen with only those froze its countdown.
+     */
+    val PRAYER_PROVIDERS: Map<Design, Class<out AppWidgetProvider>> = linkedMapOf(
+        Design.CLASSIC to PrayerWidgetProvider::class.java,
+        Design.MIHRAB to MihrabWidgetProvider::class.java,
+        Design.MOSAIC to MosaicWidgetProvider::class.java,
+        Design.COUNTDOWN to CountdownWidgetProvider::class.java,
+        Design.LANTERN to LanternWidgetProvider::class.java,
+        Design.CELESTIAL to CelestialWidgetProvider::class.java,
+        Design.LINE to LineWidgetProvider::class.java,
+        Design.PILL to PillWidgetProvider::class.java,
+        Design.TILE to TileWidgetProvider::class.java,
+        Design.ORBIT to OrbitWidgetProvider::class.java,
+        Design.SHAMSA to ShamsaWidgetProvider::class.java,
+        Design.CALENDAR to CalendarWidgetProvider::class.java,
+        Design.HILAL to HilalWidgetProvider::class.java,
+        Design.HORIZON to HorizonWidgetProvider::class.java,
+        Design.HONEYCOMB to HoneycombWidgetProvider::class.java,
+    )
+
     fun updateAll(ctx: Context) {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return
-        renderPrayers(ctx, mgr, ids(ctx, mgr, PrayerWidgetProvider::class.java), Design.CLASSIC)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, MihrabWidgetProvider::class.java), Design.MIHRAB)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, MosaicWidgetProvider::class.java), Design.MOSAIC)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CountdownWidgetProvider::class.java), Design.COUNTDOWN)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, LanternWidgetProvider::class.java), Design.LANTERN)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CelestialWidgetProvider::class.java), Design.CELESTIAL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, LineWidgetProvider::class.java), Design.LINE)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, PillWidgetProvider::class.java), Design.PILL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, TileWidgetProvider::class.java), Design.TILE)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, OrbitWidgetProvider::class.java), Design.ORBIT)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, ShamsaWidgetProvider::class.java), Design.SHAMSA)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CalendarWidgetProvider::class.java), Design.CALENDAR)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HilalWidgetProvider::class.java), Design.HILAL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HorizonWidgetProvider::class.java), Design.HORIZON)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HoneycombWidgetProvider::class.java), Design.HONEYCOMB)
+        for ((design, cls) in PRAYER_PROVIDERS) renderPrayers(ctx, mgr, ids(ctx, mgr, cls), design)
         renderDaily(ctx, mgr, ids(ctx, mgr, DailyWidgetProvider::class.java))
         RadioWidget.update(ctx)
     }
@@ -421,6 +430,7 @@ object WidgetUpdater {
     private fun build(ctx: Context, spec: Spec, snap: Snapshot?): RemoteViews {
         val rv = RemoteViews(ctx.packageName, spec.layout)
         rv.setOnClickPendingIntent(R.id.widget_root, openApp(ctx))
+        rv.setInt(R.id.widget_root, "setLayoutDirection", L10n.layoutDirection(ctx))
         if (snap == null) {
             rv.setTextViewText(R.id.next_name, L10n.s(ctx, R.string.w_open))
             return rv
@@ -508,6 +518,7 @@ object WidgetUpdater {
         fun build(layout: Int, withDua: Boolean): RemoteViews {
             val rv = RemoteViews(ctx.packageName, layout)
             rv.setOnClickPendingIntent(R.id.daily_root, openApp(ctx))
+            rv.setInt(R.id.daily_root, "setLayoutDirection", L10n.layoutDirection(ctx))
             rv.setTextViewText(R.id.daily_ayah_title, L10n.s(ctx, R.string.w_daily_ayah))
             if (withDua) rv.setTextViewText(R.id.daily_dua_title, L10n.s(ctx, R.string.w_daily_dua))
             if (content != null) {
@@ -625,12 +636,7 @@ object WidgetUpdater {
     /** True if any prayer widget (not the daily card) is on the home screen. */
     fun hasPrayerWidgets(ctx: Context): Boolean {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return false
-        return listOf(
-            PrayerWidgetProvider::class.java, MihrabWidgetProvider::class.java, MosaicWidgetProvider::class.java,
-            CountdownWidgetProvider::class.java, LanternWidgetProvider::class.java, CelestialWidgetProvider::class.java,
-            LineWidgetProvider::class.java, PillWidgetProvider::class.java, TileWidgetProvider::class.java,
-            OrbitWidgetProvider::class.java, ShamsaWidgetProvider::class.java, CalendarWidgetProvider::class.java,
-        ).any { mgr.getAppWidgetIds(ComponentName(ctx, it)).isNotEmpty() }
+        return PRAYER_PROVIDERS.values.any { mgr.getAppWidgetIds(ComponentName(ctx, it)).isNotEmpty() }
     }
 
     private fun format(ctx: Context, t: Long, use24h: Boolean): String {

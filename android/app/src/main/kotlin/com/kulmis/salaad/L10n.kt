@@ -50,6 +50,17 @@ object L10n {
     internal fun canReuse(cachedFor: String?, cachedLocale: String?, wanted: String): Boolean =
         cachedFor == wanted && cachedLocale == wanted
 
+    /** Right-to-left app languages (pure rule, tested). */
+    fun isRtl(lang: String): Boolean = lang == "ar"
+
+    /**
+     * View.LAYOUT_DIRECTION_RTL / _LTR for the app language. Widgets set it on
+     * their root view, because the launcher inflates them with the *phone's*
+     * direction: Arabic in the app on an English phone must still mirror.
+     */
+    fun layoutDirection(ctx: Context): Int =
+        if (isRtl(lang(ctx))) android.view.View.LAYOUT_DIRECTION_RTL else android.view.View.LAYOUT_DIRECTION_LTR
+
     fun s(ctx: Context, id: Int, vararg args: Any): String =
         if (args.isEmpty()) res(ctx).getString(id) else res(ctx).getString(id, *args)
 

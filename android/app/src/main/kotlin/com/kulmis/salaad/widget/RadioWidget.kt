@@ -98,6 +98,7 @@ object RadioWidget {
     private fun build(ctx: Context, size: Size, st: RadioStations.Station, look: Look): RemoteViews {
         val rv = RemoteViews(ctx.packageName, size.layout)
         rv.setOnClickPendingIntent(R.id.radio_root, openApp(ctx))
+        rv.setInt(R.id.radio_root, "setLayoutDirection", L10n.layoutDirection(ctx))
         rv.setTextViewText(R.id.radio_station, stationName(ctx, st))
         rv.setTextViewText(R.id.radio_status, L10n.s(ctx, look.status))
         rv.setImageViewResource(R.id.radio_play, if (look.active) R.drawable.ic_radio_stop else R.drawable.ic_radio_play)
