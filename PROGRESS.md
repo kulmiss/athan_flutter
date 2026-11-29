@@ -4,23 +4,26 @@ Updated after every finished step. Newest task at the top.
 
 ## Current task: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
 
-📍 Now: Step 3 of 9 — Build the widget design system
-📊 Progress: ▓▓░░░░░░░░ 20% done / 80% left
-✅ Just finished: inventory (17 widgets), plan approved, baseline pushed, 3 live fixes (frozen countdown, RTL, phone-language redraw)
-⏭️ Next: shared design system + the 12 widgets
-⚠️ Waiting for me: GitHub billing (Actions won't start: "recent account payments have failed"), so checks run locally
-⏱️ Time left (estimate): several working sessions
+📍 Now: Step 5 of 9 — Widget settings when placing
+📊 Progress: ▓▓▓▓▓▓░░░░ 55% done / 45% left
+✅ Just finished: v2 renderer wired in (Today, Countdown, Minimal, Glass, new Clock); 6 merged widgets keep working and are hidden; 10 old designs removed; CI green (release build too)
+⏭️ Next: settings screen when placing a widget; then theme options for Mihrab, Tile, Calendar, Hilal, Day path
+⚠️ Waiting for me: make the repo private again (it is still public); GitHub billing for CI after that
+⏱️ Time left (estimate): 2–3 working sessions
 
 - [x] 1. Inventory of the 17 widgets; 12 approved; removed 6 stay working and hidden (Android 9+)
-- [x] 2. Baseline commit pushed (`4bbc85a`); branch `widgets-12`; draft PR #1; CI workflow added
+- [x] 2. Baseline commit pushed (`4bbc85a`); branch `widgets-12`; draft PR #1; CI workflow added and green
 - [x] 2a. Live fixes: tick list missed Hilal/Horizon/Honeycomb; RTL from app language; redraw on phone-language change
-- [ ] 3. Design system: tokens (light, dark, system, Material You on 12+), opacity, shared building blocks (nested RemoteViews)
-- [ ] 4. The 12 widgets, each with layouts per size (1x1 … 5x2/4x4), Android 12+ size maps and 8–11 size picking
-- [ ] 5. Widget settings when placing (theme, opacity, Hijri, sunrise, 12/24 h), reconfigurable
-- [ ] 6. Old providers: Mosaic, Honeycomb → Today; Lantern → Mihrab; Celestial → Hilal; Orbit → Day path; Shamsa → Countdown (kept, hidden from picker on 9+)
-- [ ] 7. Previews, TalkBack descriptions, texts in 5 languages (marked for native review)
-- [ ] 8. Tests: layout choice per size, texts per language, Hijri, next prayer across midnight/time zones; screenshot contact sheet; release build; app size
+- [x] 3. Design system: tokens (light, dark, follow phone, Material You on 12+), opacity, blocks (`widget/v2/W2.kt`)
+- [x] 4. Today, Countdown, Minimal, Glass, Clock: a layout per size (1x1 … 4x4, 5x2); larger font → simpler layout
+- [ ] 4b. Mihrab, Tile, Calendar, Hilal, Day path: theme/opacity options and Hijri where room
+- [ ] 5. Widget settings when placing (theme, opacity, Hijri, sunrise), reconfigurable
+- [x] 6. Old providers: Mosaic, Honeycomb → Today; Shamsa → Countdown; Lantern → Mihrab; Celestial → Hilal; Orbit → Day path (hidden on 9+)
+- [x] 7. Previews (rendered), TalkBack descriptions, names/descriptions in 5 languages (drafts for review)
+- [ ] 8. Tests: done so far — size choice, options, providers, resources, 900-render overflow check (5 languages × font 1.0/1.3/2.0); still to do — next prayer across midnight/time zones, contact sheet for the report
 - [ ] 9. Report `claude/widgets-report.md`, phone checklist `claude/widgets-phone-test.md`, version bump, release notes
+
+Known limits so far: the Clock widget's digits follow the phone's language (it is the system clock, so it is always exact even when the app sleeps); no Android emulator on this PC (Paparazzi uses the real layout engine instead).
 
 ## Earlier: Qibla compass not moving on a Tecno phone (29 Nov 2026)
 
