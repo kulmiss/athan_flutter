@@ -336,24 +336,19 @@ object WidgetUpdater {
     private fun snapshot(ctx: Context, cfg: WaqtConfig): Snapshot {
         val (today, tomorrow) = AlarmScheduler.upcoming(cfg)
         val now = System.currentTimeMillis()
-        var current = -1
-        for (i in 0..5) if (today[i] != PrayerEngine.UNDEFINED && today[i] <= now) current = i
-        val upcoming = (0..5).firstOrNull { today[it] != PrayerEngine.UNDEFINED && today[it] > now }
-        val isTomorrow = upcoming == null
-        val next = upcoming ?: 0
+        val np = NextPrayer.at(today, tomorrow[0], now)
         val c = Calendar.getInstance()
         val h = Hijri.fromGregorian(c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH), cfg.hijriAdjust)
         return Snapshot(
             times = today,
-            current = current,
-            next = next,
-            nextAt = if (isTomorrow) tomorrow[0] else today[next],
-            tomorrow = isTomorrow,
+            current = np.current,
+            next = np.next,
+            nextAt = np.nextAt,
+            tomorrow = np.tomorrow,
             use24h = cfg.use24h,
             label = cfg.label.substringBefore(',').ifEmpty { L10n.s(ctx, R.string.w_here) },
-            tileTheme = cfg.tileThemeFor(current),
-            // Before Fajr the interval started at yesterday's Isha (≈ today's minus a day).
-            prevAt = if (current >= 0) today[current] else if (today[5] != PrayerEngine.UNDEFINED) today[5] - 86_400_000L else now,
+            tileTheme = cfg.tileThemeFor(np.current),
+            prevAt = np.prevAt,
             hijri = L10n.hijri(ctx, h),
             hijriDay = h[2],
         )
@@ -479,16 +474,18 @@ object WidgetUpdater {
         val times = (0..5).map { format(ctx, s.times[it], s.use24h) }.toMutableList()
         // After Isha the next prayer is tomorrow's Fajr: show its time in the list too.
         if (s.tomorrow) times[0] = format(ctx, s.nextAt, s.use24h)
-        val ms = s.nextAt - now
-        val span = s.nextAt - s.prevAt
+        val known = s.nextAt != PrayerEngine.UNDEFINED
+        val ms = if (known) s.nextAt - now else 0L
+        val span = if (known) s.nextAt - s.prevAt else 0L
         return W2Model(
             names = names,
             times = times,
             next = s.next,
             nextName = if (s.tomorrow) L10n.s(ctx, R.string.w_tomorrow, names[s.next]) else names[s.next],
             nextTime = if (s.nextAt == PrayerEngine.UNDEFINED) "--:--" else com.kulmis.salaad.alarm.Notifier.clock(ctx, s.nextAt, s.use24h),
-            left = left(ctx, ms),
-            leftShort = L10n.digits(ctx, hhmm(ms)),
+            // No time for the next prayer (high latitudes): dashes, never a wrong "now".
+            left = if (known) left(ctx, ms) else "--",
+            leftShort = if (known) L10n.digits(ctx, hhmm(ms)) else "--:--",
             progress = if (span > 0) (((now - s.prevAt) * 1000) / span).toInt().coerceIn(0, 1000) else 0,
             place = s.label,
             hijri = s.hijri,
@@ -541,11 +538,16 @@ object WidgetUpdater {
         return L10n.duration(ctx, mins.toLong())
     }
 
-    /** "01:06" = hours:minutes left, rounded up (matches what people expect). */
-    private fun hhmm(ms: Long): String {
+    /**
+     * "01:06" = hours:minutes left, rounded up (matches what people expect).
+     * Always Western digits here (Locale.ROOT); L10n.digits switches to
+     * Arabic-Indic only when the user chose them. Before, the phone's own
+     * locale could turn them into Arabic-Indic or Persian digits.
+     */
+    internal fun hhmm(ms: Long): String {
         if (ms <= 0) return "00:00"
         val mins = ((ms + 59_999) / 60_000).toInt()
-        return "%02d:%02d".format(mins / 60, mins % 60)
+        return "%02d:%02d".format(java.util.Locale.ROOT, mins / 60, mins % 60)
     }
 
     /** [current] = highlighted row for the wide layout, or -2 when there is no list. */
