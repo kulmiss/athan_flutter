@@ -147,21 +147,21 @@
         <item>ብዙ ቃሪኦች</item>
     </string-array>
     <string name="radio_main">ዋና ሬዲዮ</string>
-    <string name="widget_prayers_desc">ክላሲክ፦ የዛሬ ሶላቶች ከቀጥታ ቆጠራ ጋር። ለዝርዝር ያስፉት።</string>
+    <string name="widget_prayers_desc">ዛሬ፦ ቀጣዩ ሶላት እና ሁሉም የሶላት ጊዜያት። ተጨማሪ ለማየት መጠኑን ይቀይሩ።</string>
     <string name="widget_mihrab_desc">ሚሕራብ፦ ቀጣዩ ሶላት በወርቃማ ቅስት ውስጥ። ለሙሉ ቀን ያስፉት።</string>
-    <string name="widget_mosaic_desc">ሞዛይክ፦ ሶላቶች እንደ ዘሊጅ ኮከቦች። ለዝርዝር ያስፉት።</string>
-    <string name="widget_countdown_desc">ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ። ሰዓቱን እና የዓረብኛ ስሙን ለማየት ያስፉት።</string>
-    <string name="widget_lantern_desc">ፋኑስ፦ ያጌጠ የአምበር ፋኑስ ከቀጣዩ ሶላት እና የዕለቱ ሰዓቶች ጋር።</string>
-    <string name="widget_celestial_desc">ሰማያዊ፦ ከዋክብት ያሉበት የሌሊት ሰማይ ከሚያበራ ጨረቃ እና ቆጠራ ጋር።</string>
-    <string name="widget_line_desc">መስመር፦ በግድግዳ ምስልዎ ላይ የሚንሳፈፍ ቀላል ግልጽ ጽሑፍ።</string>
-    <string name="widget_pill_desc">ካፕሱል፦ ቀጣዩ ሶላት እና ቆጠራ ያለው ጸጥ ያለ ቅርጽ።</string>
+    <string name="widget_countdown_desc">ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ፣ ሲሰፋ የሂደት አሞሌ።</string>
+    <string name="widget_line_desc">መስታወት፦ የሶላት ጊዜያት በቀጥታ በግድግዳ ምስልዎ ላይ፣ ያለ ዳራ።</string>
+    <string name="widget_pill_desc">ቀላል፦ ቀጣዩ ሶላት እና ሰዓቱ ብቻ።</string>
     <string name="widget_tile_desc">Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።</string>
-    <string name="widget_orbit_desc">ምህዋር፦ ክብ የ24 ሰዓት መደወያ። ሶላቶች በቀለበቱ ላይ ነጥቦች ናቸው፤ ሶላቱ ሲቀርብ ቅስቱ ይሞላል።</string>
-    <string name="widget_shamsa_desc">ሸምሳ፦ ባለ ስምንት ጫፍ ኮከብ ከቆጠራ ጋር። የዕለቱን ሰዓቶች ለማየት ያስፉት።</string>
     <string name="widget_calendar_desc">ቀን መቁጠሪያ፦ የዛሬ የሂጅራ ቀን እና ቀጣይ ሶላት ያለበት ገጽ። ለሙሉ መርሐ ግብር ያርዝሙት።</string>
     <string name="widget_hilal_desc">ሂላል፦ የዛሬ ማታን የሂጅራ ቀን የምትከተል ጨረቃ ከቆጠራ ጋር። ለሂጅራ ቀን ያስፉት።</string>
     <string name="widget_horizon_desc">አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።</string>
-    <string name="widget_honeycomb_desc">የማር እንጀራ፦ ባለ ስድስት ጎኖች። አንዱ ከቆጠራ ጋር፣ ሲሰፋ የስድስት ሶላቶች ረድፍ፣ ሲተልቅ የማር እንጀራ።</string>
     <string name="widget_radio_desc">የቁርኣን ሬዲዮ፦ የቀጥታ ቂርኣት፣ 24/7። ከመነሻ ገጹ ያጫውቱ፣ ያቁሙ እና ቃሪእ ይቀይሩ።</string>
     <string name="widget_daily_desc">የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት</string>
+    <string name="widget_clock_desc">ሰዓት፦ ሰዓቱ እና ቀጣዩ ሶላት፣ ሲሰፋ ቀኑ።</string>
+    <string name="widget_label_today">Salaad · ዛሬ</string>
+    <string name="widget_label_countdown">Salaad · ቆጠራ</string>
+    <string name="widget_label_minimal">Salaad · ቀላል</string>
+    <string name="widget_label_glass">Salaad · መስታወት</string>
+    <string name="widget_label_clock">Salaad · ሰዓት</string>
 </resources>

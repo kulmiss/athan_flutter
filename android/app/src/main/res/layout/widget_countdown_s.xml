@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/countdown_bg">
-<ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/countdown_glow" android:scaleType="fitXY" android:importantForAccessibility="no" />
-<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="8dp">
-<TextView android:id="@+id/next_name" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.38" android:textSize="12sp" android:textColor="@color/mihrab_gold" android:maxLines="1" android:includeFontPadding="false" android:gravity="center" android:fontFamily="sans-serif-medium" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="15sp" android:autoSizeStepGranularity="1sp" android:text="To Asr" />
-<TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="0dp" android:textSize="26sp" android:textColor="@color/mihrab_text" android:includeFontPadding="false" android:fontFamily="sans-serif-light" android:maxLines="1" android:layout_weight="0.62" android:gravity="center" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="14sp" android:autoSizeMaxTextSize="40sp" android:autoSizeStepGranularity="1sp" />
-</LinearLayout>
-</FrameLayout>

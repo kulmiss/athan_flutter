@@ -147,21 +147,21 @@
         <item>Qaari\'oota hedduu</item>
     </string-array>
     <string name="radio_main">Raadiyoo ijoo</string>
-    <string name="widget_prayers_desc">Idilee: salaata har\'aa fi lakkoofsa duubaa. Guddisi bal\'inaaf.</string>
+    <string name="widget_prayers_desc">Har\'a: salaata itti aanu fi yeroo salaataa hunda. Dabalata ilaaluuf guddisi.</string>
     <string name="widget_mihrab_desc">Mihraaba: salaata itti aanu qaanssa warqee keessatti. Guyyaa guutuuf guddisi.</string>
-    <string name="widget_mosaic_desc">Mozaayikii: salaata akka urjii zellige. Bal\'inaaf guddisi.</string>
-    <string name="widget_countdown_desc">Lakkoofsa duubaa: yeroo salaata itti aanutti hafe. Yeroo fi maqaa Arabaa arguuf guddisi.</string>
-    <string name="widget_lantern_desc">Fanuusii: fanuusii ambarii miidhagaa salaata itti aanu fi yeroo har\'aa wajjin.</string>
-    <string name="widget_celestial_desc">Samii: samii halkanii urjii qabu, baatii ifu fi lakkoofsa duubaa.</string>
-    <string name="widget_line_desc">Sarara: barreeffama salphaa fi ifaa suuraa duubaa irra jiru.</string>
-    <string name="widget_pill_desc">Kaapsulii: boca callisaa salaata itti aanu fi lakkoofsa duubaa wajjin.</string>
+    <string name="widget_countdown_desc">Lakkoofsa duubaa: yeroo salaata itti aanutti hafe, yeroo guddatu sarara adeemsaa wajjin.</string>
+    <string name="widget_line_desc">Daawwitii: yeroo salaataa kallattiin suuraa duubaa irratti, duuba malee.</string>
+    <string name="widget_pill_desc">Salphaa: salaata itti aanu fi yeroo ishee qofa.</string>
     <string name="widget_tile_desc">Tile: lakkoofsa duubaa salaata itti aanuuf. 1x1, 2x2, ykn yeroo hunda arguuf bal\'isi. Halluu isaa Qindaa\'ina, Bifa keessatti filadhu.</string>
-    <string name="widget_orbit_desc">Orbit: sa\'aatii guyyaa sa\'a 24 geengoo. Salaanni tuqaalee dha; salaanni yeroo dhihaatu qaanssi guutama.</string>
-    <string name="widget_shamsa_desc">Shamsa: urjii golee saddeet lakkoofsa duubaa wajjin. Yeroo har\'aa arguuf bal\'isi.</string>
     <string name="widget_calendar_desc">Kaaleendara: fuula guyyaa guyyaa Hijraa har\'aa fi salaata itti aanu wajjin. Sagantaa guutuuf dheeressi.</string>
     <string name="widget_hilal_desc">Hilaal: baatii guyyaa Hijraa har\'a galgalaa hordofu, lakkoofsa duubaa samii halkanii keessatti. Guyyaa Hijraatiif bal\'isi.</string>
     <string name="widget_horizon_desc">Horizon: qubbaa samii karaa aduu wajjin. Aduun guyyaa irra deemti, ji\'i halkan.</string>
-    <string name="widget_honeycomb_desc">Bocaa kanniisaa: golee jaha. Tokko lakkoofsa duubaa wajjin, yeroo bal\'atu salaata jaha, yeroo guddatu boca kanniisaa.</string>
     <string name="widget_radio_desc">Raadiyoo Qur\'aanaa: qara\'aa kallattii, 24/7. Fuula duraa irraa taphachiisi, dhaabi, qaarii jijjiiri.</string>
     <string name="widget_daily_desc">Aayaa fi du\'aa har\'aa, interneetii malee</string>
+    <string name="widget_clock_desc">Sa\'aatii: yeroo fi salaata itti aanu, yeroo guddatu guyyaa wajjin.</string>
+    <string name="widget_label_today">Salaad · Har\'a</string>
+    <string name="widget_label_countdown">Salaad · Lakkoofsa duubaa</string>
+    <string name="widget_label_minimal">Salaad · Salphaa</string>
+    <string name="widget_label_glass">Salaad · Daawwitii</string>
+    <string name="widget_label_clock">Salaad · Sa\'aatii</string>
 </resources>

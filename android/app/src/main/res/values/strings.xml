@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Salaad</string>
-    <string name="widget_prayers_desc">Classic: today\'s prayers with a live countdown. Resize for more detail.</string>
+    <string name="widget_prayers_desc">Today: the next prayer and all prayer times. Resize it to see more.</string>
     <string name="widget_mihrab_desc">Mihrab: the next prayer framed in a golden arch. Resize for the full day.</string>
-    <string name="widget_mosaic_desc">Mosaic: prayers as zellige star tiles. Resize for more detail.</string>
-    <string name="widget_countdown_desc">Countdown: time left to the next prayer. Resize to show its time and Arabic name.</string>
-    <string name="widget_lantern_desc">Lantern: an ornate amber fanous frame with the next prayer and the day\'s times.</string>
-    <string name="widget_celestial_desc">Celestial: a starry night sky with a glowing crescent and live countdown.</string>
-    <string name="widget_line_desc">Line: minimal, transparent text that floats on your wallpaper.</string>
-    <string name="widget_pill_desc">Pill: a quiet capsule with the next prayer and countdown.</string>
+    <string name="widget_countdown_desc">Countdown: time left to the next prayer, with a progress bar when larger.</string>
+    <string name="widget_line_desc">Glass: prayer times right on your wallpaper, no background.</string>
+    <string name="widget_pill_desc">Minimal: just the next prayer and its time.</string>
     <string name="widget_tile_desc">Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.</string>
-    <string name="widget_orbit_desc">Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.</string>
-    <string name="widget_shamsa_desc">Shamsa: an eight-point star with the countdown. Stretch it to see the day\'s times.</string>
     <string name="widget_calendar_desc">Calendar: a tear-off page with today\'s Hijri date and the next prayer. Make it tall for the full timetable.</string>
     <string name="widget_hilal_desc">Hilal: a crescent moon that follows tonight\'s Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.</string>
     <string name="widget_horizon_desc">Horizon: a sky dome with the sun\'s path. The sun moves along it through the day, the moon at night.</string>
-    <string name="widget_honeycomb_desc">Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.</string>
     <string name="widget_radio_desc">Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.</string>
     <string name="widget_daily_desc">A verse and a dua for today, offline</string>
+    <string name="widget_clock_desc">Clock: the time and the next prayer, with the date when larger.</string>
+    <string name="widget_label_today">Salaad · Today</string>
+    <string name="widget_label_countdown">Salaad · Countdown</string>
+    <string name="widget_label_minimal">Salaad · Minimal</string>
+    <string name="widget_label_glass">Salaad · Glass</string>
+    <string name="widget_label_clock">Salaad · Clock</string>
 </resources>

@@ -147,21 +147,21 @@
         <item>Qurraa badan</item>
     </string-array>
     <string name="radio_main">Raadiyaha guud</string>
-    <string name="widget_prayers_desc">Caadi: salaadaha maanta iyo tirin toos ah. Weyneey wax badan.</string>
+    <string name="widget_prayers_desc">Maanta: salaadda xigta iyo dhammaan waqtiyada salaadda. Weyneey si aad u aragto wax badan.</string>
     <string name="widget_mihrab_desc">Mixraab: salaadda xigta oo ku jirta qaanso dahab ah. Weyneey maalinta oo dhan.</string>
-    <string name="widget_mosaic_desc">Moosayk: salaadaha oo ah xiddigo zellige ah. Weyneey wax badan.</string>
-    <string name="widget_countdown_desc">Tirin: waqtiga ka harsan salaadda xigta. Weyneey si aad u aragto waqtigeeda iyo magaceeda Carabiga.</string>
-    <string name="widget_lantern_desc">Fanuus: fanuus cambar qurxoon oo leh salaadda xigta iyo waqtiyada maanta.</string>
-    <string name="widget_celestial_desc">Samada: cirka habeenka oo xiddigo leh, bil dhalaalaysa iyo tirin toos ah.</string>
-    <string name="widget_line_desc">Xariiq: qoraal fudud oo hufan oo dul sabbaynaya sawirka gadaasha.</string>
-    <string name="widget_pill_desc">Kaabsool: qaab deggan oo leh salaadda xigta iyo tirinta.</string>
+    <string name="widget_countdown_desc">Tirinta: waqtiga ka hadhay salaadda xigta, iyo xarriiq horumar marka la weyneeyo.</string>
+    <string name="widget_line_desc">Muraayad: waqtiyada salaadda oo si toos ah ugu yaal sawirka shaashadda, asal la\'aan.</string>
+    <string name="widget_pill_desc">Fudud: salaadda xigta iyo waqtigeeda oo keliya.</string>
     <string name="widget_tile_desc">Tile: tirinta salaadda xigta. 1x1, 2x2, ama ballaari si aad u aragto dhammaan waqtiyada. Midabkeeda ka dooro Dejinta, Muuqaalka.</string>
-    <string name="widget_orbit_desc">Orbit: saacad wareeg ah oo 24 saac ah. Salaadaha waa dhibco, qaansaduna way buuxsantaa marka salaaddu soo dhowaato.</string>
-    <string name="widget_shamsa_desc">Shamsa: xiddig siddeed gees leh oo tirin leh. Ballaari si aad u aragto waqtiyada maanta.</string>
     <string name="widget_calendar_desc">Kalandar: bog maalinle ah oo leh taariikhda Hijriga iyo salaadda xigta. Dheeree jadwalka oo dhan.</string>
     <string name="widget_hilal_desc">Hilaal: bil raacaysa maalinta Hijriga ee caawa, oo tirinta cirka habeenka ku jirta. Ballaari taariikhda Hijriga.</string>
     <string name="widget_horizon_desc">Horizon: qubbad cir ah oo leh waddada qorraxda. Qorraxdu maalintii ayay ku socotaa, bishuna habeenkii.</string>
-    <string name="widget_honeycomb_desc">Godka shinnida: lix-geesle. Mid tirin leh, saf lix salaadood marka la ballaariyo, god shinni marka la weyneeyo.</string>
     <string name="widget_radio_desc">Raadiyaha Quraanka: akhris toos ah, 24/7. Ka shid, jooji oo beddel qaariga shaashadda hore.</string>
     <string name="widget_daily_desc">Aayad iyo duco maanta, internet la\'aan</string>
+    <string name="widget_clock_desc">Saacad: waqtiga iyo salaadda xigta, iyo taariikhda marka la weyneeyo.</string>
+    <string name="widget_label_today">Salaad · Maanta</string>
+    <string name="widget_label_countdown">Salaad · Tirinta</string>
+    <string name="widget_label_minimal">Salaad · Fudud</string>
+    <string name="widget_label_glass">Salaad · Muraayad</string>
+    <string name="widget_label_clock">Salaad · Saacad</string>
 </resources>

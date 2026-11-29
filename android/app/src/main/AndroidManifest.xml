@@ -129,7 +129,7 @@
         <receiver
             android:name=".widget.PrayerWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Classic">
+            android:label="@string/widget_label_today">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -165,7 +165,7 @@
         <receiver
             android:name=".widget.CountdownWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Countdown">
+            android:label="@string/widget_label_countdown">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -201,7 +201,7 @@
         <receiver
             android:name=".widget.LineWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Line">
+            android:label="@string/widget_label_glass">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -211,9 +211,21 @@
         </receiver>
 
         <receiver
+            android:name=".widget.ClockWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_clock">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_clock_info" />
+        </receiver>
+
+        <receiver
             android:name=".widget.PillWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Pill">
+            android:label="@string/widget_label_minimal">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

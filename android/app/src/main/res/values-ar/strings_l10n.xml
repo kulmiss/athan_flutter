@@ -155,21 +155,21 @@
         <item>قرّاء متعددون</item>
     </string-array>
     <string name="radio_main">الإذاعة الرئيسية</string>
-    <string name="widget_prayers_desc">كلاسيكي: صلوات اليوم مع عدّ تنازلي مباشر. كبّره لتفاصيل أكثر.</string>
+    <string name="widget_prayers_desc">اليوم: الصلاة القادمة وكل أوقات الصلاة. غيّر حجمه لترى المزيد.</string>
     <string name="widget_mihrab_desc">محراب: الصلاة القادمة داخل قوس ذهبي. كبّره لليوم كاملًا.</string>
-    <string name="widget_mosaic_desc">فسيفساء: الصلوات كنجوم زليج. كبّره لتفاصيل أكثر.</string>
-    <string name="widget_countdown_desc">عدّ تنازلي: الوقت المتبقي للصلاة القادمة. كبّره لعرض وقتها واسمها.</string>
-    <string name="widget_lantern_desc">فانوس: إطار فانوس كهرماني مزخرف مع الصلاة القادمة وأوقات اليوم.</string>
-    <string name="widget_celestial_desc">سماوي: سماء ليلية بالنجوم مع هلال مضيء وعدّ تنازلي.</string>
-    <string name="widget_line_desc">سطر: نص بسيط وشفاف يطفو على الخلفية.</string>
-    <string name="widget_pill_desc">كبسولة: شكل هادئ مع الصلاة القادمة والعدّ التنازلي.</string>
+    <string name="widget_countdown_desc">العدّ التنازلي: الوقت المتبقي حتى الصلاة القادمة، مع شريط تقدّم عند تكبيره.</string>
+    <string name="widget_line_desc">زجاجي: أوقات الصلاة على خلفية الشاشة مباشرة، بلا إطار.</string>
+    <string name="widget_pill_desc">بسيط: الصلاة القادمة ووقتها فقط.</string>
     <string name="widget_tile_desc">مربع: عدّ تنازلي للصلاة القادمة. 1×1 أو 2×2 أو اسحبه عرضًا لرؤية كل الأوقات. اختر لونه من الإعدادات، المظهر.</string>
-    <string name="widget_orbit_desc">مدار: قرص يوم دائري لـ 24 ساعة. الصلوات نقاط على الحلقة، والقوس يمتلئ مع اقتراب الصلاة.</string>
-    <string name="widget_shamsa_desc">شمسة: نجمة ثمانية مع العدّ التنازلي. اسحبه لرؤية أوقات اليوم.</string>
     <string name="widget_calendar_desc">تقويم: ورقة يومية بالتاريخ الهجري والصلاة القادمة. طوّله للجدول كاملًا.</string>
     <string name="widget_hilal_desc">هلال: قمر يتبع اليوم الهجري الليلة، مع العدّ التنازلي في سماء الليل. وسّعه للتاريخ الهجري.</string>
     <string name="widget_horizon_desc">أفق: قبة سماء بمسار الشمس. تتحرك الشمس عليها نهارًا والقمر ليلًا.</string>
-    <string name="widget_honeycomb_desc">خلية: أشكال سداسية. شكل واحد مع العدّ التنازلي، وصف من ست صلوات عند التوسيع، وخلية كاملة عند التكبير.</string>
     <string name="widget_radio_desc">إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.</string>
     <string name="widget_daily_desc">آية ودعاء لليوم، دون إنترنت</string>
+    <string name="widget_clock_desc">الساعة: الوقت والصلاة القادمة، مع التاريخ عند تكبيره.</string>
+    <string name="widget_label_today">Salaad · اليوم</string>
+    <string name="widget_label_countdown">Salaad · العدّ التنازلي</string>
+    <string name="widget_label_minimal">Salaad · بسيط</string>
+    <string name="widget_label_glass">Salaad · زجاجي</string>
+    <string name="widget_label_clock">Salaad · الساعة</string>
 </resources>

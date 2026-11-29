@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Resizable: the provider swaps small / medium / large layouts by size.
-     updatePeriodMillis=0: updates are pushed at each prayer time by exact
-     alarms; the Chronometer ticks the countdown with no wake-ups. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/widget_classic_m"
-    android:previewLayout="@layout/widget_classic_m"
+    android:initialLayout="@layout/w2_root"
+    android:previewImage="@drawable/w2_preview_today"
     android:minWidth="250dp"
     android:minHeight="110dp"
-    android:minResizeWidth="110dp"
+    android:minResizeWidth="40dp"
     android:minResizeHeight="40dp"
     android:targetCellWidth="4"
     android:targetCellHeight="2"
