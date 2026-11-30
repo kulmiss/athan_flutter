@@ -4,20 +4,20 @@ Updated after every finished step. Newest task at the top.
 
 ## Current task: fix the widget bugs from your phone test (PR #1, branch `widgets-12`)
 
-📍 Now: Step 4 of 6 — Install the fixed app on your phone
-📊 Progress: ▓▓▓▓▓▓░░░░ 60% done / 40% left
-✅ Just finished: found the main bug (every update added another copy of the widget), fixed it with a test; Hilal removed; Horizon 2x1 and left section fixed
-⏭️ Next: install on your Samsung, take new screenshots of all home pages, fix what is still wrong
-⚠️ Waiting for me: double-click the install script
-⏱️ Time left (estimate): about 1 hour
+📍 Now: Step 6 of 6 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: fixed build installed on your Samsung A16; all 8 widgets show once and correctly after 2 minutes of updates; CI green
+⏭️ Next: your own look at the widgets (resize Horizon to 2x1), then merge PR #1
+⚠️ Waiting for me: make the repo private again
+⏱️ Time left (estimate): none
 
 - [x] 1. Read the phone: Samsung A16 (Android 16), 8 Salaad widgets, no crashes in the log
 - [x] 2. Main bug: every update (each minute) added another copy of the content. Fixed in `W2.build`; `W2ReapplyTest` failed before (64 of 64 layouts) and passes after (0 of 64). Fixes Today, Countdown, Minimal, Glass and Clock
 - [x] 3. Hilal removed from the widget list; placed Hilal / Celestial widgets show Today (11 widgets now)
 - [x] 3b. Horizon: new 2x1 layout; bigger sizes show a big countdown in the left section (it was 0 pixels tall)
-- [ ] 4. Install on your phone and take screenshots of every home page
-- [ ] 5. Fix anything still wrong on the phone
-- [ ] 6. CI green, report updated
+- [x] 4. Installed as an update on your phone (release build); screenshots of every home page after 2 minutes
+- [x] 5. Phone check: Today, Countdown, Minimal, Glass, Clock, Calendar and Horizon each show once, nothing stacked; the Clock shows the time
+- [x] 6. CI green (with the new update test), report updated
 
 ## Earlier: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
 
