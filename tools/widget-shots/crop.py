@@ -5,7 +5,7 @@ Run after the Paparazzi task (matrix.sh does)."""
 import glob, os, sys
 from PIL import Image, ImageChops
 d = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src/test/snapshots/images')
-for f in glob.glob(f'{d}/shots_W2Shots_*_*.png'):
+for f in glob.glob(f'{d}/shots_W2Shots_*_*.png') + glob.glob(f'{d}/shots_ArtLayoutShots_*.png'):
     if 'settings' in f or 'preview_' in f: continue
     im = Image.open(f).convert('RGB')
     # Everything that is neither the white screen nor the black outside is the widget + its frame.
