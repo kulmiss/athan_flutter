@@ -120,6 +120,10 @@ object W2 {
         val small = v.minW < 110f || v.minH < 90f
         val p = ctx.dp(if (small) 8 else 14)
         rv.setViewPadding(R.id.w2_body, p, ctx.dp(if (small) 6 else 12), p, ctx.dp(if (small) 6 else 12))
+        // Launchers update a placed widget by re-applying these actions onto the views it
+        // already shows, so every addView below would add one more copy each update.
+        // Empty the containers first (W2ReapplyTest).
+        rv.removeAllViews(R.id.w2_body)
         if (m == null) {
             // The tiniest size gets a location icon; TalkBack still reads the sentence.
             rv.addView(R.id.w2_body, if (v.id == "xs") b.icon() else b.msg(res.getString(R.string.w2_set_location)))
@@ -256,6 +260,7 @@ object W2 {
          * the full lists ([rows]) show it.
          */
         fun cells(m: W2Model): RemoteViews = RemoteViews(pkg, R.layout.w2_cells).apply {
+            removeAllViews(R.id.w2_cells)
             for (i in 0..5) {
                 if (i == 1) continue
                 val c = RemoteViews(pkg, R.layout.w2_cell)
@@ -269,6 +274,7 @@ object W2 {
         }
 
         fun rows(m: W2Model): RemoteViews = RemoteViews(pkg, R.layout.w2_rows).apply {
+            removeAllViews(R.id.w2_rows)
             for (i in 0..5) {
                 if (i == 1 && !m.showSunrise) continue
                 val r = RemoteViews(pkg, R.layout.w2_row)
@@ -295,6 +301,8 @@ object W2 {
             }
 
         fun split(left: List<RemoteViews>, right: List<RemoteViews>): RemoteViews = RemoteViews(pkg, R.layout.w2_split).apply {
+            removeAllViews(R.id.w2_left)
+            removeAllViews(R.id.w2_right)
             left.forEach { addView(R.id.w2_left, it) }
             right.forEach { addView(R.id.w2_right, it) }
         }

@@ -46,6 +46,14 @@ jobs:
         working-directory: android
         run: ./gradlew :app:testDebugUnitTest --no-daemon
 
+      # A launcher re-applies each update onto the widget already on screen; this
+      # checks the v2 widgets don't add a new copy every update (Samsung A16 bug).
+      - name: Widget updates don't pile up
+        working-directory: tools/widget-shots
+        run: |
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
+          bash ./gradlew testDebugUnitTest --tests shots.W2ReapplyTest --no-daemon
+
       - name: Widget art tests (plain JVM; they draw with java.awt, which android.jar lacks)
         run: |
           curl -sSL -o kc.zip https://github.com/JetBrains/kotlin/releases/download/v2.0.21/kotlin-compiler-2.0.21.zip
@@ -56,7 +64,6 @@ jobs:
           CP="$RUNNER_TEMP/junit.jar:$RUNNER_TEMP/hamcrest.jar"
           "$RUNNER_TEMP/kotlinc/bin/kotlinc" -cp "$CP" -d "$RUNNER_TEMP/art" \
             android/app/src/main/kotlin/com/kulmis/salaad/widget/art/Gfx.kt \
-            android/app/src/main/kotlin/com/kulmis/salaad/widget/art/HilalArt.kt \
             android/app/src/main/kotlin/com/kulmis/salaad/widget/art/HorizonArt.kt \
             android/app/src/testDesktop/kotlin/com/kulmis/salaad/widget/art/*.kt
           java -cp "$RUNNER_TEMP/art:$RUNNER_TEMP/kotlinc/lib/kotlin-stdlib.jar:$CP" \

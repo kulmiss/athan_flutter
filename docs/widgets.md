@@ -1,8 +1,8 @@
-# Salaad widgets: design spec (v2, 12 widgets)
+# Salaad widgets: design spec (v2, 11 widgets)
 
 Branch `widgets-12`, PR #1. Approved by the owner on 29 Nov 2026.
 
-## The 12 widgets
+## The 11 widgets
 
 | # | Name | Provider class (kept) | Shows | Replaces (old, kept working, hidden from picker on Android 9+) |
 |---|---|---|---|---|
@@ -13,7 +13,6 @@ Branch `widgets-12`, PR #1. Approved by the owner on 29 Nov 2026.
 | 5 | Tile | `TileWidgetProvider` | Colour tile with countdown (its 7 palettes) | Tile |
 | 6 | Day path | `HorizonWidgetProvider` | Sun path / progress through the day | Horizon, Orbit |
 | 7 | Hijri calendar | `CalendarWidgetProvider` | Hijri + Gregorian date, next prayer | Calendar |
-| 8 | Hilal | `HilalWidgetProvider` | Moon of tonight's Hijri day + next prayer | Hilal, Celestial |
 | 9 | Mihrab | `MihrabWidgetProvider` | Next prayer in a gold arch, full day when big | Mihrab, Lantern |
 | 10 | Ayah & Dua | `DailyWidgetProvider` | Verified verse and du'a of the day (unchanged text) | Ayah & Dua |
 | 11 | Quran Radio | `RadioWidgetProvider` | Play/stop, change reciter | Quran Radio |
@@ -23,6 +22,10 @@ Old classes `MosaicWidgetProvider`, `HoneycombWidgetProvider`, `LanternWidgetPro
 `CelestialWidgetProvider`, `OrbitWidgetProvider`, `ShamsaWidgetProvider` stay in the manifest
 so placed widgets never break; they draw the widget in the right-hand column and carry
 `widgetFeatures="hide_from_picker"` (API 28+).
+
+**Hilal removed (30 Nov 2026, owner's request).** `HilalWidgetProvider` and
+`CelestialWidgetProvider` stay in the manifest, hidden from the picker, and draw **Today**,
+so a placed Hilal widget never breaks. Numbers 9–12 above keep their old numbers.
 
 ## Sizes
 

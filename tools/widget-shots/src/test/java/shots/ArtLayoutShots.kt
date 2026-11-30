@@ -27,9 +27,9 @@ class ArtLayoutShots {
         "widget_mihrab_s" to (140 to 64), "widget_mihrab_m" to (290 to 140), "widget_mihrab_l" to (210 to 290),
         "widget_tile_s" to (64 to 64), "widget_tile_m" to (140 to 140), "widget_tile_l" to (290 to 140),
         "widget_tile_xl" to (290 to 290), "widget_calendar_s" to (64 to 64), "widget_calendar_m" to (140 to 140),
-        "widget_calendar_w" to (290 to 140), "widget_calendar_l" to (210 to 290), "widget_hilal_s" to (64 to 64),
-        "widget_hilal_m" to (140 to 140), "widget_hilal_w" to (290 to 140), "widget_horizon_s" to (64 to 64),
-        "widget_horizon_m" to (140 to 140), "widget_horizon_w" to (290 to 140),
+        "widget_calendar_w" to (290 to 140), "widget_calendar_l" to (210 to 290), "widget_horizon_s" to (64 to 64),
+        "widget_horizon_t" to (140 to 64), "widget_horizon_t" to (290 to 64),
+        "widget_horizon_m" to (140 to 140), "widget_horizon_w" to (290 to 140), "widget_horizon_w" to (290 to 210),
     )
 
     @Test fun art() {
@@ -49,7 +49,7 @@ class ArtLayoutShots {
                 setBackgroundColor(0xFFFFFFFF.toInt())
                 addView(frame, FrameLayout.LayoutParams(w, h, Gravity.TOP or Gravity.LEFT))
             }
-            paparazzi.snapshot(screen, "art_${name.removePrefix("widget_")}")
+            paparazzi.snapshot(screen, "art_${name.removePrefix("widget_")}_${wh.first}x${wh.second}")
         }
     }
 }

@@ -5,10 +5,9 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 import javax.imageio.ImageIO
-import kotlin.math.abs
 
 /**
- * Hilal and Horizon widget art: the maths (moon phase, sun position) and the
+ * Horizon widget art: the maths (sun position) and the
  * drawing itself, rendered at the sizes the widgets use. PNG previews are
  * written to build/widget-previews/ for a visual check.
  */
@@ -17,43 +16,6 @@ class WidgetArtTest {
 
     private fun alpha(g: AwtGfx, x: Int, y: Int) = (g.image.getRGB(x, y) ushr 24) and 0xFF
     private fun save(g: AwtGfx, name: String) = ImageIO.write(g.image, "png", File(out, "$name.png"))
-
-    // ---------------------------------------------------------------- Hilal
-
-    @Test
-    fun moonPhaseFollowsTheHijriMonth() {
-        val new = HilalArt.phase(1)
-        val full = HilalArt.phase(15)
-        val last = HilalArt.phase(29)
-        assertTrue("day 1 is a thin sliver", new.illumination < 0.05f)
-        assertTrue("day 15 is (nearly) full", full.illumination > 0.95f)
-        assertTrue("day 29 is a thin sliver", last.illumination < 0.05f)
-        assertTrue("waxing lit on the right", new.litRight)
-        assertTrue("waning lit on the left", !last.litRight)
-        // Drawn thickness grows toward mid-month and is capped (text needs room).
-        assertTrue(HilalArt.phase(7).thickness > new.thickness)
-        for (d in 1..30) assertTrue(HilalArt.phase(d).thickness in 0.10f..0.34f)
-    }
-
-    @Test
-    fun hilalDrawsARoundMoonWithTransparentCorners() {
-        for (size in listOf(96, 180, 300)) {
-            for (day in listOf(2, 8, 15, 24, 29)) {
-                val g = AwtGfx(size, size)
-                HilalArt.draw(g, day)
-                assertEquals("corner stays transparent", 0, alpha(g, 1, 1))
-                assertEquals("corner stays transparent", 0, alpha(g, size - 2, size - 2))
-                assertTrue("centre is painted", alpha(g, size / 2, size / 2) > 200)
-                // The crescent is on the lit side: brighter pixel near that edge.
-                val p = HilalArt.phase(day)
-                val edgeX = if (p.litRight) (size * 0.86).toInt() else (size * 0.14).toInt()
-                val farX = if (p.litRight) (size * 0.25).toInt() else (size * 0.75).toInt()
-                assertTrue("crescent on the ${if (p.litRight) "right" else "left"} (day $day)",
-                    brightness(g, edgeX, size / 2) > brightness(g, farX, size / 2))
-                if (size == 300) save(g, "hilal_day$day")
-            }
-        }
-    }
 
     // -------------------------------------------------------------- Horizon
 
@@ -102,24 +64,5 @@ class WidgetArtTest {
                 if (w == 320) save(g, "horizon_$label")
             }
         }
-    }
-
-    @Test
-    fun starPointsFormAClosedFivePointStar() {
-        val pts = HilalArt.starPoints(50f, 50f, 10f)
-        assertEquals(20, pts.size)
-        // First point straight up.
-        assertEquals(50f, pts[0], 0.01f)
-        assertEquals(40f, pts[1], 0.01f)
-        // Outer points are 10 from the centre, inner points closer.
-        for (i in 0 until 10) {
-            val d = Math.hypot((pts[2 * i] - 50f).toDouble(), (pts[2 * i + 1] - 50f).toDouble())
-            if (i % 2 == 0) assertEquals(10.0, d, 0.01) else assertTrue(abs(d - 4.5) < 0.01)
-        }
-    }
-
-    private fun brightness(g: AwtGfx, x: Int, y: Int): Int {
-        val c = g.image.getRGB(x, y)
-        return ((c shr 16) and 0xFF) + ((c shr 8) and 0xFF) + (c and 0xFF)
     }
 }

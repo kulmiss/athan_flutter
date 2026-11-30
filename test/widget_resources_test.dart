@@ -62,8 +62,8 @@ void main() {
 
   final all = specs();
 
-  // Mihrab 3, Tile 6, Calendar 4, Hilal 3, Horizon 3 (the other designs use the v2 renderer).
-  test('Widgets.kt specs were found', () => expect(all.length, 19));
+  // Mihrab 3, Tile 6, Calendar 4, Horizon 4 (the other designs use the v2 renderer).
+  test('Widgets.kt specs were found', () => expect(all.length, 17));
 
   test('v2 widgets: every layout and view the renderer uses exists', () {
     final w2 = File('android/app/src/main/kotlin/com/kulmis/salaad/widget/v2/W2.kt').readAsStringSync();
@@ -102,7 +102,6 @@ void main() {
         if (!flag(-1, 'calendarDayOnly')) need.add('cal_week');
       }
       if (flag(-1, 'art')) need.add('shape_art');
-      if (flag(-1, 'moonPad')) need.add('text_box');
       if (flag(-1, 'sunLine')) need.add('sun_line');
       final tile = a.firstWhere((x) => x.startsWith('tileSize'), orElse: () => '');
       if (tile.contains('"m"') || tile.contains('"w"')) need.add('tile_date');
@@ -146,7 +145,8 @@ void main() {
       expect(xml, contains('reconfigurable'), reason: f.path);
       expect(xml, contains('configuration_optional'), reason: f.path);
     }
-    expect(withSettings, 8); // Today, Countdown, Minimal, Glass, Clock + 3 merged into Today/Countdown
+    // Today, Countdown, Minimal, Glass, Clock + 3 merged into Today/Countdown + Hilal & Celestial (now Today)
+    expect(withSettings, 10);
   });
 
   test('every widget receiver class exists in Kotlin', () {
@@ -178,8 +178,7 @@ void main() {
 
   group('new widgets: resources they reference exist', () {
     for (final layout in [
-      'widget_hilal_s', 'widget_hilal_m', 'widget_hilal_w',
-      'widget_horizon_s', 'widget_horizon_m', 'widget_horizon_w',
+      'widget_horizon_s', 'widget_horizon_t', 'widget_horizon_m', 'widget_horizon_w',
     ]) {
       test(layout, () {
         final xml = File('$res/layout/$layout.xml').readAsStringSync();
@@ -192,5 +191,35 @@ void main() {
         }
       });
     }
+  });
+
+  // A weighted view sized "0dp" the wrong way is invisible: in a horizontal row
+  // (LinearLayout's default) a 0dp height stays 0. This hid the Horizon countdown.
+  test('no widget view is squashed to 0dp by a missing orientation', () {
+    final bad = <String>[];
+    for (final f in Directory('$res/layout').listSync().whereType<File>().where((f) => f.path.endsWith('.xml'))) {
+      final name = f.path.split('/').last;
+      final open = <String?>[]; // orientation of each open LinearLayout; null for other groups
+      for (final m in RegExp(r'<(/?)([A-Za-z][\w.]*)([^>]*?)(/?)>').allMatches(f.readAsStringSync())) {
+        if (m.group(1) == '/') {
+          if (open.isNotEmpty) open.removeLast();
+          continue;
+        }
+        final attrs = m.group(3)!;
+        final parent = open.isEmpty ? null : open.last;
+        if (parent != null && attrs.contains('layout_weight=')) {
+          final h0 = attrs.contains('layout_height="0dp"'), w0 = attrs.contains('layout_width="0dp"');
+          final id = RegExp(r'android:id="@\+id/(\w+)"').firstMatch(attrs)?.group(1) ?? m.group(2);
+          if (parent == 'horizontal' && h0 && !w0) bad.add('$name: $id is 0dp tall in a horizontal row');
+          if (parent == 'vertical' && w0 && !h0) bad.add('$name: $id is 0dp wide in a vertical column');
+        }
+        if (m.group(4) != '/') {
+          open.add(m.group(2) == 'LinearLayout'
+              ? (RegExp(r'android:orientation="(\w+)"').firstMatch(attrs)?.group(1) ?? 'horizontal')
+              : null);
+        }
+      }
+    }
+    expect(bad, isEmpty, reason: bad.join('\n'));
   });
 }

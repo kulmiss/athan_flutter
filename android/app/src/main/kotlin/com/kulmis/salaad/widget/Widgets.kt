@@ -74,7 +74,7 @@ class TileWidgetProvider : SalaadWidget()
 /** Calendar: a tear-off page with the Hijri day and the next prayer. */
 class CalendarWidgetProvider : SalaadWidget()
 
-/** Hilal: a crescent moon that follows the Hijri day; countdown in the night sky. */
+/** Hilal: its design was removed (Nov 2026); hidden from the widget list, placed ones show Today. */
 class HilalWidgetProvider : SalaadWidget()
 
 /** Day path (Horizon): the sun's path through the day. */
@@ -95,7 +95,7 @@ class ShamsaWidgetProvider : SalaadWidget()
 /** Old Lantern: now draws Mihrab. */
 class LanternWidgetProvider : SalaadWidget()
 
-/** Old Celestial: now draws Hilal. */
+/** Old Celestial: hidden; placed ones show Today. */
 class CelestialWidgetProvider : SalaadWidget()
 
 /** Old Orbit: now draws Day path. */
@@ -115,7 +115,7 @@ class DailyWidgetProvider : AppWidgetProvider() {
 // ----------------------------------------------------------------- renderer
 
 object WidgetUpdater {
-    enum class Design { MIHRAB, TILE, CALENDAR, HILAL, HORIZON }
+    enum class Design { MIHRAB, TILE, CALENDAR, HORIZON }
 
     /**
      * One concrete layout for one size class. Flags say which view ids exist,
@@ -144,10 +144,8 @@ object WidgetUpdater {
         /** Calendar: R.id.cal_day / cal_month (and cal_week unless [calendarDayOnly]). */
         val calendar: Boolean = false,
         val calendarDayOnly: Boolean = false,
-        /** R.id.shape_art gets drawn art: "hilal" or "horizon". */
+        /** R.id.shape_art gets drawn art: "horizon". */
         val art: String? = null,
-        /** Hilal: R.id.text_box padding follows the moon phase; values are base dp (lit side, dark side). */
-        val moonPad: IntArray? = null,
         /** Horizon wide: R.id.sun_line ("Sunrise 5:49 · Sunset 6:03"). */
         val sunLine: Boolean = false,
     )
@@ -196,20 +194,13 @@ object WidgetUpdater {
             Spec(R.layout.widget_calendar_l, 180f, 230f, true, false, false, false,
                 R.drawable.cal_row, R.drawable.cal_row_active, R.color.cal_text, R.color.cal_muted, R.color.cal_accent, calendar = true),
         )
-        // Hilal: a round moon (fitCenter); text sits in the dark part of the disc.
-        Design.HILAL -> listOf(
-            Spec(R.layout.widget_hilal_s, 40f, 40f, false, false, false, false,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, clock = true, art = "hilal", moonPad = intArrayOf(10, 4)),
-            Spec(R.layout.widget_hilal_m, 110f, 110f, false, false, false, true,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, timePrefix = "at ", art = "hilal", moonPad = intArrayOf(20, 8)),
-            Spec(R.layout.widget_hilal_w, 220f, 90f, false, false, false, true,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, namePrefix = "Next: ", timePrefix = "at ",
-                calendar = true, calendarDayOnly = true, art = "hilal"),
-        )
         // Horizon: a 2:1 sky dome sitting on a ground base that holds the text.
         Design.HORIZON -> listOf(
             Spec(R.layout.widget_horizon_s, 40f, 40f, false, false, false, false,
                 0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, clock = true, art = "horizon"),
+            // 2x1 and other short, wide sizes: dome and countdown on the left, next prayer on the right.
+            Spec(R.layout.widget_horizon_t, 100f, 40f, false, false, false, true,
+                0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, timePrefix = "at ", clock = true, art = "horizon"),
             Spec(R.layout.widget_horizon_m, 110f, 110f, false, false, false, true,
                 0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, timePrefix = "at ", art = "horizon"),
             Spec(R.layout.widget_horizon_w, 220f, 90f, false, false, false, true,
@@ -235,16 +226,8 @@ object WidgetUpdater {
         val tileTheme: String,
         /** Start of the current interval (previous prayer), for the progress bar. */
         val prevAt: Long,
-        /** Day of the Hijri month (1..30), for the Hilal moon. */
-        val hijriDay: Int = 1,
     ) {
-        private var hilalBmp: android.graphics.Bitmap? = null
         private var horizonBmp: android.graphics.Bitmap? = null
-
-        /** Hilal moon, drawn once per render and shared by every size. */
-        fun hilal(): android.graphics.Bitmap = hilalBmp ?: android.graphics.Bitmap
-            .createBitmap(ART_PX, ART_PX, android.graphics.Bitmap.Config.ARGB_8888)
-            .also { com.kulmis.salaad.widget.art.HilalArt.draw(com.kulmis.salaad.widget.art.AndroidGfx(it), hijriDay); hilalBmp = it }
 
         /** Horizon sky dome (2:1), drawn once per render and shared by every size. */
         fun horizon(): android.graphics.Bitmap = horizonBmp ?: android.graphics.Bitmap
@@ -279,14 +262,14 @@ object WidgetUpdater {
         MihrabWidgetProvider::class.java to Look.Old(Design.MIHRAB),
         TileWidgetProvider::class.java to Look.Old(Design.TILE),
         CalendarWidgetProvider::class.java to Look.Old(Design.CALENDAR),
-        HilalWidgetProvider::class.java to Look.Old(Design.HILAL),
+        HilalWidgetProvider::class.java to Look.New(W2Kind.TODAY), // Hilal design removed (Nov 2026): placed ones show Today
         HorizonWidgetProvider::class.java to Look.Old(Design.HORIZON),
         // merged ones
         MosaicWidgetProvider::class.java to Look.New(W2Kind.TODAY),
         HoneycombWidgetProvider::class.java to Look.New(W2Kind.TODAY),
         ShamsaWidgetProvider::class.java to Look.New(W2Kind.COUNTDOWN),
         LanternWidgetProvider::class.java to Look.Old(Design.MIHRAB),
-        CelestialWidgetProvider::class.java to Look.Old(Design.HILAL),
+        CelestialWidgetProvider::class.java to Look.New(W2Kind.TODAY),
         OrbitWidgetProvider::class.java to Look.Old(Design.HORIZON),
     )
 
@@ -350,7 +333,6 @@ object WidgetUpdater {
             tileTheme = cfg.tileThemeFor(np.current),
             prevAt = np.prevAt,
             hijri = L10n.hijri(ctx, h),
-            hijriDay = h[2],
         )
     }
 
@@ -385,19 +367,6 @@ object WidgetUpdater {
             rv.setTextViewText(R.id.countdown, if (spec.tileSize != null || spec.clock) L10n.digits(ctx, hhmm(ms)) else left(ctx, ms))
         }
         when (spec.art) {
-            "hilal" -> {
-                rv.setImageViewBitmap(R.id.shape_art, snap.hilal())
-                spec.moonPad?.let { (lit, dark) ->
-                    // Keep the text in the dark part of the moon: more padding on the lit side.
-                    val ph = com.kulmis.salaad.widget.art.HilalArt.phase(snap.hijriDay)
-                    val d = ctx.resources.displayMetrics.density
-                    val litPx = ((lit + lit * 3f * ph.thickness) * d).toInt() // clears the crescent
-                    val darkPx = (dark * d).toInt()
-                    val v = (dark * 1.5f * d).toInt()
-                    if (ph.litRight) rv.setViewPadding(R.id.text_box, darkPx, v, litPx, v)
-                    else rv.setViewPadding(R.id.text_box, litPx, v, darkPx, v)
-                }
-            }
             "horizon" -> rv.setImageViewBitmap(R.id.shape_art, snap.horizon())
         }
         if (spec.sunLine) {

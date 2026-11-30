@@ -46,11 +46,6 @@
     <color name="cal_muted">#FF64748B</color>
     <color name="cal_accent">#FF0E6B55</color>
     <color name="cal_row_active">#1F0E6B55</color>
-    <!-- Hilal (crescent) widget -->
-    <color name="hilal_night">#FF101B33</color>
-    <color name="hilal_text">#FFFDF6E3</color>
-    <color name="hilal_muted">#CCE3E8F2</color>
-    <color name="hilal_gold">#FFF2C96B</color>
     <!-- Horizon (sun path) widget -->
     <color name="horizon_ground">#FF0B5A48</color>
     <color name="horizon_text">#FFFFFFFF</color>

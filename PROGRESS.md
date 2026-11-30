@@ -2,7 +2,24 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
+## Current task: fix the widget bugs from your phone test (PR #1, branch `widgets-12`)
+
+📍 Now: Step 4 of 6 — Install the fixed app on your phone
+📊 Progress: ▓▓▓▓▓▓░░░░ 60% done / 40% left
+✅ Just finished: found the main bug (every update added another copy of the widget), fixed it with a test; Hilal removed; Horizon 2x1 and left section fixed
+⏭️ Next: install on your Samsung, take new screenshots of all home pages, fix what is still wrong
+⚠️ Waiting for me: double-click the install script
+⏱️ Time left (estimate): about 1 hour
+
+- [x] 1. Read the phone: Samsung A16 (Android 16), 8 Salaad widgets, no crashes in the log
+- [x] 2. Main bug: every update (each minute) added another copy of the content. Fixed in `W2.build`; `W2ReapplyTest` failed before (64 of 64 layouts) and passes after (0 of 64). Fixes Today, Countdown, Minimal, Glass and Clock
+- [x] 3. Hilal removed from the widget list; placed Hilal / Celestial widgets show Today (11 widgets now)
+- [x] 3b. Horizon: new 2x1 layout; bigger sizes show a big countdown in the left section (it was 0 pixels tall)
+- [ ] 4. Install on your phone and take screenshots of every home page
+- [ ] 5. Fix anything still wrong on the phone
+- [ ] 6. CI green, report updated
+
+## Earlier: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
 
 📍 Now: Step 9 of 9 — Waiting for your phone test
 📊 Progress: ▓▓▓▓▓▓▓▓▓░ 95% done / 5% left

@@ -394,7 +394,7 @@ MP3Quran.net are under About → Recording credits.
 
 ## Home-screen widgets
 
-**12 widgets.** All are resizable, and each size gets its own layout, not a stretched one.
+**11 widgets.** All are resizable, and each size gets its own layout, not a stretched one.
 They always show the app's own times and settings, in the app's language and direction.
 
 | Widget | Shows | Class (kept since v1) |
@@ -407,15 +407,15 @@ They always show the app's own times and settings, in the app's language and dir
 | **Mihrab** | Next prayer in a gold arch; the full day when large | `MihrabWidgetProvider` |
 | **Tile** | Colour tile with the countdown (7 palettes, Settings → Appearance) | `TileWidgetProvider` |
 | **Calendar** | Tear-off page: Hijri day, date, next prayer; timetable when tall | `CalendarWidgetProvider` |
-| **Hilal** | Moon of tonight's Hijri day, countdown in the night sky | `HilalWidgetProvider` |
-| **Horizon** (Day path) | The sun's path through the day | `HorizonWidgetProvider` |
+| **Horizon** (Day path) | The sun's path through the day; countdown on the ground under the dome | `HorizonWidgetProvider` |
 | **Ayah & Dua of the Day** | The same verified verse and du'a as the app's home cards | `DailyWidgetProvider` |
 | **Quran Radio** | Play / stop, change reciter | `RadioWidgetProvider` |
 
-**Six older designs were merged** (Nov 2026). Their classes stay registered, so widgets that
-people already placed keep working, and they are hidden from the widget list on Android 9+
+**Older designs were merged or removed** (Nov 2026). Their classes stay registered, so widgets
+that people already placed keep working, and they are hidden from the widget list on Android 9+
 (`hide_from_picker`): Mosaic and Honeycomb draw **Today**, Shamsa draws **Countdown**, Lantern
-draws **Mihrab**, Celestial draws **Hilal**, Orbit draws **Horizon**.
+draws **Mihrab**, Orbit draws **Horizon**. The **Hilal** design was removed: placed Hilal and
+Celestial widgets now show **Today**.
 
 ### Sizes
 
@@ -433,7 +433,7 @@ later, with a live preview:
 - **Background**: 0–100 % (Glass starts at 0 %).
 - **Hijri date** and **Sunrise**: on or off.
 
-12/24-hour follows the app. The five art widgets (Mihrab, Tile, Calendar, Hilal, Horizon) keep
+12/24-hour follows the app. The four art widgets (Mihrab, Tile, Calendar, Horizon) keep
 their own look: they are illustrated scenes, so light/dark does not apply to them.
 
 ### Always correct
@@ -446,6 +446,10 @@ their own look: they are illustrated scenes, so light/dark does not apply to the
   prayer's clock time is always shown too, so a delayed update never shows a wrong prayer.
 - After Isha the widget shows tomorrow's Fajr ("· tmrw") with tomorrow's time.
 - No city yet: "Open Salaad to set your location".
+- **Updates replace, never add.** A launcher applies each update on top of the widget already on
+  the screen. `W2.build` empties every container before adding to it; before this fix each
+  minute added another copy of the content (seen on a Samsung A16). `W2ReapplyTest` (in
+  `tools/widget-shots`, run by CI) updates every layout 3 times and checks nothing piles up.
 
 ### Language and right-to-left
 
@@ -463,7 +467,7 @@ clock (always exact, even when the app sleeps), so its digits follow the phone's
   tick), the art designs, and Ayah & Dua.
 - `widget/W2Glue.kt`: per-widget options and themes. `widget/WidgetSettingsActivity.kt`: settings.
 - `widget/NextPrayer.kt`: which prayer is current and next (pure, tested).
-- `widget/art/`: Hilal and Horizon drawings (`Gfx`, Canvas on the phone, java.awt in tests).
+- `widget/art/`: the Horizon drawing (`Gfx`, Canvas on the phone, java.awt in tests).
 
 ### Tests
 
@@ -473,7 +477,7 @@ clock (always exact, even when the app sleeps), so its digits follow the phone's
   widget-list preview images (`previews.py`).
 - Kotlin: layout choice per size and font size (`W2SizeTest`), options and themes
   (`W2OptionsTest`), providers and merges (`WidgetProvidersTest`), next prayer across midnight and
-  time zones and countdown digits (`NextPrayerTest`), Hilal/Horizon art (`WidgetArtTest`, plain JVM).
+  time zones and countdown digits (`NextPrayerTest`), Horizon art (`WidgetArtTest`, plain JVM).
 - Flutter: `widget_resources_test.dart` checks every layout has the views the code writes to,
   every widget is registered, resources exist, RTL is on, and settings are wired.
 - On a real phone: the checklist in the Salaad project (`claude/widgets-phone-test.md`).
@@ -750,7 +754,7 @@ test/                          Dart tests (engine vs reference, defaults, Qibla,
 android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, widgets)
 android/app/src/testDesktop/   Widget art tests on a plain JVM (java.awt)
 tools/widget-shots/            Widget screenshots and "no cut text" check (Paparazzi)
-docs/widgets.md                Widget design spec (12 widgets)
+docs/widgets.md                Widget design spec (11 widgets)
 .github/workflows/ci.yml       CI: analyze, tests, release build, Kotlin and art tests
 backup/                        Earlier UI designs, kept for reference (not compiled)
 ```
