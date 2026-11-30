@@ -4,26 +4,24 @@ Updated after every finished step. Newest task at the top.
 
 ## Current task: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
 
-📍 Now: Step 4b of 9 — Theme options for Mihrab, Tile, Calendar, Hilal, Day path
-📊 Progress: ▓▓▓▓▓▓▓░░░ 65% done / 35% left
-✅ Just finished: widget settings screen (theme, background, Hijri, sunrise, live preview); right-to-left fixed for real (manifest lacked supportsRtl); CI green
-⏭️ Next: options for the 5 art widgets; midnight/time-zone tests; report and phone checklist
-⚠️ Waiting for me: make the repo private again (it is still public); GitHub billing for CI after that
-⏱️ Time left (estimate): 2–3 working sessions
+📍 Now: Step 9 of 9 — Waiting for your phone test
+📊 Progress: ▓▓▓▓▓▓▓▓▓░ 95% done / 5% left
+✅ Just finished: art widgets mirror in Arabic; Glass readable on any wallpaper; screenshot sheets; report updated; CI green
+⏭️ Next: your phone checklist on an internal-testing build, then merge and staged rollout
+⚠️ Waiting for me: the phone test; make the repo private
+⏱️ Time left (estimate): your phone test (about 1 hour)
 
 - [x] 1. Inventory of the 17 widgets; 12 approved; removed 6 stay working and hidden (Android 9+)
-- [x] 2. Baseline commit pushed (`4bbc85a`); branch `widgets-12`; draft PR #1; CI workflow added and green
-- [x] 2a. Live fixes: tick list missed Hilal/Horizon/Honeycomb; RTL (needed android:supportsRtl, added 29 Nov); redraw on phone-language change
-- [x] 3. Design system: tokens (light, dark, follow phone, Material You on 12+), opacity, blocks (`widget/v2/W2.kt`)
-- [x] 4. Today, Countdown, Minimal, Glass, Clock: a layout per size (1x1 … 4x4, 5x2); larger font → simpler layout
-- [ ] 4b. Mihrab, Tile, Calendar, Hilal, Day path: theme/opacity options and Hijri where room
-- [x] 5. Widget settings when placing (theme, opacity, Hijri, sunrise), reconfigurable; live preview
-- [x] 6. Old providers: Mosaic, Honeycomb → Today; Shamsa → Countdown; Lantern → Mihrab; Celestial → Hilal; Orbit → Day path (hidden on 9+)
-- [x] 7. Previews (rendered), TalkBack descriptions, names/descriptions in 5 languages (drafts for review)
-- [ ] 8. Tests: done so far — size choice, options, providers, resources, 900-render overflow check (5 languages × font 1.0/1.3/2.0); still to do — next prayer across midnight/time zones, contact sheet for the report
-- [ ] 9. Report `claude/widgets-report.md`, phone checklist `claude/widgets-phone-test.md`, version bump, release notes
-
-Known limits so far: the Clock widget's digits follow the phone's language (it is the system clock, so it is always exact even when the app sleeps); no Android emulator on this PC (Paparazzi uses the real layout engine instead).
+- [x] 2. Baseline pushed; branch `widgets-12`; draft PR #1; CI green
+- [x] 3. Design system (`widget/v2/W2.kt`): light, dark, follow phone, Material You, opacity
+- [x] 4. Today, Countdown, Minimal, Glass, Clock: a layout per size; larger font → simpler layout
+- [x] 4b. Art widgets keep their look; mirror correctly in Arabic (110 texts aligned by widget direction)
+- [x] 5. Widget settings when placing, reconfigurable, live preview
+- [x] 6. Old providers draw their replacement; hidden from the picker on 9+
+- [x] 7. Previews, TalkBack, names and descriptions in 5 languages (drafts for review)
+- [x] 8. Tests: 55 Kotlin, all Flutter, 900+ renders without cut text, next prayer across midnight/time zones
+- [x] 9. Report and phone checklist (Salaad project), version 1.80.0 (180), release notes, rollout plan
+- [ ] 10. Phone test (you), then merge and staged rollout
 
 ## Earlier: Qibla compass not moving on a Tecno phone (29 Nov 2026)
 
