@@ -31,4 +31,13 @@ class W2OptionsTest {
         assertFalse(W2Themes.dark("light", phoneNight = true))
         assertTrue(W2Themes.dark("you", phoneNight = true))
     }
+
+    /** Glass (no card): grey and gold text would get lost on the wallpaper. */
+    @Test fun onTheWallpaperEverythingUsesTheMainTextColour() {
+        val glass = com.kulmis.salaad.widget.v2.W2Theme.LIGHT.withAlpha(0).forWallpaper()
+        assertEquals(glass.text, glass.muted)
+        assertEquals(glass.text, glass.accent)
+        val card = com.kulmis.salaad.widget.v2.W2Theme.LIGHT.forWallpaper()
+        assertTrue(card.muted != card.text) // with a card, the normal colours stay
+    }
 }

@@ -45,7 +45,7 @@ class W2Shots {
         val rtl = (System.getProperty("shots.locale") ?: "en") == "ar"
         val ctx = paparazzi.context
         val d = ctx.resources.displayMetrics.density
-        val t = (if (dark) W2Theme.DARK else W2Theme.LIGHT).let { if (kind == W2Kind.GLASS) it.withAlpha(0) else it }
+        val t = (if (dark) W2Theme.DARK else W2Theme.LIGHT).let { if (kind == W2Kind.GLASS) it.withAlpha(0) else it }.forWallpaper()
         for ((name, wh) in sizes) {
             val v = W2.pick(W2.variants(kind), wh.first.toFloat(), wh.second.toFloat(), ctx.resources.configuration.fontScale)
             val rv = W2.build(ctx, ctx.resources, kind, v, if (noLocation) null else model(rtl), t, rtl, null)

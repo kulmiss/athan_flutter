@@ -50,6 +50,12 @@ class W2Theme(
 ) {
     fun withAlpha(a: Int) = W2Theme(card, text, muted, accent, chipAlpha, a.coerceIn(0, 255), dark)
 
+    /**
+     * On the wallpaper (little or no card) grey and gold text gets lost, so
+     * everything uses the main text colour there; the highlight stays.
+     */
+    fun forWallpaper(): W2Theme = if (cardAlpha >= 128) this else W2Theme(card, text, text, text, chipAlpha, cardAlpha, dark)
+
     companion object {
         val DARK = W2Theme(0xFF121C2E.toInt(), 0xFFE8EDF5.toInt(), 0xFF97A3B8.toInt(), 0xFFE3B75C.toInt(), 56, 255, true)
         val LIGHT = W2Theme(0xFFFFFFFF.toInt(), 0xFF0F172A.toInt(), 0xFF5B6779.toInt(), 0xFF8A5E0E.toInt(), 40, 255, false)

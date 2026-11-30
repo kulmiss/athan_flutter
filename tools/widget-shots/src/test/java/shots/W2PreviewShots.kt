@@ -26,7 +26,7 @@ class W2PreviewShots {
         val d = ctx.resources.displayMetrics.density
         for ((kind, wh) in listOf(W2Kind.TODAY to (290 to 140), W2Kind.COUNTDOWN to (140 to 140), W2Kind.MINIMAL to (210 to 64),
             W2Kind.GLASS to (290 to 140), W2Kind.CLOCK to (290 to 140))) {
-            val t = if (kind == W2Kind.GLASS) W2Theme.DARK.withAlpha(0) else W2Theme.DARK
+            val t = if (kind == W2Kind.GLASS) W2Theme.DARK.withAlpha(0).forWallpaper() else W2Theme.DARK
             val v = W2.pick(W2.variants(kind), wh.first.toFloat(), wh.second.toFloat())
             val frame = FrameLayout(ctx).apply {
                 layoutParams = ViewGroup.LayoutParams((wh.first * d).toInt(), (wh.second * d).toInt())

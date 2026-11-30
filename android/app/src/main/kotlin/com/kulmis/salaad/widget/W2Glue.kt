@@ -71,7 +71,7 @@ object W2Themes {
         val night = isNight(ctx)
         val dark = dark(o.theme, night)
         val base = if (o.theme == "you" && Build.VERSION.SDK_INT >= 31) dynamic(ctx, dark) else if (dark) W2Theme.DARK else W2Theme.LIGHT
-        return base.withAlpha(W2Options.alpha(o.opacityFor(kind)))
+        return base.withAlpha(W2Options.alpha(o.opacityFor(kind))).forWallpaper()
     }
 
     /** Material You: the wallpaper-based system palette (Android 12+). */
