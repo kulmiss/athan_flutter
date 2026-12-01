@@ -572,29 +572,9 @@ class _NoCompassGuideState extends State<_NoCompassGuide> {
             ? tr('qibla_sun_ahead')
             : tr(turn > 0 ? 'qibla_sun_turn_right' : 'qibla_sun_turn_left', {'deg': turn.abs()}))
         : tr('qibla_sun_down', {'deg': widget.qibla.round()});
-    return Column(mainAxisSize: MainAxisSize.min, children: [
-      Flexible(
-        child: AspectRatio(
-          aspectRatio: 1,
-          child: Padding(
-            padding: const EdgeInsets.all(8),
-            child: CustomPaint(
-              painter: _CompassPainter(
-                heading: _north,
-                qibla: widget.qibla,
-                gold: c.gold,
-                emerald: c.emerald,
-                ink: ink,
-                muted: c.muted,
-                face: c.card,
-                border: c.cardBorder,
-              ),
-            ),
-          ),
-        ),
-      ),
+    final guide = Column(mainAxisSize: MainAxisSize.min, children: [
       const SizedBox(height: 8),
-      Text(tr('qibla_no_compass'), style: TextStyle(color: c.muted, fontSize: 13)),
+      Text(tr('qibla_no_compass'), textAlign: TextAlign.center, style: TextStyle(color: c.muted, fontSize: 13)),
       const SizedBox(height: 6),
       Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(up ? Icons.wb_sunny_rounded : Icons.explore_outlined, color: c.gold, size: 20),
@@ -605,5 +585,35 @@ class _NoCompassGuideState extends State<_NoCompassGuide> {
         ),
       ]),
     ]);
+    // The words may take up to 60% of the height and scroll if they need more
+    // (very big text, long languages); the compass always keeps the rest.
+    return LayoutBuilder(
+      builder: (context, box) => Column(mainAxisSize: MainAxisSize.min, children: [
+        Flexible(
+          child: AspectRatio(
+            aspectRatio: 1,
+            child: Padding(
+              padding: const EdgeInsets.all(8),
+              child: CustomPaint(
+                painter: _CompassPainter(
+                  heading: _north,
+                  qibla: widget.qibla,
+                  gold: c.gold,
+                  emerald: c.emerald,
+                  ink: ink,
+                  muted: c.muted,
+                  face: c.card,
+                  border: c.cardBorder,
+                ),
+              ),
+            ),
+          ),
+        ),
+        ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: box.maxHeight.isFinite ? box.maxHeight * 0.6 : double.infinity),
+          child: SingleChildScrollView(child: guide),
+        ),
+      ]),
+    );
   }
 }
