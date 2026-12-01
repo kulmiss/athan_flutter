@@ -2,7 +2,24 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: bring back the Tile widget, flat colours (PR #1, branch `widgets-12`)
+## Current task: bug hunt + performance (PR #2, branch `bughunt`, stacked on #1)
+
+📍 Step 10 of 10: done → next: your phone checklist, then merge #1 and #2
+📊 This job: ▓▓▓▓▓▓▓▓▓▓ 100% done · 0% left
+⚠️ Confirm version 1.90.0 (190); restrict the Firebase key; make the repo private
+
+- [x] 1. In-app update: checks on resume, resumes critical updates, retries failed starts
+- [x] 2. Big text: city list and timetable no longer cut text
+- [x] 3. Qibla without a compass: no overflow with big text
+- [x] 4. Screen tour also at 2x text (5 languages)
+- [x] 5. Dead code and 19 unused strings removed
+- [x] 6. Damaged saved settings no longer crash every start
+- [x] 7. Privacy: ad-services permissions removed (checked in the release APK)
+- [x] 8. Accessibility: minute − / + buttons named; test scans every screen
+- [x] 9. Secret scan (history + APK): none. Size and startup checked; dependencies listed
+- [x] 10. Report: `claude/bug-hunt-performance-2026-12-01.md` (Salaad project). Tests 413 → 444, CI green
+
+## Earlier: bring back the Tile widget, flat colours (PR #1, branch `widgets-12`)
 
 📍 Now: Step 4 of 4 — Done
 📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
