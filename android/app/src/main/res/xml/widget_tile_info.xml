@@ -2,7 +2,6 @@
 <!-- Transforms as it is resized: 1x1 "To Maghrib" + HH:MM; 2x2 adds the time;
      wide (4x2) adds all six times; large (about 4x3+) becomes a scalloped badge
      with the city on top and the Gregorian and Hijri dates below. -->
-<!-- Hidden from the widget list (Dec 2026, only the best 6 are shown); placed widgets keep working. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     android:initialLayout="@layout/widget_tile_s"
     android:previewLayout="@layout/widget_tile_m"
@@ -15,5 +14,4 @@
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
     android:description="@string/widget_tile_desc"
-    android:widgetCategory="home_screen"
-    android:widgetFeatures="hide_from_picker" />
+    android:widgetCategory="home_screen" />

@@ -8,7 +8,6 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
-import android.graphics.Color
 import android.util.SizeF
 import android.view.View
 import android.widget.RemoteViews
@@ -381,8 +380,9 @@ object WidgetUpdater {
             if (!spec.calendarDayOnly) rv.setTextViewText(R.id.cal_week, weekdayDate(ctx))
         }
         if (spec.cells) {
+            val lit = highlightRow(spec.tileSize != null, snap.current, snap.next)
             for (i in 0..5) {
-                val active = i == snap.current
+                val active = i == lit
                 rv.setTextViewText(nameIds[i], names[i])
                 rv.setTextViewText(timeIds[i], format(ctx, snap.times[i], snap.use24h))
                 rv.setInt(cellIds[i], "setBackgroundResource", if (active) spec.cellBgActive else spec.cellBg)
@@ -395,7 +395,7 @@ object WidgetUpdater {
             rv.setTextViewText(R.id.tile_date, "${gregorianShort(ctx)} · ${snap.hijri.substringBeforeLast(' ')}")
         }
         // After the cells loop so palette colours win.
-        if (spec.tileSize != null) applyTile(ctx, rv, spec.tileSize, snap.tileTheme, spec.nextTime, if (spec.cells) snap.current else -2)
+        if (spec.tileSize != null) applyTile(ctx, rv, spec.tileSize, snap.tileTheme, spec.nextTime, if (spec.cells) highlightRow(true, snap.current, snap.next) else -2)
         return rv
     }
 
@@ -519,6 +519,13 @@ object WidgetUpdater {
         return "%02d:%02d".format(java.util.Locale.ROOT, mins / 60, mins % 60)
     }
 
+    /**
+     * Which row of the day's list is highlighted. Tile highlights the prayer its
+     * countdown points to ("To Maghrib" → Maghrib), like the new-look widgets; the
+     * other art widgets keep highlighting the current prayer.
+     */
+    internal fun highlightRow(tile: Boolean, current: Int, next: Int): Int = if (tile) next else current
+
     /** [current] = highlighted row for the wide layout, or -2 when there is no list. */
     private fun applyTile(ctx: Context, rv: RemoteViews, size: String, theme: String, hasTime: Boolean, current: Int) {
         val t = if (theme in TILE_THEMES) theme else "midnight"
@@ -534,10 +541,16 @@ object WidgetUpdater {
         if (hasTime) color("sub")?.let { rv.setTextColor(R.id.next_time, it) }
         if (size == "m" || size == "w") color("sub")?.let { rv.setTextColor(R.id.tile_date, it) }
         if (size == "x") {
-            // Badge colours from the palette: a deep rim and a lighter face.
-            val (top, bottom) = BADGE[t] ?: BADGE.getValue("midnight")
-            rv.setInt(R.id.badge_rim, "setColorFilter", shade(bottom, 0.55f))
-            rv.setInt(R.id.badge_fill, "setColorFilter", mix(top, bottom, 0.55f))
+            // Badge: the palette's dark face colour as the scalloped edge, its rim colour inside. Flat.
+            val (rim, face) = BADGE[t] ?: BADGE.getValue("midnight")
+            rv.setInt(R.id.badge_rim, "setColorFilter", face)
+            rv.setInt(R.id.badge_fill, "setColorFilter", rim)
+            // City and date pills in the palette's face colour, with its text colour (Sand is light).
+            val pill = res.getIdentifier("tile_${t}_face", "drawable", pkg)
+            for (id in intArrayOf(R.id.location, R.id.hijri)) {
+                if (pill != 0) rv.setInt(id, "setBackgroundResource", pill)
+                title?.let { rv.setTextColor(id, it) }
+            }
         }
         if (size == "w" || size == "x") {
             val face = res.getIdentifier("tile_${t}_face", "drawable", pkg)
@@ -560,25 +573,18 @@ object WidgetUpdater {
 
     private val TILE_THEMES = setOf("midnight", "plum", "ocean", "sand", "graphite", "amber", "sunset")
 
-    /** Palette gradient (top, bottom) colours, as in res/drawable/tile_*_w.xml. */
+    /**
+     * Palette (rim, face) colours: the same flat colours as res/drawable/tile_* and the
+     * swatches in Settings → Appearance (lib/features/settings/settings_screen.dart).
+     */
     private val BADGE = mapOf(
-        "midnight" to (0xFF56679B.toInt() to 0xFF2A3558.toInt()),
-        "plum" to (0xFF9A6796.toInt() to 0xFF55304F.toInt()),
-        "ocean" to (0xFF55A0B8.toInt() to 0xFF2A5D72.toInt()),
-        "sand" to (0xFFF1E6D0.toInt() to 0xFFC9B48C.toInt()),
-        "graphite" to (0xFF6B7079.toInt() to 0xFF353940.toInt()),
-        "amber" to (0xFFC99A5A.toInt() to 0xFF7A5427.toInt()),
-        "sunset" to (0xFFE08A6A.toInt() to 0xFF8E3E4A.toInt()),
-    )
-
-    private fun shade(c: Int, f: Float): Int = Color.rgb(
-        (Color.red(c) * f).toInt(), (Color.green(c) * f).toInt(), (Color.blue(c) * f).toInt(),
-    )
-
-    private fun mix(a: Int, b: Int, t: Float): Int = Color.rgb(
-        (Color.red(a) + (Color.red(b) - Color.red(a)) * t).toInt(),
-        (Color.green(a) + (Color.green(b) - Color.green(a)) * t).toInt(),
-        (Color.blue(a) + (Color.blue(b) - Color.blue(a)) * t).toInt(),
+        "midnight" to (0xFF3F4D7A.toInt() to 0xFF141D3B.toInt()),
+        "plum" to (0xFF784B73.toInt() to 0xFF301834.toInt()),
+        "ocean" to (0xFF3F7E95.toInt() to 0xFF0D3242.toInt()),
+        "sand" to (0xFFDDCCAA.toInt() to 0xFFF8F1E2.toInt()),
+        "graphite" to (0xFF50555D.toInt() to 0xFF1D2025.toInt()),
+        "amber" to (0xFFA27741.toInt() to 0xFF3B2810.toInt()),
+        "sunset" to (0xFFB7645A.toInt() to 0xFF3A1725.toInt()),
     )
 
     /** "11 Nov" */

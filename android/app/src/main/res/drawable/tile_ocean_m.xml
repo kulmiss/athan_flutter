@@ -1,21 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Tile widget, ocean: raised rim (bezel) + gloss + recessed face. -->
+<!-- Tile widget (ocean): flat rim and face, same colours as the swatch in Settings (no gradients). -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <gradient android:angle="270" android:startColor="#FF55A0B8" android:endColor="#FF2A5D72" />
-            <corners android:radius="38dp" />
-        </shape>
-    </item>
-    <item>
-        <shape android:shape="rectangle">
-            <gradient android:type="linear" android:angle="270" android:startColor="#26FFFFFF" android:centerColor="#00FFFFFF" android:centerY="0.45" android:endColor="#00FFFFFF" />
+            <solid android:color="#FF3F7E95" />
             <corners android:radius="38dp" />
         </shape>
     </item>
     <item android:top="11dp" android:bottom="11dp" android:left="11dp" android:right="11dp">
         <shape android:shape="rectangle">
-            <gradient android:angle="270" android:startColor="#FF123F52" android:endColor="#FF082633" />
+            <solid android:color="#FF0D3242" />
             <stroke android:width="1dp" android:color="#40FFFFFF" />
             <corners android:radius="29dp" />
         </shape>

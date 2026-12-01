@@ -43,10 +43,19 @@ class WidgetProvidersTest {
         assertEquals(Look.New(W2Kind.MINIMAL), p[PillWidgetProvider::class.java])
         assertEquals(Look.New(W2Kind.GLASS), p[LineWidgetProvider::class.java])
         assertEquals(Look.New(W2Kind.CLOCK), p[ClockWidgetProvider::class.java])
-        // 16 prayer-widget classes stay registered so placed widgets keep working. Only 4 are in
-        // the widget list (Today, Countdown, Clock, Calendar); the exact list is checked in
+        // 16 prayer-widget classes stay registered so placed widgets keep working. Only 5 are in
+        // the widget list (Today, Countdown, Clock, Calendar, Tile); the exact list is checked in
         // test/widget_resources_test.dart.
         assertEquals(16, p.size)
+    }
+
+    /** Tile highlights the prayer its countdown points to; the other art widgets the current one. */
+    @Test fun tileHighlightsTheNextPrayer() {
+        // 4:00 PM: current Asr (3), next Maghrib (4).
+        assertEquals(4, WidgetUpdater.highlightRow(tile = true, current = 3, next = 4))
+        assertEquals(3, WidgetUpdater.highlightRow(tile = false, current = 3, next = 4))
+        // After Isha: the countdown is to tomorrow's Fajr, so Fajr is highlighted.
+        assertEquals(0, WidgetUpdater.highlightRow(tile = true, current = 5, next = 0))
     }
 
     /** Widgets mirror for the app language, whatever the phone language is. */

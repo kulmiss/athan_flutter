@@ -223,14 +223,15 @@ void main() {
     expect(bad, isEmpty, reason: bad.join('\n'));
   });
 
-  // The widget list shows only the best 6 (Dec 2026). Every other widget keeps its
+  // The widget list shows only the chosen 7 (Dec 2026). Every other widget keeps its
   // code and stays registered, so ones people already placed keep working.
-  test('the widget list shows exactly the 6 chosen widgets', () {
+  test('the widget list shows exactly the 7 chosen widgets', () {
     const shown = {
       'widget_prayers_info.xml', // Today
       'widget_countdown_info.xml', // Countdown
       'widget_clock_info.xml', // Clock
       'widget_calendar_info.xml', // Calendar
+      'widget_tile_info.xml', // Tile
       'widget_daily_info.xml', // Ayah & Dua
       'widget_radio_info.xml', // Quran Radio
     };
@@ -244,6 +245,31 @@ void main() {
     for (final f in infos) {
       final name = f.path.split('/').last.replaceAll('.xml', '');
       expect(manifest, contains('@xml/$name'), reason: '$name must stay in the manifest');
+    }
+  });
+
+  // Tile: flat colours, no gradients, and the same rim / face colours as the palette
+  // swatches in Settings → Appearance, so the widget looks like what the user picked.
+  test('Tile widget: solid colours that match the app palette', () {
+    final settings = File('lib/features/settings/settings_screen.dart').readAsStringSync();
+    final palettes = RegExp(r"_TileTheme\('(\w+)', '\w+', Color\(0x(\w{8})\), Color\(0x(\w{8})\)")
+        .allMatches(settings)
+        .toList();
+    expect(palettes.length, 7);
+    String argb(String hex) => '#${hex.toUpperCase()}';
+    for (final p in palettes) {
+      final id = p.group(1)!, face = argb(p.group(2)!), rim = argb(p.group(3)!);
+      for (final size in ['s', 'm', 'w', 'face']) {
+        final xml = File('$res/drawable/tile_${id}_$size.xml').readAsStringSync();
+        expect(xml.contains('<gradient'), isFalse, reason: 'tile_${id}_$size has a gradient');
+        if (size != 'face') expect(xml, contains('android:color="$rim"'), reason: 'tile_${id}_$size rim');
+        if (size != 'w') expect(xml, contains('android:color="$face"'), reason: 'tile_${id}_$size face');
+      }
+    }
+    final kt = File('android/app/src/main/kotlin/com/kulmis/salaad/widget/Widgets.kt').readAsStringSync();
+    for (final p in palettes) {
+      expect(kt, contains('"${p.group(1)}" to (0x${p.group(3)!.toUpperCase()}.toInt() to 0x${p.group(2)!.toUpperCase()}.toInt())'),
+          reason: 'badge colours for ${p.group(1)} must match the app palette');
     }
   });
 }

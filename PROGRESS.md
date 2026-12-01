@@ -2,7 +2,21 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: show only the best 6 widgets (PR #1, branch `widgets-12`)
+## Current task: bring back the Tile widget, flat colours (PR #1, branch `widgets-12`)
+
+📍 Now: Step 4 of 4 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: Tile back in the widget list; no gradients; highlights the next prayer; badge pills match the palette
+⏭️ Next: CI, then install on your phone and look
+⚠️ Waiting for me: look at it on the phone; make the repo private again
+⏱️ Time left (estimate): none
+
+- [x] 1. Tile back in the widget list (7 widgets listed)
+- [x] 2. All 7 palettes: flat rim and face, same colours as the swatches in Settings; gloss layer removed (test)
+- [x] 3. The highlighted row is the prayer the countdown points to (test); large badge pills in palette colours
+- [x] 4. Pictures of all 7 palettes × 4 sizes checked; README, spec and release notes say 7
+
+## Earlier: show only the best 6 widgets (PR #1, branch `widgets-12`)
 
 📍 Now: Step 3 of 3 — Done
 📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left

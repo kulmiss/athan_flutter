@@ -1,7 +1,7 @@
 name: salaad
 description: "Salaad: prayer times, Athan, Qibla and widgets. Offline-first, built for low-end Android."
 publish_to: 'none'
-version: 1.80.0+180
+version: 1.90.0+190
 
 environment:
   sdk: ^3.13.5
