@@ -120,7 +120,8 @@ class _CityPickerState extends ConsumerState<_CityPicker> {
         Expanded(
           child: ListView.builder(
             itemCount: cities.length,
-            itemExtent: 60,
+            // Rows grow with the text: a fixed 60-pixel height cut city and
+            // country names with bigger phone text. (181 short rows: no cost.)
             itemBuilder: (context, i) {
               final city = cities[i];
               return ListTile(
