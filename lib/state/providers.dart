@@ -35,11 +35,21 @@ class SettingsNotifier extends Notifier<AppSettings> {
   @override
   AppSettings build() {
     ref.onDispose(() => _syncDebounce?.cancel());
-    final raw = ref.read(settingsBoxProvider).get(_key);
-    final s = raw == null ? const AppSettings() : AppSettings.fromJson(jsonDecode(raw) as Map<String, Object?>);
+    final s = _load(ref.read(settingsBoxProvider).get(_key));
     Haptics.enabled = s.haptics;
     Perf.mode = s.liteMode;
     return s;
+  }
+
+  /// Saved settings; anything unreadable falls back to the defaults instead of
+  /// stopping the app from starting.
+  static AppSettings _load(String? raw) {
+    if (raw == null) return const AppSettings();
+    try {
+      final j = jsonDecode(raw);
+      if (j is Map<String, Object?>) return AppSettings.fromJson(j);
+    } catch (_) {}
+    return const AppSettings();
   }
 
   void update(AppSettings Function(AppSettings s) change) {

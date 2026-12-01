@@ -31,6 +31,9 @@ class _AppShellState extends ConsumerState<AppShell> with WidgetsBindingObserver
   /// IndexedStack: instant switches with zero rebuild jank.
   final _visited = <int>{0};
 
+  /// True once the first-start work (location, settings sync) is done.
+  bool _bootstrapped = false;
+
   @override
   void initState() {
     super.initState();
@@ -52,6 +55,10 @@ class _AppShellState extends ConsumerState<AppShell> with WidgetsBindingObserver
       ref.invalidate(reliabilityProvider);
       _adoptNativeLocationChange();
       Telemetry.retryIfPending(ref.read(settingsProvider), ref.read(settingsBoxProvider));
+      // Phones keep apps alive for days: check for an update here too, not only at a
+      // cold start (at most every 12 hours; a finished download or a critical update
+      // that was left with Home is handled every time).
+      if (_bootstrapped) Store.checkForUpdate(ref.read(settingsBoxProvider), onDownloaded: _offerRestart);
     }
   }
 
@@ -94,6 +101,7 @@ class _AppShellState extends ConsumerState<AppShell> with WidgetsBindingObserver
   /// Google Play in-app update and rating window (see platform/store.dart).
   void _storeChecks() {
     final box = ref.read(settingsBoxProvider);
+    _bootstrapped = true;
     if (!Store.enabled) return;
     Store.recordUse(box);
     Store.checkForUpdate(box, onDownloaded: _offerRestart);

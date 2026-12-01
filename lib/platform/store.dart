@@ -36,8 +36,10 @@ class Store {
   // ---------------------------------------------------------------- update
 
   static StreamSubscription<InstallStatus>? _installSub;
+  static bool _checking = false;
 
   /// Checks Google Play for a newer version (at most every 12 hours).
+  /// Called at start and each time the app comes back to the front.
   ///
   /// * Play priority 4–5 (set when publishing a critical prayer-time fix):
   ///   Play's full-screen immediate update.
@@ -46,15 +48,25 @@ class Store {
   ///   called so the app can offer "Restart".
   /// If the person says "No thanks", Salaad waits 3 days before asking about
   /// that same version again.
+  ///
+  /// Always, whatever the 12-hour wait says: a finished download offers
+  /// Restart, and an immediate update that was left with Home is resumed
+  /// (Play's rule for immediate updates).
   static Future<void> checkForUpdate(Box<String> box, {required VoidCallback onDownloaded, DateTime? now}) async {
-    if (!enabled) return;
+    if (!enabled || _checking) return;
+    _checking = true;
     final t = now ?? DateTime.now();
-    var s = read(box);
+    final before = read(box);
+    var s = before;
     try {
       final info = await InAppUpdate.checkForUpdate();
       // A download finished earlier (app was closed before restarting).
       if (info.installStatus == InstallStatus.downloaded) {
         onDownloaded();
+        return;
+      }
+      if (info.updateAvailability == UpdateAvailability.developerTriggeredUpdateInProgress) {
+        await InAppUpdate.performImmediateUpdate();
         return;
       }
       if (!UpdatePolicy.shouldCheck(s, t)) return;
@@ -76,16 +88,22 @@ class Store {
         case UpdateKind.immediate:
           final r = await InAppUpdate.performImmediateUpdate();
           if (r == AppUpdateResult.userDeniedUpdate) write(box, s.copyWith(declinedVersion: code, declinedAt: t));
+          if (r == AppUpdateResult.inAppUpdateFailed) write(box, before); // try again next time
         case UpdateKind.flexible:
           _installSub ??= InAppUpdate.installUpdateListener.listen((st) {
             if (st == InstallStatus.downloaded) onDownloaded();
           });
           final r = await InAppUpdate.startFlexibleUpdate();
           if (r == AppUpdateResult.userDeniedUpdate) write(box, s.copyWith(declinedVersion: code, declinedAt: t));
+          if (r == AppUpdateResult.inAppUpdateFailed) write(box, before); // try again next time
       }
     } catch (e) {
       // Not installed from Play, Play Store missing, offline... never a problem.
+      // Play gave no usable answer, so the 12-hour wait does not start.
+      if (read(box).lastUpdateCheck == t) write(box, before);
       _log('in-app update skipped: $e');
+    } finally {
+      _checking = false;
     }
   }
 

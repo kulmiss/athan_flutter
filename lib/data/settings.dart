@@ -34,7 +34,9 @@ class SavedLocation {
   Map<String, Object> toJson() => {'lat': lat, 'lng': lng, 'label': label};
   static SavedLocation? fromJson(Object? j) {
     if (j is! Map) return null;
-    return SavedLocation((j['lat'] as num).toDouble(), (j['lng'] as num).toDouble(), j['label'] as String? ?? '');
+    final lat = j['lat'], lng = j['lng'], label = j['label'];
+    if (lat is! num || lng is! num) return null; // damaged: ask for the location again
+    return SavedLocation(lat.toDouble(), lng.toDouble(), label is String ? label : '');
   }
 }
 
@@ -339,7 +341,7 @@ class AppSettings {
 
     List<int> ints(String k, List<int> fb) {
       final v = j[k];
-      if (v is List && v.length == 6) return v.map((e) => (e as num).toInt()).toList();
+      if (v is List && v.length == 6 && v.every((e) => e is num)) return v.map((e) => (e as num).toInt()).toList();
       return fb;
     }
 
@@ -369,7 +371,7 @@ class AppSettings {
       liteMode: pick('liteMode', 0),
       homePrayerView: pick('homePrayerView', 0),
       asrHanafi: pick('asrHanafi', false),
-      athanVolume: ((j['athanVolume'] as num?)?.toDouble() ?? 0.8).clamp(0.1, 1.0),
+      athanVolume: (j['athanVolume'] is num ? (j['athanVolume'] as num).toDouble() : 0.8).clamp(0.1, 1.0),
       athanFadeIn: pick('athanFadeIn', true),
       ramadanMode: pick('ramadanMode', 0),
       suhoorMinutes: pick('suhoorMinutes', 30),

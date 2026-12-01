@@ -109,14 +109,6 @@ day_short_7,Sun,الأحد,,Dates (everywhere),screenshots/ar/02_home.png,
 dur_h,{h} h,{h} س,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {h}
 dur_hm,{h} h {m} min,{h} س {m} د,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {h} {m}
 dur_m,{m} min,{m} د,,"Durations (""1 h 5 min"")",screenshots/ar/02_home.png,Keep exactly: {m}
-greet_afternoon,Good afternoon,مساء الخير,,"Home, greeting",screenshots/ar/02_home.png,
-greet_dawn,Blessed dawn,فجرٌ مبارك,,"Home, greeting",screenshots/ar/02_home.png,
-greet_evening,Good evening,مساء الخير,,"Home, greeting",screenshots/ar/02_home.png,
-greet_night,Peaceful night,ليلة هادئة,,"Home, greeting",screenshots/ar/02_home.png,
-hero_at,at {time},الساعة {time},,"Home, top",screenshots/ar/02_home.png,Keep exactly: {time}
-hero_duha,Duha time,وقت الضحى,,"Home, top",screenshots/ar/02_home.png,
-hero_next_tomorrow,{prayer} · tomorrow,{prayer} · غدًا,,"Home, top",screenshots/ar/02_home.png,Keep exactly: {prayer}
-hero_now,now {prayer},الآن {prayer},,"Home, top",screenshots/ar/02_home.png,Keep exactly: {prayer}
 hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {day} {month}
 hijri_full,{day} {month} {year} AH,{day} {month} {year} هـ,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {day} {month} {year}
 hijri_m1,Muharram,محرم,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
@@ -132,8 +124,6 @@ hijri_m7,Rajab,رجب,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_
 hijri_m8,Sha'ban,شعبان,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
 hijri_m9,Ramadan,رمضان,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,
 hijri_year,{year} AH,{year} هـ,,"Hijri date (Home, Settings, widgets)",screenshots/ar/02_home.png,Keep exactly: {year}
-home_athans,Athans,الأذان,,Home,screenshots/ar/02_home.png,
-home_auto_silent,Auto-silent,إسكات تلقائي,,Home,screenshots/ar/02_home.png,
 home_choose_muezzin,Choose a muezzin,اختر مؤذنًا,,Home,screenshots/ar/02_home.png,
 home_done,Done,انتهت,,Home,screenshots/ar/02_home.png,
 home_fasting_today,Fasting today,صيام اليوم,,Home,screenshots/ar/02_home.png,
@@ -577,15 +567,6 @@ tt_prev,Previous month,الشهر السابق,,Monthly timetable,screenshots/ar
 tt_rise,Rise,الشروق,,Monthly timetable,screenshots/ar/12_timetable.png,
 upd_ready,A new version of Salaad is ready,إصدار جديد من Salaad جاهز,,Several screens,,
 upd_restart,Restart,إعادة التشغيل,,Several screens,,
-view_dial,Dial,قرص,,"Home, prayer list views",screenshots/ar/02_home.png,
-view_grid,Grid,شبكة,,"Home, prayer list views",screenshots/ar/02_home.png,
-view_label,{name} view,عرض {name},,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {name}
-view_list,List,قائمة,,"Home, prayer list views",screenshots/ar/02_home.png,
-view_next_caps,NEXT,القادمة,,"Home, prayer list views",screenshots/ar/02_home.png,Shown in capitals.
-view_now_caps,NOW,الآن,,"Home, prayer list views",screenshots/ar/02_home.png,Shown in capitals.
-view_now_started,now · started {t},الآن · بدأت {t},,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {t}
-view_swipe,{name}  ·  swipe for more,{name}  ·  اسحب للمزيد,,"Home, prayer list views",screenshots/ar/02_home.png,Keep exactly: {name}
-view_timeline,Timeline,خط زمني,,"Home, prayer list views",screenshots/ar/02_home.png,
 native:n_ch_athan,Athan,الأذان,,Android > App info > Notifications (category names),,
 native:n_ch_athan_desc,Shown while the Athan is playing,يظهر أثناء رفع الأذان,,Android > App info > Notifications (category names),,
 native:n_ch_prayer,Prayer time,وقت الصلاة,,Android > App info > Notifications (category names),,
@@ -647,23 +628,31 @@ native:rw_stop_desc,Stop Quran Radio,إيقاف إذاعة القرآن,,Quran R
 native:rw_play_desc,Play %1$s,تشغيل %1$s,,Quran Radio widget,,Keep exactly: %1$s
 native:n_ch_news,Announcements,الأخبار والتنبيهات,,Android > App info > Notifications (category names),,
 native:n_ch_news_desc,"Eid, Ramadan and important app updates",العيد ورمضان وتحديثات التطبيق المهمة,,Android > App info > Notifications (category names),,
-native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,كلاسيكي: صلوات اليوم مع عدّ تنازلي مباشر. كبّره لتفاصيل أكثر.,,Widget picker (long-press the home screen > Widgets),,
+native:w2_in,in %1$s,بعد %1$s,,Several screens,,Keep exactly: %1$s
+native:w2_next_prayer,Next prayer,الصلاة القادمة,,Several screens,,
+native:w2_set_location,Open Salaad to set your location,افتح التطبيق لتحديد موقعك,,Several screens,,
+native:w2_a11y,"%1$s at %2$s, in %3$s",%1$s الساعة %2$s، بعد %3$s,,Several screens,,Keep exactly: %1$s %2$s %3$s
+native:w2s_title,Widget settings,إعدادات الأداة,,Several screens,,
+native:w2s_theme,Theme,المظهر,,Several screens,,
+native:w2s_you,Material You (wallpaper colours),Material You (ألوان الخلفية),,Several screens,,
+native:w2s_opacity,Background,الخلفية,,Several screens,,
+native:widget_prayers_desc,Today: the next prayer and all prayer times. Resize it to see more.,اليوم: الصلاة القادمة وكل أوقات الصلاة. غيّر حجمه لترى المزيد.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,محراب: الصلاة القادمة داخل قوس ذهبي. كبّره لليوم كاملًا.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,فسيفساء: الصلوات كنجوم زليج. كبّره لتفاصيل أكثر.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,عدّ تنازلي: الوقت المتبقي للصلاة القادمة. كبّره لعرض وقتها واسمها.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,فانوس: إطار فانوس كهرماني مزخرف مع الصلاة القادمة وأوقات اليوم.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,سماوي: سماء ليلية بالنجوم مع هلال مضيء وعدّ تنازلي.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",سطر: نص بسيط وشفاف يطفو على الخلفية.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,كبسولة: شكل هادئ مع الصلاة القادمة والعدّ التنازلي.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,"Countdown: time left to the next prayer, with a progress bar when larger.",العدّ التنازلي: الوقت المتبقي حتى الصلاة القادمة، مع شريط تقدّم عند تكبيره.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Glass: prayer times right on your wallpaper, no background.",زجاجي: أوقات الصلاة على خلفية الشاشة مباشرة، بلا إطار.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Minimal: just the next prayer and its time.,بسيط: الصلاة القادمة ووقتها فقط.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",مربع: عدّ تنازلي للصلاة القادمة. 1×1 أو 2×2 أو اسحبه عرضًا لرؤية كل الأوقات. اختر لونه من الإعدادات، المظهر.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",مدار: قرص يوم دائري لـ 24 ساعة. الصلوات نقاط على الحلقة، والقوس يمتلئ مع اقتراب الصلاة.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,شمسة: نجمة ثمانية مع العدّ التنازلي. اسحبه لرؤية أوقات اليوم.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,تقويم: ورقة يومية بالتاريخ الهجري والصلاة القادمة. طوّله للجدول كاملًا.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.",هلال: قمر يتبع اليوم الهجري الليلة، مع العدّ التنازلي في سماء الليل. وسّعه للتاريخ الهجري.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.",أفق: قبة سماء بمسار الشمس. تتحرك الشمس عليها نهارًا والقمر ليلًا.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",خلية: أشكال سداسية. شكل واحد مع العدّ التنازلي، وصف من ست صلوات عند التوسيع، وخلية كاملة عند التكبير.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_daily_desc,"A verse and a dua for today, offline",آية ودعاء لليوم، دون إنترنت,,Widget picker (long-press the home screen > Widgets),,
+native:widget_clock_desc,"Clock: the time and the next prayer, with the date when larger.",الساعة: الوقت والصلاة القادمة، مع التاريخ عند تكبيره.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_today,Salaad · Today,Salaad · اليوم,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_countdown,Salaad · Countdown,Salaad · العدّ التنازلي,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_minimal,Salaad · Minimal,Salaad · بسيط,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_glass,Salaad · Glass,Salaad · زجاجي,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_clock,Salaad · Clock,Salaad · الساعة,,Widget picker (long-press the home screen > Widgets),,
 native:n_reminder_title#zero,%2$s in %1$s minutes,%2$s بعد %1$s دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""zero""."
 native:n_reminder_title#one,%2$s in %1$s minute,%2$s بعد دقيقة,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
 native:n_reminder_title#two,%2$s in %1$s minutes,%2$s بعد دقيقتين,,Notifications,,"Keep exactly: %1$s %2$s Number form ""two""."

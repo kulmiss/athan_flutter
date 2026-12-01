@@ -11,7 +11,6 @@ import '../../core/ui/haptics.dart';
 import '../../core/ui/widgets.dart';
 import '../../state/providers.dart';
 import '../settings/location_sheet.dart';
-import '../timetable/timetable_screen.dart';
 import '../../l10n/tr.dart';
 
 /// Slim top row: location (tap to change) and the date.
@@ -181,66 +180,5 @@ class _NextPrayerCardState extends ConsumerState<NextPrayerCard> {
         ]),
       ]),
     );
-  }
-}
-
-/// Four round shortcuts: Qibla, Month, Athans, Auto-silent.
-class HomeQuickActions extends ConsumerWidget {
-  const HomeQuickActions({super.key, required this.onOpenTab, required this.onOpenAthan});
-  final ValueChanged<int> onOpenTab;
-  final VoidCallback onOpenAthan;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final silent = ref.watch(settingsProvider.select((s) => s.silentEnabled));
-    final c = context.waqt;
-
-    Widget action(IconData icon, String label, Color tint, VoidCallback onTap, {bool on = false}) => Expanded(
-          child: Semantics(
-            button: true,
-            label: label,
-            child: InkWell(
-              borderRadius: BorderRadius.circular(16),
-              onTap: () {
-                Haptics.tap();
-                onTap();
-              },
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 6),
-                child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  AnimatedContainer(
-                    duration: const Duration(milliseconds: 220),
-                    width: 52,
-                    height: 52,
-                    decoration: BoxDecoration(
-                      color: on ? tint.withValues(alpha: 0.2) : c.card,
-                      shape: BoxShape.circle,
-                      border: Border.all(color: on ? tint.withValues(alpha: 0.7) : c.cardBorder),
-                    ),
-                    child: Icon(icon, color: tint, size: 23),
-                  ),
-                  const SizedBox(height: 7),
-                  Text(label,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600)),
-                ]),
-              ),
-            ),
-          ),
-        );
-
-    return Row(children: [
-      action(Icons.explore_rounded, tr('nav_qibla'), c.emerald, () => onOpenTab(1)),
-      action(Icons.calendar_month_rounded, tr('home_month'), const Color(0xFF6C8CFF), () => TimetableScreen.open(context)),
-      action(Icons.graphic_eq_rounded, tr('home_athans'), c.gold, onOpenAthan),
-      action(silent ? Icons.do_not_disturb_on_rounded : Icons.do_not_disturb_off_outlined, tr('home_silent'),
-          const Color(0xFFE27D9A), () {
-        final next = !silent;
-        ref.read(settingsProvider.notifier).update((s) => s.copyWith(silentEnabled: next));
-        showToast(context, next ? tr('home_silent_on_toast') : tr('home_silent_off_toast'),
-            icon: next ? Icons.do_not_disturb_on_rounded : Icons.notifications_active_rounded);
-      }, on: silent),
-    ]);
   }
 }

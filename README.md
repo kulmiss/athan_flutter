@@ -287,6 +287,13 @@ One calm style across every screen, in light and dark:
 
 Shared styling lives in `core/theme/app_theme.dart` (theme, segmented buttons, chips, buttons) and `core/ui/widgets.dart` (`SoftCard`, `SectionLabel`).
 
+### Accessibility
+
+- Every icon-only button has a name for TalkBack (its tooltip). The minute − / + buttons in
+  Settings read "Fajr −1 minute" / "Fajr +1 minute", built from texts that are already translated.
+- `test/a11y_buttons_test.dart` opens Home, Qibla, Settings and every Settings page, scrolls each,
+  and fails on any icon button without a name.
+
 ---
 
 ## Athan audio
@@ -688,7 +695,8 @@ budget phone). The Dart part runs after the first frame, so the first screen is 
 
 - **Permissions:** coarse location only (precise and background location are explicitly
   removed from the merged manifest), internet for Quran Radio and Firebase, no advertising
-  ID (`AD_ID` removed), and the alarm,
+  ID (`AD_ID` removed, and the two Privacy Sandbox ad permissions Firebase merges in,
+  `ACCESS_ADSERVICES_AD_ID` and `ACCESS_ADSERVICES_ATTRIBUTION`), and the alarm,
   notification and foreground-service permissions the Athan needs. Exact alarms use
   `SCHEDULE_EXACT_ALARM` (not `USE_EXACT_ALARM`); `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` for the
   one-tap battery "Allow" popup (your choice; Play reviews it); no full-screen-intent permission. Full list with reasons: `tools/store/PLAY_RELEASE.md`, section 2.

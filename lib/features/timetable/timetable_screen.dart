@@ -78,12 +78,14 @@ class _TimetableScreenState extends ConsumerState<TimetableScreen> {
             child: ListView.builder(
             padding: const EdgeInsets.symmetric(vertical: 4),
             itemCount: days.length,
-            itemExtent: 52,
+            // Rows are at least 52 tall and grow with bigger phone text (a fixed
+            // 52 cut the day numbers at 2x). 31 rows: no cost.
             itemBuilder: (context, i) {
               final d = days[i];
               final isToday = d.date == today;
               final hijri = HijriDate.fromGregorian(d.date, adjustDays: hijriAdjust);
               return Container(
+                constraints: const BoxConstraints(minHeight: 52),
                 margin: const EdgeInsets.symmetric(horizontal: 6),
                 decoration: BoxDecoration(
                   color: isToday ? c.gold.withValues(alpha: 0.12) : Colors.transparent,
@@ -102,9 +104,15 @@ class _TimetableScreenState extends ConsumerState<TimetableScreen> {
                   ),
                   for (final p in Prayer.values)
                     Expanded(
-                      child: Text(formatTime(d[p], use24h: use24h),
-                          textAlign: TextAlign.center,
-                          style: mono?.copyWith(color: p == Prayer.sunrise ? c.muted : null)),
+                      // One line, always: with big text a time shrinks a little to fit
+                      // its column instead of breaking into "11:" and "49".
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(formatTime(d[p], use24h: use24h),
+                            maxLines: 1,
+                            textAlign: TextAlign.center,
+                            style: mono?.copyWith(color: p == Prayer.sunrise ? c.muted : null)),
+                      ),
                     ),
                 ]),
               );

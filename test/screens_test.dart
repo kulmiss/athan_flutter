@@ -160,7 +160,9 @@ void main() {
   }
 
   for (final lang in AppLang.values) {
-    for (final scale in [1.0, 1.3]) {
+    // 2x: the biggest phone text setting (Dec 2026 bug hunt found cut and
+    // overflowing text there that 1.3x did not show).
+    for (final scale in [1.0, 1.3, 2.0]) {
       testWidgets('${lang.code} $scale', (t) async {
         final problems = <String>[];
         void check(String screen) {
@@ -169,7 +171,7 @@ void main() {
         }
 
         final save = scale == 1.0;
-        String n(String s) => save ? s : '${s}_x13';
+        String n(String s) => save ? s : '${s}_x${(scale * 10).round()}';
 
         // First start (after the language picker): onboarding.
         var h = await AppHarness.open(t, settings: {'onboarded': false, 'language': lang.code, 'location': null});
@@ -216,6 +218,9 @@ void main() {
         check('qibla no-compass dialog');
         expect(find.byKey(const ValueKey('no_compass_dialog')), findsOneWidget);
         await shot(t, lang.code, n('04b_qibla_no_compass'));
+        // With big text the dialog scrolls; the button may sit below the edge.
+        await t.ensureVisible(find.byKey(const ValueKey('no_compass_ok')));
+        await t.pump();
         await t.tap(find.byKey(const ValueKey('no_compass_ok')));
         await settle(t);
         check('qibla');
