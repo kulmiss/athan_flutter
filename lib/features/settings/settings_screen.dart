@@ -1584,11 +1584,15 @@ class _Stepper extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.waqt;
+    // Screen readers name the buttons "Fajr −1 minute" / "Fajr +1 minute"
+    // (built from texts that are already translated).
+    final oneMinute = tr('common_minutes', {'n': 1});
     return Padding(
       padding: const EdgeInsetsDirectional.fromSTEB(16, 2, 8, 2),
       child: Row(children: [
         Expanded(child: Text(label)),
         IconButton(
+          tooltip: '$label −$oneMinute',
           onPressed: value > min ? () => onChanged(value - 1) : null,
           icon: const Icon(Icons.remove_circle_outline_rounded),
         ),
@@ -1605,6 +1609,7 @@ class _Stepper extends StatelessWidget {
           ),
         ),
         IconButton(
+          tooltip: '$label +$oneMinute',
           onPressed: value < max ? () => onChanged(value + 1) : null,
           icon: const Icon(Icons.add_circle_outline_rounded),
         ),
