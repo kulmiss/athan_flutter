@@ -109,14 +109,6 @@ day_short_7,Sun,Dil,,Dates (everywhere),screenshots/om/02_home.png,
 dur_h,{h} h,sa'a {h},,"Durations (""1 h 5 min"")",screenshots/om/02_home.png,Keep exactly: {h}
 dur_hm,{h} h {m} min,sa'a {h} daq {m},,"Durations (""1 h 5 min"")",screenshots/om/02_home.png,Keep exactly: {h} {m}
 dur_m,{m} min,daq {m},,"Durations (""1 h 5 min"")",screenshots/om/02_home.png,Keep exactly: {m}
-greet_afternoon,Good afternoon,Galgala gaarii,,"Home, greeting",screenshots/om/02_home.png,
-greet_dawn,Blessed dawn,Barii eebbifamaa,,"Home, greeting",screenshots/om/02_home.png,
-greet_evening,Good evening,Galgala gaarii,,"Home, greeting",screenshots/om/02_home.png,
-greet_night,Peaceful night,Halkan nagaa,,"Home, greeting",screenshots/om/02_home.png,
-hero_at,at {time},sa'aatii {time},,"Home, top",screenshots/om/02_home.png,Keep exactly: {time}
-hero_duha,Duha time,Yeroo Duhaa,,"Home, top",screenshots/om/02_home.png,
-hero_next_tomorrow,{prayer} · tomorrow,{prayer} · boru,,"Home, top",screenshots/om/02_home.png,Keep exactly: {prayer}
-hero_now,now {prayer},amma {prayer},,"Home, top",screenshots/om/02_home.png,Keep exactly: {prayer}
 hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,Keep exactly: {day} {month}
 hijri_full,{day} {month} {year} AH,{day} {month} {year} H,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,Keep exactly: {day} {month} {year}
 hijri_m1,Muharram,Muharram,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,
@@ -132,8 +124,6 @@ hijri_m7,Rajab,Rajab,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_h
 hijri_m8,Sha'ban,Sha'baan,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,
 hijri_m9,Ramadan,Ramadaana,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,
 hijri_year,{year} AH,{year} H,,"Hijri date (Home, Settings, widgets)",screenshots/om/02_home.png,Keep exactly: {year}
-home_athans,Athans,Azaanota,,Home,screenshots/om/02_home.png,
-home_auto_silent,Auto-silent,Callisuu,,Home,screenshots/om/02_home.png,
 home_choose_muezzin,Choose a muezzin,Mu'azzina filadhu,,Home,screenshots/om/02_home.png,
 home_done,Done,Xumurame,,Home,screenshots/om/02_home.png,
 home_fasting_today,Fasting today,Soomana har'aa,,Home,screenshots/om/02_home.png,
@@ -577,15 +567,6 @@ tt_prev,Previous month,Ji'a darbe,,Monthly timetable,screenshots/om/12_timetable
 tt_rise,Rise,Ba'a aduu,,Monthly timetable,screenshots/om/12_timetable.png,
 upd_ready,A new version of Salaad is ready,Gosti Salaad haaraan qophaa’eera,,Several screens,,
 upd_restart,Restart,Irra deebi’ii jalqabi,,Several screens,,
-view_dial,Dial,Sa'aatii,,"Home, prayer list views",screenshots/om/02_home.png,
-view_grid,Grid,Kosoo,,"Home, prayer list views",screenshots/om/02_home.png,
-view_label,{name} view,Mul'ata {name},,"Home, prayer list views",screenshots/om/02_home.png,Keep exactly: {name}
-view_list,List,Tarree,,"Home, prayer list views",screenshots/om/02_home.png,
-view_next_caps,NEXT,ITTI AANU,,"Home, prayer list views",screenshots/om/02_home.png,Shown in capitals.
-view_now_caps,NOW,AMMA,,"Home, prayer list views",screenshots/om/02_home.png,Shown in capitals.
-view_now_started,now · started {t},amma · {t} jalqabe,,"Home, prayer list views",screenshots/om/02_home.png,Keep exactly: {t}
-view_swipe,{name}  ·  swipe for more,{name}  ·  dabalataaf harkisi,,"Home, prayer list views",screenshots/om/02_home.png,Keep exactly: {name}
-view_timeline,Timeline,Sarara yeroo,,"Home, prayer list views",screenshots/om/02_home.png,
 native:n_ch_athan,Athan,Azaana,,Android > App info > Notifications (category names),,
 native:n_ch_athan_desc,Shown while the Athan is playing,Yeroo azaanni dhagahamu mul'ata,,Android > App info > Notifications (category names),,
 native:n_ch_prayer,Prayer time,Yeroo salaataa,,Android > App info > Notifications (category names),,
@@ -647,23 +628,31 @@ native:rw_stop_desc,Stop Quran Radio,Raadiyoo Qur'aanaa dhaabi,,Quran Radio widg
 native:rw_play_desc,Play %1$s,%1$s taphachiisi,,Quran Radio widget,,Keep exactly: %1$s
 native:n_ch_news,Announcements,Odeeffannoo,,Android > App info > Notifications (category names),,
 native:n_ch_news_desc,"Eid, Ramadan and important app updates","Iidaa, Ramadaana fi haaromsa appichaa barbaachisaa",,Android > App info > Notifications (category names),,
-native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,Idilee: salaata har'aa fi lakkoofsa duubaa. Guddisi bal'inaaf.,,Widget picker (long-press the home screen > Widgets),,
+native:w2_in,in %1$s,%1$s booda,,Several screens,,Keep exactly: %1$s
+native:w2_next_prayer,Next prayer,Salaata itti aanu,,Several screens,,
+native:w2_set_location,Open Salaad to set your location,Bakka kee murteessuuf Salaad bani,,Several screens,,
+native:w2_a11y,"%1$s at %2$s, in %3$s","%1$s sa'aatii %2$s, %3$s booda",,Several screens,,Keep exactly: %1$s %2$s %3$s
+native:w2s_title,Widget settings,Qindaa'ina widget-ii,,Several screens,,
+native:w2s_theme,Theme,Bifa,,Several screens,,
+native:w2s_you,Material You (wallpaper colours),Material You (halluu suuraa duubaa),,Several screens,,
+native:w2s_opacity,Background,Duuba,,Several screens,,
+native:widget_prayers_desc,Today: the next prayer and all prayer times. Resize it to see more.,Har'a: salaata itti aanu fi yeroo salaataa hunda. Dabalata ilaaluuf guddisi.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,Mihraaba: salaata itti aanu qaanssa warqee keessatti. Guyyaa guutuuf guddisi.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,Mozaayikii: salaata akka urjii zellige. Bal'inaaf guddisi.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,Lakkoofsa duubaa: yeroo salaata itti aanutti hafe. Yeroo fi maqaa Arabaa arguuf guddisi.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,Fanuusii: fanuusii ambarii miidhagaa salaata itti aanu fi yeroo har'aa wajjin.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,"Samii: samii halkanii urjii qabu, baatii ifu fi lakkoofsa duubaa.",,Widget picker (long-press the home screen > Widgets),,
-native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",Sarara: barreeffama salphaa fi ifaa suuraa duubaa irra jiru.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,Kaapsulii: boca callisaa salaata itti aanu fi lakkoofsa duubaa wajjin.,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,"Countdown: time left to the next prayer, with a progress bar when larger.","Lakkoofsa duubaa: yeroo salaata itti aanutti hafe, yeroo guddatu sarara adeemsaa wajjin.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Glass: prayer times right on your wallpaper, no background.","Daawwitii: yeroo salaataa kallattiin suuraa duubaa irratti, duuba malee.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Minimal: just the next prayer and its time.,Salphaa: salaata itti aanu fi yeroo ishee qofa.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.","Tile: lakkoofsa duubaa salaata itti aanuuf. 1x1, 2x2, ykn yeroo hunda arguuf bal'isi. Halluu isaa Qindaa'ina, Bifa keessatti filadhu.",,Widget picker (long-press the home screen > Widgets),,
-native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",Orbit: sa'aatii guyyaa sa'a 24 geengoo. Salaanni tuqaalee dha; salaanni yeroo dhihaatu qaanssi guutama.,,Widget picker (long-press the home screen > Widgets),,
-native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,Shamsa: urjii golee saddeet lakkoofsa duubaa wajjin. Yeroo har'aa arguuf bal'isi.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,Kaaleendara: fuula guyyaa guyyaa Hijraa har'aa fi salaata itti aanu wajjin. Sagantaa guutuuf dheeressi.,,Widget picker (long-press the home screen > Widgets),,
 native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.","Hilaal: baatii guyyaa Hijraa har'a galgalaa hordofu, lakkoofsa duubaa samii halkanii keessatti. Guyyaa Hijraatiif bal'isi.",,Widget picker (long-press the home screen > Widgets),,
 native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.","Horizon: qubbaa samii karaa aduu wajjin. Aduun guyyaa irra deemti, ji'i halkan.",,Widget picker (long-press the home screen > Widgets),,
-native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.","Bocaa kanniisaa: golee jaha. Tokko lakkoofsa duubaa wajjin, yeroo bal'atu salaata jaha, yeroo guddatu boca kanniisaa.",,Widget picker (long-press the home screen > Widgets),,
 native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.","Raadiyoo Qur'aanaa: qara'aa kallattii, 24/7. Fuula duraa irraa taphachiisi, dhaabi, qaarii jijjiiri.",,Widget picker (long-press the home screen > Widgets),,
 native:widget_daily_desc,"A verse and a dua for today, offline","Aayaa fi du'aa har'aa, interneetii malee",,Widget picker (long-press the home screen > Widgets),,
+native:widget_clock_desc,"Clock: the time and the next prayer, with the date when larger.","Sa'aatii: yeroo fi salaata itti aanu, yeroo guddatu guyyaa wajjin.",,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_today,Salaad · Today,Salaad · Har'a,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_countdown,Salaad · Countdown,Salaad · Lakkoofsa duubaa,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_minimal,Salaad · Minimal,Salaad · Salphaa,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_glass,Salaad · Glass,Salaad · Daawwitii,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_clock,Salaad · Clock,Salaad · Sa'aatii,,Widget picker (long-press the home screen > Widgets),,
 native:n_reminder_title#one,%2$s in %1$s minute,%2$s daqiiqaa %1$s booda,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
 native:n_reminder_title#other,%2$s in %1$s minutes,%2$s daqiiqaa %1$s booda,,Notifications,,"Keep exactly: %1$s %2$s Number form ""other""."
 native:n_suhoor_title#one,Suhoor ends in %1$s minute,Suhuurri daqiiqaa %1$s booda dhuma,,Notifications,,"Keep exactly: %1$s Number form ""one""."

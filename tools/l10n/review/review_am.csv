@@ -109,14 +109,6 @@ day_short_7,Sun,እሑ,,Dates (everywhere),screenshots/am/02_home.png,
 dur_h,{h} h,{h} ሰዓት,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {h}
 dur_hm,{h} h {m} min,{h} ሰዓት {m} ደቂ,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {h} {m}
 dur_m,{m} min,{m} ደቂ,,"Durations (""1 h 5 min"")",screenshots/am/02_home.png,Keep exactly: {m}
-greet_afternoon,Good afternoon,እንደምን ዋሉ,,"Home, greeting",screenshots/am/02_home.png,
-greet_dawn,Blessed dawn,የተባረከ ንጋት,,"Home, greeting",screenshots/am/02_home.png,
-greet_evening,Good evening,እንደምን አመሹ,,"Home, greeting",screenshots/am/02_home.png,
-greet_night,Peaceful night,ሰላማዊ ሌሊት,,"Home, greeting",screenshots/am/02_home.png,
-hero_at,at {time},{time} ላይ,,"Home, top",screenshots/am/02_home.png,Keep exactly: {time}
-hero_duha,Duha time,የዱሓ ሰዓት,,"Home, top",screenshots/am/02_home.png,
-hero_next_tomorrow,{prayer} · tomorrow,{prayer} · ነገ,,"Home, top",screenshots/am/02_home.png,Keep exactly: {prayer}
-hero_now,now {prayer},አሁን {prayer},,"Home, top",screenshots/am/02_home.png,Keep exactly: {prayer}
 hijri_day_month,{day} {month},{day} {month},,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {day} {month}
 hijri_full,{day} {month} {year} AH,{day} {month} {year} ሂ.,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {day} {month} {year}
 hijri_m1,Muharram,ሙሐረም,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
@@ -132,8 +124,6 @@ hijri_m7,Rajab,ረጀብ,,"Hijri date (Home, Settings, widgets)",screenshots/am/
 hijri_m8,Sha'ban,ሻዕባን,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
 hijri_m9,Ramadan,ረመዳን,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,
 hijri_year,{year} AH,{year} ሂ.,,"Hijri date (Home, Settings, widgets)",screenshots/am/02_home.png,Keep exactly: {year}
-home_athans,Athans,አዛኖች,,Home,screenshots/am/02_home.png,
-home_auto_silent,Auto-silent,ጸጥታ,,Home,screenshots/am/02_home.png,
 home_choose_muezzin,Choose a muezzin,ሙአዚን ይምረጡ,,Home,screenshots/am/02_home.png,
 home_done,Done,አልፏል,,Home,screenshots/am/02_home.png,
 home_fasting_today,Fasting today,የዛሬ ጾም,,Home,screenshots/am/02_home.png,
@@ -577,15 +567,6 @@ tt_prev,Previous month,ያለፈው ወር,,Monthly timetable,screenshots/am/12_
 tt_rise,Rise,መውጫ,,Monthly timetable,screenshots/am/12_timetable.png,
 upd_ready,A new version of Salaad is ready,አዲስ የSalaad ስሪት ዝግጁ ነው,,Several screens,,
 upd_restart,Restart,እንደገና ያስጀምሩ,,Several screens,,
-view_dial,Dial,ሰዓት,,"Home, prayer list views",screenshots/am/02_home.png,
-view_grid,Grid,ፍርግርግ,,"Home, prayer list views",screenshots/am/02_home.png,
-view_label,{name} view,የ{name} ዕይታ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {name}
-view_list,List,ዝርዝር,,"Home, prayer list views",screenshots/am/02_home.png,
-view_next_caps,NEXT,ቀጣይ,,"Home, prayer list views",screenshots/am/02_home.png,Shown in capitals.
-view_now_caps,NOW,አሁን,,"Home, prayer list views",screenshots/am/02_home.png,Shown in capitals.
-view_now_started,now · started {t},አሁን · {t} ጀመረ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {t}
-view_swipe,{name}  ·  swipe for more,{name}  ·  ለተጨማሪ ያንሸራትቱ,,"Home, prayer list views",screenshots/am/02_home.png,Keep exactly: {name}
-view_timeline,Timeline,የጊዜ መስመር,,"Home, prayer list views",screenshots/am/02_home.png,
 native:n_ch_athan,Athan,አዛን,,Android > App info > Notifications (category names),,
 native:n_ch_athan_desc,Shown while the Athan is playing,አዛኑ ሲሰማ ይታያል,,Android > App info > Notifications (category names),,
 native:n_ch_prayer,Prayer time,የሶላት ሰዓት,,Android > App info > Notifications (category names),,
@@ -647,23 +628,31 @@ native:rw_stop_desc,Stop Quran Radio,የቁርኣን ሬዲዮን አቁም,,Qur
 native:rw_play_desc,Play %1$s,%1$sን አጫውት,,Quran Radio widget,,Keep exactly: %1$s
 native:n_ch_news,Announcements,ዜና እና ማሳሰቢያዎች,,Android > App info > Notifications (category names),,
 native:n_ch_news_desc,"Eid, Ramadan and important app updates",ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች,,Android > App info > Notifications (category names),,
-native:widget_prayers_desc,Classic: today's prayers with a live countdown. Resize for more detail.,ክላሲክ፦ የዛሬ ሶላቶች ከቀጥታ ቆጠራ ጋር። ለዝርዝር ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
+native:w2_in,in %1$s,በ%1$s ውስጥ,,Several screens,,Keep exactly: %1$s
+native:w2_next_prayer,Next prayer,ቀጣዩ ሶላት,,Several screens,,
+native:w2_set_location,Open Salaad to set your location,ቦታዎን ለማዘጋጀት Salaadን ይክፈቱ,,Several screens,,
+native:w2_a11y,"%1$s at %2$s, in %3$s",%1$s %2$s ላይ፣ በ%3$s ውስጥ,,Several screens,,Keep exactly: %1$s %2$s %3$s
+native:w2s_title,Widget settings,የዊጀት ቅንብሮች,,Several screens,,
+native:w2s_theme,Theme,ገጽታ,,Several screens,,
+native:w2s_you,Material You (wallpaper colours),Material You (የግድግዳ ምስል ቀለሞች),,Several screens,,
+native:w2s_opacity,Background,ዳራ,,Several screens,,
+native:widget_prayers_desc,Today: the next prayer and all prayer times. Resize it to see more.,ዛሬ፦ ቀጣዩ ሶላት እና ሁሉም የሶላት ጊዜያት። ተጨማሪ ለማየት መጠኑን ይቀይሩ።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_mihrab_desc,Mihrab: the next prayer framed in a golden arch. Resize for the full day.,ሚሕራብ፦ ቀጣዩ ሶላት በወርቃማ ቅስት ውስጥ። ለሙሉ ቀን ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_mosaic_desc,Mosaic: prayers as zellige star tiles. Resize for more detail.,ሞዛይክ፦ ሶላቶች እንደ ዘሊጅ ኮከቦች። ለዝርዝር ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_countdown_desc,Countdown: time left to the next prayer. Resize to show its time and Arabic name.,ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ። ሰዓቱን እና የዓረብኛ ስሙን ለማየት ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_lantern_desc,Lantern: an ornate amber fanous frame with the next prayer and the day's times.,ፋኑስ፦ ያጌጠ የአምበር ፋኑስ ከቀጣዩ ሶላት እና የዕለቱ ሰዓቶች ጋር።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_celestial_desc,Celestial: a starry night sky with a glowing crescent and live countdown.,ሰማያዊ፦ ከዋክብት ያሉበት የሌሊት ሰማይ ከሚያበራ ጨረቃ እና ቆጠራ ጋር።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_line_desc,"Line: minimal, transparent text that floats on your wallpaper.",መስመር፦ በግድግዳ ምስልዎ ላይ የሚንሳፈፍ ቀላል ግልጽ ጽሑፍ።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_pill_desc,Pill: a quiet capsule with the next prayer and countdown.,ካፕሱል፦ ቀጣዩ ሶላት እና ቆጠራ ያለው ጸጥ ያለ ቅርጽ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_countdown_desc,"Countdown: time left to the next prayer, with a progress bar when larger.",ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ፣ ሲሰፋ የሂደት አሞሌ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_line_desc,"Glass: prayer times right on your wallpaper, no background.",መስታወት፦ የሶላት ጊዜያት በቀጥታ በግድግዳ ምስልዎ ላይ፣ ያለ ዳራ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_pill_desc,Minimal: just the next prayer and its time.,ቀላል፦ ቀጣዩ ሶላት እና ሰዓቱ ብቻ።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_tile_desc,"Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_orbit_desc,"Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",ምህዋር፦ ክብ የ24 ሰዓት መደወያ። ሶላቶች በቀለበቱ ላይ ነጥቦች ናቸው፤ ሶላቱ ሲቀርብ ቅስቱ ይሞላል።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_shamsa_desc,Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.,ሸምሳ፦ ባለ ስምንት ጫፍ ኮከብ ከቆጠራ ጋር። የዕለቱን ሰዓቶች ለማየት ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_calendar_desc,Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.,ቀን መቁጠሪያ፦ የዛሬ የሂጅራ ቀን እና ቀጣይ ሶላት ያለበት ገጽ። ለሙሉ መርሐ ግብር ያርዝሙት።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_hilal_desc,"Hilal: a crescent moon that follows tonight's Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.",ሂላል፦ የዛሬ ማታን የሂጅራ ቀን የምትከተል ጨረቃ ከቆጠራ ጋር። ለሂጅራ ቀን ያስፉት።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_horizon_desc,"Horizon: a sky dome with the sun's path. The sun moves along it through the day, the moon at night.",አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።,,Widget picker (long-press the home screen > Widgets),,
-native:widget_honeycomb_desc,"Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",የማር እንጀራ፦ ባለ ስድስት ጎኖች። አንዱ ከቆጠራ ጋር፣ ሲሰፋ የስድስት ሶላቶች ረድፍ፣ ሲተልቅ የማር እንጀራ።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_radio_desc,"Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",የቁርኣን ሬዲዮ፦ የቀጥታ ቂርኣት፣ 24/7። ከመነሻ ገጹ ያጫውቱ፣ ያቁሙ እና ቃሪእ ይቀይሩ።,,Widget picker (long-press the home screen > Widgets),,
 native:widget_daily_desc,"A verse and a dua for today, offline",የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት,,Widget picker (long-press the home screen > Widgets),,
+native:widget_clock_desc,"Clock: the time and the next prayer, with the date when larger.",ሰዓት፦ ሰዓቱ እና ቀጣዩ ሶላት፣ ሲሰፋ ቀኑ።,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_today,Salaad · Today,Salaad · ዛሬ,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_countdown,Salaad · Countdown,Salaad · ቆጠራ,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_minimal,Salaad · Minimal,Salaad · ቀላል,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_glass,Salaad · Glass,Salaad · መስታወት,,Widget picker (long-press the home screen > Widgets),,
+native:widget_label_clock,Salaad · Clock,Salaad · ሰዓት,,Widget picker (long-press the home screen > Widgets),,
 native:n_reminder_title#one,%2$s in %1$s minute,%2$s በ%1$s ደቂቃ ውስጥ,,Notifications,,"Keep exactly: %1$s %2$s Number form ""one""."
 native:n_reminder_title#other,%2$s in %1$s minutes,%2$s በ%1$s ደቂቃ ውስጥ,,Notifications,,"Keep exactly: %1$s %2$s Number form ""other""."
 native:n_suhoor_title#one,Suhoor ends in %1$s minute,ሱሑር በ%1$s ደቂቃ ውስጥ ያበቃል,,Notifications,,"Keep exactly: %1$s Number form ""one""."

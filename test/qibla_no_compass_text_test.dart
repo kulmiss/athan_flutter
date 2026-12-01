@@ -1,3 +1,4 @@
+// ignore: deprecated_member_use (moved to package:material_ui; see README, Flutter version)
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:salaad/l10n/tr.dart';
