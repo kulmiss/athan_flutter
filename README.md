@@ -394,22 +394,32 @@ MP3Quran.net are under About → Recording credits.
 
 ## Home-screen widgets
 
-**11 widgets.** All are resizable, and each size gets its own layout, not a stretched one.
+**6 widgets in the widget list.** All are resizable, and each size gets its own layout, not a stretched one.
 They always show the app's own times and settings, in the app's language and direction.
 
 | Widget | Shows | Class (kept since v1) |
 | --- | --- | --- |
 | **Today** | Next prayer, time left, the day's prayers | `PrayerWidgetProvider` |
 | **Countdown** | Big time left, a progress bar when larger | `CountdownWidgetProvider` |
-| **Minimal** | One line: next prayer and its time | `PillWidgetProvider` |
-| **Glass** | Today with no card, on the wallpaper | `LineWidgetProvider` |
-| **Clock** *(new)* | The phone's clock and the next prayer | `ClockWidgetProvider` |
-| **Mihrab** | Next prayer in a gold arch; the full day when large | `MihrabWidgetProvider` |
-| **Tile** | Colour tile with the countdown (7 palettes, Settings → Appearance) | `TileWidgetProvider` |
+| **Clock** | The phone's clock and the next prayer | `ClockWidgetProvider` |
 | **Calendar** | Tear-off page: Hijri day, date, next prayer; timetable when tall | `CalendarWidgetProvider` |
-| **Horizon** (Day path) | The sun's path through the day; countdown on the ground under the dome | `HorizonWidgetProvider` |
 | **Ayah & Dua of the Day** | The same verified verse and du'a as the app's home cards | `DailyWidgetProvider` |
 | **Quran Radio** | Play / stop, change reciter | `RadioWidgetProvider` |
+
+**Hidden but kept** (Dec 2026, only the best 6 are listed). Their code stays and they keep
+their own look, so widgets people already placed keep working. Hidden from the widget list on
+Android 9+ (`hide_from_picker`); Android 8 still lists them:
+
+| Widget | Shows | Class |
+| --- | --- | --- |
+| **Minimal** | One line: next prayer and its time | `PillWidgetProvider` |
+| **Glass** | Today with no card, on the wallpaper | `LineWidgetProvider` |
+| **Mihrab** | Next prayer in a gold arch; the full day when large | `MihrabWidgetProvider` |
+| **Tile** | Colour tile with the countdown (7 palettes, Settings → Appearance) | `TileWidgetProvider` |
+| **Horizon** (Day path) | The sun's path through the day; countdown under the dome | `HorizonWidgetProvider` |
+
+To show one again: remove `hide_from_picker` from its `res/xml/widget_*_info.xml` and update
+the list in `test/widget_resources_test.dart`.
 
 **Older designs were merged or removed** (Nov 2026). Their classes stay registered, so widgets
 that people already placed keep working, and they are hidden from the widget list on Android 9+
@@ -754,7 +764,7 @@ test/                          Dart tests (engine vs reference, defaults, Qibla,
 android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, widgets)
 android/app/src/testDesktop/   Widget art tests on a plain JVM (java.awt)
 tools/widget-shots/            Widget screenshots and "no cut text" check (Paparazzi)
-docs/widgets.md                Widget design spec (11 widgets)
+docs/widgets.md                Widget design spec (6 widgets listed)
 .github/workflows/ci.yml       CI: analyze, tests, release build, Kotlin and art tests
 backup/                        Earlier UI designs, kept for reference (not compiled)
 ```

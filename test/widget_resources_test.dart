@@ -222,4 +222,28 @@ void main() {
     }
     expect(bad, isEmpty, reason: bad.join('\n'));
   });
+
+  // The widget list shows only the best 6 (Dec 2026). Every other widget keeps its
+  // code and stays registered, so ones people already placed keep working.
+  test('the widget list shows exactly the 6 chosen widgets', () {
+    const shown = {
+      'widget_prayers_info.xml', // Today
+      'widget_countdown_info.xml', // Countdown
+      'widget_clock_info.xml', // Clock
+      'widget_calendar_info.xml', // Calendar
+      'widget_daily_info.xml', // Ayah & Dua
+      'widget_radio_info.xml', // Quran Radio
+    };
+    final infos = Directory('$res/xml').listSync().whereType<File>().where((f) => f.path.endsWith('_info.xml'));
+    final visible = {
+      for (final f in infos)
+        if (!f.readAsStringSync().contains('hide_from_picker')) f.path.split('/').last,
+    };
+    expect(visible, shown);
+    // Hidden ones are still registered in the manifest.
+    for (final f in infos) {
+      final name = f.path.split('/').last.replaceAll('.xml', '');
+      expect(manifest, contains('@xml/$name'), reason: '$name must stay in the manifest');
+    }
+  });
 }

@@ -1,4 +1,4 @@
-# Salaad widgets: design spec (v2, 11 widgets)
+# Salaad widgets: design spec (v2, 6 widgets listed)
 
 Branch `widgets-12`, PR #1. Approved by the owner on 29 Nov 2026.
 
@@ -26,6 +26,11 @@ so placed widgets never break; they draw the widget in the right-hand column and
 **Hilal removed (30 Nov 2026, owner's request).** `HilalWidgetProvider` and
 `CelestialWidgetProvider` stay in the manifest, hidden from the picker, and draw **Today**,
 so a placed Hilal widget never breaks. Numbers 9–12 above keep their old numbers.
+
+**Only the best 6 listed (1 Dec 2026, owner's request).** The widget list shows Today,
+Countdown, Clock, Calendar, Ayah & Dua and Quran Radio. Minimal, Glass, Tile, Day path (Horizon)
+and Mihrab are hidden with `hide_from_picker` but keep their code and their own look, so placed
+ones keep working. A Flutter test checks the exact list.
 
 ## Sizes
 

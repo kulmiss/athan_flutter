@@ -43,9 +43,10 @@ class WidgetProvidersTest {
         assertEquals(Look.New(W2Kind.MINIMAL), p[PillWidgetProvider::class.java])
         assertEquals(Look.New(W2Kind.GLASS), p[LineWidgetProvider::class.java])
         assertEquals(Look.New(W2Kind.CLOCK), p[ClockWidgetProvider::class.java])
-        // 11 widgets in the picker = 9 prayer designs here + Ayah & Dua + Quran Radio.
-        // Hidden: Mosaic, Honeycomb, Shamsa, Lantern, Celestial, Orbit and Hilal.
-        assertEquals(9, p.size - 7)
+        // 16 prayer-widget classes stay registered so placed widgets keep working. Only 4 are in
+        // the widget list (Today, Countdown, Clock, Calendar); the exact list is checked in
+        // test/widget_resources_test.dart.
+        assertEquals(16, p.size)
     }
 
     /** Widgets mirror for the app language, whatever the phone language is. */

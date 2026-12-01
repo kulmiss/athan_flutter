@@ -2,7 +2,20 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: fix the widget bugs from your phone test (PR #1, branch `widgets-12`)
+## Current task: show only the best 6 widgets (PR #1, branch `widgets-12`)
+
+📍 Now: Step 3 of 3 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: widget list shows 6; the other 5 are hidden but keep their code; test added; all checks pass
+⏭️ Next: CI on the PR, then your look on the phone
+⚠️ Waiting for me: make the repo private again
+⏱️ Time left (estimate): none
+
+- [x] 1. Picked 6: Today, Countdown, Clock, Calendar, Ayah & Dua, Quran Radio
+- [x] 2. Hidden (code kept, placed ones keep working): Minimal, Glass, Mihrab, Tile, Horizon
+- [x] 3. Test checks the exact list (failed before, passes after); README, spec and release notes say 6
+
+## Earlier: fix the widget bugs from your phone test (PR #1, branch `widgets-12`)
 
 📍 Now: Step 6 of 6 — Done
 📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
