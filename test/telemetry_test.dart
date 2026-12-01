@@ -65,6 +65,11 @@ void main() {
       if (!manifest.existsSync()) return markTestSkipped('android/ not in this copy');
       expect(manifest.readAsStringSync(),
           contains('com.google.android.gms.permission.AD_ID" tools:node="remove"'));
+      // Firebase Analytics also merges Android's Privacy Sandbox ad permissions
+      // into the APK (seen in the Dec 2026 bug hunt with aapt2): removed too.
+      for (final p in ['android.permission.ACCESS_ADSERVICES_AD_ID', 'android.permission.ACCESS_ADSERVICES_ATTRIBUTION']) {
+        expect(manifest.readAsStringSync(), contains('$p" tools:node="remove"'), reason: p);
+      }
     });
   });
 }
