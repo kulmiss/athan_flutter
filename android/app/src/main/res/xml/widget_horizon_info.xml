@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Horizon: resize freely from 1x1 up; Android 12+ swaps layouts live while resizing. -->
+<!-- Hidden from the widget list (Dec 2026, only the best 6 are shown); placed widgets keep working. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     android:initialLayout="@layout/widget_horizon_m"
     android:previewLayout="@layout/widget_horizon_m"
@@ -12,4 +13,5 @@
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
     android:description="@string/widget_horizon_desc"
-    android:widgetCategory="home_screen" />
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="hide_from_picker" />

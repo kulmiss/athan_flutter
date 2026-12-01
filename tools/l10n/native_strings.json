@@ -426,6 +426,62 @@
    "so": "Ciidda, Ramadaanka iyo cusbooneysiinta muhiimka ah ee app-ka",
    "om": "Iidaa, Ramadaana fi haaromsa appichaa barbaachisaa",
    "am": "ዒድ፣ ረመዳን እና አስፈላጊ የመተግበሪያ ዝማኔዎች"
+  },
+  "w2_in": {
+   "en": "in %1$s",
+   "ar": "بعد %1$s",
+   "so": "%1$s kadib",
+   "om": "%1$s booda",
+   "am": "በ%1$s ውስጥ"
+  },
+  "w2_next_prayer": {
+   "en": "Next prayer",
+   "ar": "الصلاة القادمة",
+   "so": "Salaadda xigta",
+   "om": "Salaata itti aanu",
+   "am": "ቀጣዩ ሶላት"
+  },
+  "w2_set_location": {
+   "en": "Open Salaad to set your location",
+   "ar": "افتح التطبيق لتحديد موقعك",
+   "so": "Fur Salaad si aad u dejiso goobtaada",
+   "om": "Bakka kee murteessuuf Salaad bani",
+   "am": "ቦታዎን ለማዘጋጀት Salaadን ይክፈቱ"
+  },
+  "w2_a11y": {
+   "en": "%1$s at %2$s, in %3$s",
+   "ar": "%1$s الساعة %2$s، بعد %3$s",
+   "so": "%1$s %2$s, %3$s kadib",
+   "om": "%1$s sa'aatii %2$s, %3$s booda",
+   "am": "%1$s %2$s ላይ፣ በ%3$s ውስጥ"
+  },
+  "w2s_title": {
+   "en": "Widget settings",
+   "ar": "إعدادات الأداة",
+   "so": "Dejinta widget-ka",
+   "om": "Qindaa'ina widget-ii",
+   "am": "የዊጀት ቅንብሮች"
+  },
+  "w2s_theme": {
+   "en": "Theme",
+   "ar": "المظهر",
+   "so": "Muuqaalka",
+   "om": "Bifa",
+   "am": "ገጽታ"
+  },
+  "w2s_you": {
+   "en": "Material You (wallpaper colours)",
+   "ar": "Material You (ألوان الخلفية)",
+   "so": "Material You (midabada sawirka gadaal)",
+   "om": "Material You (halluu suuraa duubaa)",
+   "am": "Material You (የግድግዳ ምስል ቀለሞች)"
+  },
+  "w2s_opacity": {
+   "en": "Background",
+   "ar": "الخلفية",
+   "so": "Asalka",
+   "om": "Duuba",
+   "am": "ዳራ"
   }
  },
  "plurals": {
@@ -484,11 +540,11 @@
  },
  "widget_descriptions": {
   "widget_prayers_desc": {
-   "en": "Classic: today's prayers with a live countdown. Resize for more detail.",
-   "ar": "كلاسيكي: صلوات اليوم مع عدّ تنازلي مباشر. كبّره لتفاصيل أكثر.",
-   "so": "Caadi: salaadaha maanta iyo tirin toos ah. Weyneey wax badan.",
-   "om": "Idilee: salaata har'aa fi lakkoofsa duubaa. Guddisi bal'inaaf.",
-   "am": "ክላሲክ፦ የዛሬ ሶላቶች ከቀጥታ ቆጠራ ጋር። ለዝርዝር ያስፉት።"
+   "en": "Today: the next prayer and all prayer times. Resize it to see more.",
+   "ar": "اليوم: الصلاة القادمة وكل أوقات الصلاة. غيّر حجمه لترى المزيد.",
+   "so": "Maanta: salaadda xigta iyo dhammaan waqtiyada salaadda. Weyneey si aad u aragto wax badan.",
+   "om": "Har'a: salaata itti aanu fi yeroo salaataa hunda. Dabalata ilaaluuf guddisi.",
+   "am": "ዛሬ፦ ቀጣዩ ሶላት እና ሁሉም የሶላት ጊዜያት። ተጨማሪ ለማየት መጠኑን ይቀይሩ።"
   },
   "widget_mihrab_desc": {
    "en": "Mihrab: the next prayer framed in a golden arch. Resize for the full day.",
@@ -497,47 +553,26 @@
    "om": "Mihraaba: salaata itti aanu qaanssa warqee keessatti. Guyyaa guutuuf guddisi.",
    "am": "ሚሕራብ፦ ቀጣዩ ሶላት በወርቃማ ቅስት ውስጥ። ለሙሉ ቀን ያስፉት።"
   },
-  "widget_mosaic_desc": {
-   "en": "Mosaic: prayers as zellige star tiles. Resize for more detail.",
-   "ar": "فسيفساء: الصلوات كنجوم زليج. كبّره لتفاصيل أكثر.",
-   "so": "Moosayk: salaadaha oo ah xiddigo zellige ah. Weyneey wax badan.",
-   "om": "Mozaayikii: salaata akka urjii zellige. Bal'inaaf guddisi.",
-   "am": "ሞዛይክ፦ ሶላቶች እንደ ዘሊጅ ኮከቦች። ለዝርዝር ያስፉት።"
-  },
   "widget_countdown_desc": {
-   "en": "Countdown: time left to the next prayer. Resize to show its time and Arabic name.",
-   "ar": "عدّ تنازلي: الوقت المتبقي للصلاة القادمة. كبّره لعرض وقتها واسمها.",
-   "so": "Tirin: waqtiga ka harsan salaadda xigta. Weyneey si aad u aragto waqtigeeda iyo magaceeda Carabiga.",
-   "om": "Lakkoofsa duubaa: yeroo salaata itti aanutti hafe. Yeroo fi maqaa Arabaa arguuf guddisi.",
-   "am": "ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ። ሰዓቱን እና የዓረብኛ ስሙን ለማየት ያስፉት።"
-  },
-  "widget_lantern_desc": {
-   "en": "Lantern: an ornate amber fanous frame with the next prayer and the day's times.",
-   "ar": "فانوس: إطار فانوس كهرماني مزخرف مع الصلاة القادمة وأوقات اليوم.",
-   "so": "Fanuus: fanuus cambar qurxoon oo leh salaadda xigta iyo waqtiyada maanta.",
-   "om": "Fanuusii: fanuusii ambarii miidhagaa salaata itti aanu fi yeroo har'aa wajjin.",
-   "am": "ፋኑስ፦ ያጌጠ የአምበር ፋኑስ ከቀጣዩ ሶላት እና የዕለቱ ሰዓቶች ጋር።"
-  },
-  "widget_celestial_desc": {
-   "en": "Celestial: a starry night sky with a glowing crescent and live countdown.",
-   "ar": "سماوي: سماء ليلية بالنجوم مع هلال مضيء وعدّ تنازلي.",
-   "so": "Samada: cirka habeenka oo xiddigo leh, bil dhalaalaysa iyo tirin toos ah.",
-   "om": "Samii: samii halkanii urjii qabu, baatii ifu fi lakkoofsa duubaa.",
-   "am": "ሰማያዊ፦ ከዋክብት ያሉበት የሌሊት ሰማይ ከሚያበራ ጨረቃ እና ቆጠራ ጋር።"
+   "en": "Countdown: time left to the next prayer, with a progress bar when larger.",
+   "ar": "العدّ التنازلي: الوقت المتبقي حتى الصلاة القادمة، مع شريط تقدّم عند تكبيره.",
+   "so": "Tirinta: waqtiga ka hadhay salaadda xigta, iyo xarriiq horumar marka la weyneeyo.",
+   "om": "Lakkoofsa duubaa: yeroo salaata itti aanutti hafe, yeroo guddatu sarara adeemsaa wajjin.",
+   "am": "ቆጠራ፦ እስከ ቀጣዩ ሶላት የቀረው ጊዜ፣ ሲሰፋ የሂደት አሞሌ።"
   },
   "widget_line_desc": {
-   "en": "Line: minimal, transparent text that floats on your wallpaper.",
-   "ar": "سطر: نص بسيط وشفاف يطفو على الخلفية.",
-   "so": "Xariiq: qoraal fudud oo hufan oo dul sabbaynaya sawirka gadaasha.",
-   "om": "Sarara: barreeffama salphaa fi ifaa suuraa duubaa irra jiru.",
-   "am": "መስመር፦ በግድግዳ ምስልዎ ላይ የሚንሳፈፍ ቀላል ግልጽ ጽሑፍ።"
+   "en": "Glass: prayer times right on your wallpaper, no background.",
+   "ar": "زجاجي: أوقات الصلاة على خلفية الشاشة مباشرة، بلا إطار.",
+   "so": "Muraayad: waqtiyada salaadda oo si toos ah ugu yaal sawirka shaashadda, asal la'aan.",
+   "om": "Daawwitii: yeroo salaataa kallattiin suuraa duubaa irratti, duuba malee.",
+   "am": "መስታወት፦ የሶላት ጊዜያት በቀጥታ በግድግዳ ምስልዎ ላይ፣ ያለ ዳራ።"
   },
   "widget_pill_desc": {
-   "en": "Pill: a quiet capsule with the next prayer and countdown.",
-   "ar": "كبسولة: شكل هادئ مع الصلاة القادمة والعدّ التنازلي.",
-   "so": "Kaabsool: qaab deggan oo leh salaadda xigta iyo tirinta.",
-   "om": "Kaapsulii: boca callisaa salaata itti aanu fi lakkoofsa duubaa wajjin.",
-   "am": "ካፕሱል፦ ቀጣዩ ሶላት እና ቆጠራ ያለው ጸጥ ያለ ቅርጽ።"
+   "en": "Minimal: just the next prayer and its time.",
+   "ar": "بسيط: الصلاة القادمة ووقتها فقط.",
+   "so": "Fudud: salaadda xigta iyo waqtigeeda oo keliya.",
+   "om": "Salphaa: salaata itti aanu fi yeroo ishee qofa.",
+   "am": "ቀላል፦ ቀጣዩ ሶላት እና ሰዓቱ ብቻ።"
   },
   "widget_tile_desc": {
    "en": "Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.",
@@ -545,20 +580,6 @@
    "so": "Tile: tirinta salaadda xigta. 1x1, 2x2, ama ballaari si aad u aragto dhammaan waqtiyada. Midabkeeda ka dooro Dejinta, Muuqaalka.",
    "om": "Tile: lakkoofsa duubaa salaata itti aanuuf. 1x1, 2x2, ykn yeroo hunda arguuf bal'isi. Halluu isaa Qindaa'ina, Bifa keessatti filadhu.",
    "am": "Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።"
-  },
-  "widget_orbit_desc": {
-   "en": "Orbit: a round 24-hour day dial. Prayers are dots on the ring, the arc fills as the next prayer nears.",
-   "ar": "مدار: قرص يوم دائري لـ 24 ساعة. الصلوات نقاط على الحلقة، والقوس يمتلئ مع اقتراب الصلاة.",
-   "so": "Orbit: saacad wareeg ah oo 24 saac ah. Salaadaha waa dhibco, qaansaduna way buuxsantaa marka salaaddu soo dhowaato.",
-   "om": "Orbit: sa'aatii guyyaa sa'a 24 geengoo. Salaanni tuqaalee dha; salaanni yeroo dhihaatu qaanssi guutama.",
-   "am": "ምህዋር፦ ክብ የ24 ሰዓት መደወያ። ሶላቶች በቀለበቱ ላይ ነጥቦች ናቸው፤ ሶላቱ ሲቀርብ ቅስቱ ይሞላል።"
-  },
-  "widget_shamsa_desc": {
-   "en": "Shamsa: an eight-point star with the countdown. Stretch it to see the day's times.",
-   "ar": "شمسة: نجمة ثمانية مع العدّ التنازلي. اسحبه لرؤية أوقات اليوم.",
-   "so": "Shamsa: xiddig siddeed gees leh oo tirin leh. Ballaari si aad u aragto waqtiyada maanta.",
-   "om": "Shamsa: urjii golee saddeet lakkoofsa duubaa wajjin. Yeroo har'aa arguuf bal'isi.",
-   "am": "ሸምሳ፦ ባለ ስምንት ጫፍ ኮከብ ከቆጠራ ጋር። የዕለቱን ሰዓቶች ለማየት ያስፉት።"
   },
   "widget_calendar_desc": {
    "en": "Calendar: a tear-off page with today's Hijri date and the next prayer. Make it tall for the full timetable.",
@@ -581,13 +602,6 @@
    "om": "Horizon: qubbaa samii karaa aduu wajjin. Aduun guyyaa irra deemti, ji'i halkan.",
    "am": "አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።"
   },
-  "widget_honeycomb_desc": {
-   "en": "Honeycomb: hexagons. One hexagon with the countdown, a row of six prayers when wide, a honeycomb when large.",
-   "ar": "خلية: أشكال سداسية. شكل واحد مع العدّ التنازلي، وصف من ست صلوات عند التوسيع، وخلية كاملة عند التكبير.",
-   "so": "Godka shinnida: lix-geesle. Mid tirin leh, saf lix salaadood marka la ballaariyo, god shinni marka la weyneeyo.",
-   "om": "Bocaa kanniisaa: golee jaha. Tokko lakkoofsa duubaa wajjin, yeroo bal'atu salaata jaha, yeroo guddatu boca kanniisaa.",
-   "am": "የማር እንጀራ፦ ባለ ስድስት ጎኖች። አንዱ ከቆጠራ ጋር፣ ሲሰፋ የስድስት ሶላቶች ረድፍ፣ ሲተልቅ የማር እንጀራ።"
-  },
   "widget_radio_desc": {
    "en": "Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.",
    "ar": "إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.",
@@ -601,6 +615,48 @@
    "so": "Aayad iyo duco maanta, internet la'aan",
    "om": "Aayaa fi du'aa har'aa, interneetii malee",
    "am": "የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት"
+  },
+  "widget_clock_desc": {
+   "en": "Clock: the time and the next prayer, with the date when larger.",
+   "ar": "الساعة: الوقت والصلاة القادمة، مع التاريخ عند تكبيره.",
+   "so": "Saacad: waqtiga iyo salaadda xigta, iyo taariikhda marka la weyneeyo.",
+   "om": "Sa'aatii: yeroo fi salaata itti aanu, yeroo guddatu guyyaa wajjin.",
+   "am": "ሰዓት፦ ሰዓቱ እና ቀጣዩ ሶላት፣ ሲሰፋ ቀኑ።"
+  },
+  "widget_label_today": {
+   "en": "Salaad · Today",
+   "ar": "Salaad · اليوم",
+   "so": "Salaad · Maanta",
+   "om": "Salaad · Har'a",
+   "am": "Salaad · ዛሬ"
+  },
+  "widget_label_countdown": {
+   "en": "Salaad · Countdown",
+   "ar": "Salaad · العدّ التنازلي",
+   "so": "Salaad · Tirinta",
+   "om": "Salaad · Lakkoofsa duubaa",
+   "am": "Salaad · ቆጠራ"
+  },
+  "widget_label_minimal": {
+   "en": "Salaad · Minimal",
+   "ar": "Salaad · بسيط",
+   "so": "Salaad · Fudud",
+   "om": "Salaad · Salphaa",
+   "am": "Salaad · ቀላል"
+  },
+  "widget_label_glass": {
+   "en": "Salaad · Glass",
+   "ar": "Salaad · زجاجي",
+   "so": "Salaad · Muraayad",
+   "om": "Salaad · Daawwitii",
+   "am": "Salaad · መስታወት"
+  },
+  "widget_label_clock": {
+   "en": "Salaad · Clock",
+   "ar": "Salaad · الساعة",
+   "so": "Salaad · Saacad",
+   "om": "Salaad · Sa'aatii",
+   "am": "Salaad · ሰዓት"
   }
  }
 }

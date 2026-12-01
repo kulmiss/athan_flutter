@@ -53,6 +53,7 @@
         android:networkSecurityConfig="@xml/network_security_config"
         android:usesCleartextTraffic="false"
         android:enableOnBackInvokedCallback="true"
+        android:supportsRtl="true"
         tools:targetApi="33">
 
         <activity
@@ -86,7 +87,7 @@
             android:name=".alarm.AlarmReceiver"
             android:exported="false" />
 
-        <!-- Boot / update / clock / timezone: re-arm alarms and refresh widgets. -->
+        <!-- Boot / update / clock / timezone: re-arm alarms and refresh widgets. Phone language: redraw widgets. -->
         <receiver
             android:name=".alarm.SystemEventReceiver"
             android:exported="true"
@@ -99,6 +100,7 @@
                 <action android:name="android.intent.action.TIMEZONE_CHANGED" />
                 <action android:name="android.intent.action.TIME_SET" />
                 <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
             </intent-filter>
         </receiver>
 
@@ -125,10 +127,22 @@
             android:foregroundServiceType="mediaPlayback" />
 
         <!-- Home-screen widgets -->
+        <!-- Widget settings: opened when a widget is placed or reconfigured. -->
+        <activity
+            android:name=".widget.WidgetSettingsActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/WidgetSettings">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
         <receiver
             android:name=".widget.PrayerWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Classic">
+            android:label="@string/widget_label_today">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -164,7 +178,7 @@
         <receiver
             android:name=".widget.CountdownWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Countdown">
+            android:label="@string/widget_label_countdown">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -200,7 +214,7 @@
         <receiver
             android:name=".widget.LineWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Line">
+            android:label="@string/widget_label_glass">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
@@ -210,9 +224,21 @@
         </receiver>
 
         <receiver
+            android:name=".widget.ClockWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_clock">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_clock_info" />
+        </receiver>
+
+        <receiver
             android:name=".widget.PillWidgetProvider"
             android:exported="true"
-            android:label="Salaad · Pill">
+            android:label="@string/widget_label_minimal">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>

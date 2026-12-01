@@ -8,38 +8,12 @@
     <color name="widget_text">#0F172A</color>
     <color name="widget_muted">#64748B</color>
     <color name="widget_accent">#A87A1F</color>
-    <color name="widget_accent_soft">#26C9A227</color>
     <color name="widget_stroke">#1A0F172A</color>
     <!-- Mihrab widget (same in light and dark: it is its own night scene) -->
     <color name="mihrab_text">#FFF3F0E6</color>
     <color name="mihrab_muted">#B3D7E3DE</color>
     <color name="mihrab_gold">#FFE6BA5E</color>
     <color name="mihrab_emerald">#FF7FE3C8</color>
-    <!-- Mosaic widget -->
-    <color name="mosaic_text">#FFF1EEF9</color>
-    <color name="mosaic_muted">#B3C9C3E6</color>
-    <color name="mosaic_gold">#FFE3B75C</color>
-    <color name="mosaic_emerald">#FF5FD6B4</color>
-    <!-- Lantern -->
-    <color name="lantern_text">#FFFFF4E3</color>
-    <color name="lantern_muted">#B3F2D3B0</color>
-    <color name="lantern_gold">#FFFFC872</color>
-    <color name="lantern_ember">#FFFFA766</color>
-    <!-- Celestial -->
-    <color name="celestial_text">#FFF2F4FF</color>
-    <color name="celestial_muted">#B3C9D3FF</color>
-    <color name="celestial_gold">#FFF3D27A</color>
-    <!-- Line (on wallpaper) -->
-    <color name="line_text">#FFFFFFFF</color>
-    <color name="line_muted">#D9FFFFFF</color>
-    <color name="line_accent">#FFFFE3A3</color>
-    <!-- Pill (follows light/dark) -->
-    <color name="pill_surface">#F2FFFFFF</color>
-    <color name="pill_stroke">#140F172A</color>
-    <color name="pill_text">#FF0F172A</color>
-    <color name="pill_muted">#FF64748B</color>
-    <color name="pill_accent">#FF138A6E</color>
-    <color name="pill_accent_soft">#1F138A6E</color>
     <!-- Tile widget palettes -->
     <color name="tile_midnight_title">#FFE6EAF7</color>
     <color name="tile_midnight_digits">#FFFFD36E</color>
@@ -62,26 +36,6 @@
     <color name="tile_sunset_title">#FFFFEDE6</color>
     <color name="tile_sunset_digits">#FFFFB38A</color>
     <color name="tile_sunset_sub">#B3FFEDE6</color>
-    <!-- Orbit widget (24-hour day dial) -->
-    <color name="orbit_disc">#FFFDFBF5</color>
-    <color name="orbit_track">#1A0F172A</color>
-    <color name="orbit_text">#FF0F172A</color>
-    <color name="orbit_muted">#FF64748B</color>
-    <color name="orbit_accent">#FF138A6E</color>
-    <color name="orbit_accent_soft">#33138A6E</color>
-    <color name="orbit_gold">#FFC8963E</color>
-    <!-- Shamsa widget (eight-point star) -->
-    <color name="shamsa_fill">#FF0E6B55</color>
-    <color name="shamsa_fill_inner">#FF0B5A48</color>
-    <color name="shamsa_rim">#FFE9C46A</color>
-    <color name="shamsa_text">#FFFDF8EC</color>
-    <color name="shamsa_muted">#CCE8EFE9</color>
-    <color name="shamsa_panel">#F7FFFFFF</color>
-    <color name="shamsa_panel_stroke">#1A0F172A</color>
-    <color name="shamsa_ptext">#FF0F172A</color>
-    <color name="shamsa_pmuted">#FF64748B</color>
-    <color name="shamsa_accent">#FFB07A1E</color>
-    <color name="shamsa_row_active">#22B07A1E</color>
     <!-- Calendar widget (tear-off page) -->
     <color name="cal_page">#FFFFFDF8</color>
     <color name="cal_page_stroke">#1A0F172A</color>
@@ -92,24 +46,11 @@
     <color name="cal_muted">#FF64748B</color>
     <color name="cal_accent">#FF0E6B55</color>
     <color name="cal_row_active">#1F0E6B55</color>
-    <!-- Hilal (crescent) widget -->
-    <color name="hilal_night">#FF101B33</color>
-    <color name="hilal_text">#FFFDF6E3</color>
-    <color name="hilal_muted">#CCE3E8F2</color>
-    <color name="hilal_gold">#FFF2C96B</color>
     <!-- Horizon (sun path) widget -->
     <color name="horizon_ground">#FF0B5A48</color>
     <color name="horizon_text">#FFFFFFFF</color>
     <color name="horizon_muted">#CCE6F2EE</color>
     <color name="horizon_gold">#FFF6C34F</color>
-    <!-- Honeycomb (hexagons) widget -->
-    <color name="hex_fill">#FF0E6B55</color>
-    <color name="hex_fill_soft">#E60E6B55</color>
-    <color name="hex_rim">#FFE9C46A</color>
-    <color name="hex_active">#FFF2C96B</color>
-    <color name="hex_text">#FFFDF8EC</color>
-    <color name="hex_muted">#CCE8EFE9</color>
-    <color name="hex_on_gold">#FF0B2A22</color>
     <!-- Quran Radio widget -->
     <color name="radio_bg_top">#FF0F5C4B</color>
     <color name="radio_bg_bottom">#FF0A2F2A</color>

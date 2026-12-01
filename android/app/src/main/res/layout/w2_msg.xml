@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A short message on up to four lines (e.g. "Open Salaad to set your location"). -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w2_msg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:autoSizeMaxTextSize="18sp"
+    android:autoSizeMinTextSize="7sp"
+    android:autoSizeStepGranularity="0.5sp"
+    android:autoSizeTextType="uniform"
+    android:gravity="center"
+    android:maxLines="4" />

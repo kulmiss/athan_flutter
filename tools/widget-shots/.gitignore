@@ -1,0 +1,6 @@
+local.properties
+build/
+.gradle/
+src/test/snapshots/
+build-*.log
+.kotlin/

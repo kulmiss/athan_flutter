@@ -95,6 +95,12 @@ class AlarmReceiver : BroadcastReceiver() {
 class SystemEventReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, intent: Intent) {
         if (intent.action !in ACTIONS) return
+        // Phone language changed: the launcher re-inflates widgets; redraw them
+        // at once in the app's language and direction. Nothing else to re-arm.
+        if (intent.action == Intent.ACTION_LOCALE_CHANGED) {
+            WidgetUpdater.updateAll(ctx)
+            return
+        }
         SilentController.restoreIfExpired(ctx)
         if (intent.action == Intent.ACTION_TIMEZONE_CHANGED) TravelMonitor.check(ctx, force = true)
         AlarmScheduler.rescheduleAll(ctx)
@@ -111,6 +117,7 @@ class SystemEventReceiver : BroadcastReceiver() {
             Intent.ACTION_TIMEZONE_CHANGED,
             Intent.ACTION_TIME_CHANGED, // "android.intent.action.TIME_SET"
             "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED",
+            Intent.ACTION_LOCALE_CHANGED, // allowed for manifest receivers on Android 8+
         )
     }
 }

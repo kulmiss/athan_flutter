@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Hidden from the widget list (Dec 2026, only the best 6 are shown); placed widgets keep working. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/widget_pill_s"
-    android:previewLayout="@layout/widget_pill_s"
+    android:configure="com.kulmis.salaad.widget.WidgetSettingsActivity"
+    android:initialLayout="@layout/w2_root"
+    android:previewImage="@drawable/w2_preview_minimal"
     android:minWidth="180dp"
     android:minHeight="40dp"
-    android:minResizeWidth="110dp"
-    android:minResizeHeight="30dp"
+    android:minResizeWidth="40dp"
+    android:minResizeHeight="40dp"
+    android:maxResizeHeight="180dp"
     android:targetCellWidth="3"
     android:targetCellHeight="1"
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
     android:description="@string/widget_pill_desc"
-    android:widgetCategory="home_screen" />
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable|configuration_optional|hide_from_picker" />

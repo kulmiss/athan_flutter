@@ -394,39 +394,108 @@ MP3Quran.net are under About → Recording credits.
 
 ## Home-screen widgets
 
-Fifteen prayer widget designs, a Quran Radio widget and a Daily Ayah/Dua widget. Every widget is resizable and
-switches layout by size (live on Android 12+, by reported size on older versions). Text
-auto-sizes to fit.
+**7 widgets in the widget list.** All are resizable, and each size gets its own layout, not a stretched one.
+They always show the app's own times and settings, in the app's language and direction.
 
-**Drawn art (Hilal, Horizon)** lives in `widget/art/`: the shapes go through a tiny `Gfx`
-surface, drawn with Android's Canvas on the phone (`AndroidGfx`) and with java.awt in unit
-tests (`AwtGfx`), so `WidgetArtTest` checks the moon phases and the sun's path and writes PNG
-previews to `android/app/build/widget-previews/`. Each picture is one 360 px bitmap per
-update, shared by every size.
+| Widget | Shows | Class (kept since v1) |
+| --- | --- | --- |
+| **Today** | Next prayer, time left, the day's prayers | `PrayerWidgetProvider` |
+| **Countdown** | Big time left, a progress bar when larger | `CountdownWidgetProvider` |
+| **Clock** | The phone's clock and the next prayer | `ClockWidgetProvider` |
+| **Calendar** | Tear-off page: Hijri day, date, next prayer; timetable when tall | `CalendarWidgetProvider` |
+| **Tile** | Countdown on a flat colour tile; the day's prayers when wide; a round badge when large (7 palettes, Settings → Appearance) | `TileWidgetProvider` |
+| **Ayah & Dua of the Day** | The same verified verse and du'a as the app's home cards | `DailyWidgetProvider` |
+| **Quran Radio** | Play / stop, change reciter | `RadioWidgetProvider` |
 
-**Widget tests:** `test/widget_resources_test.dart` reads every `Spec` in `Widgets.kt` and
-checks each layout has every view its flags write to (a missing one shows "Can't load
-widget"), that every widget is registered in the manifest, and that all referenced
-resources exist.
+**Hidden but kept** (Dec 2026, only the chosen 7 are listed). Their code stays and they keep
+their own look, so widgets people already placed keep working. Hidden from the widget list on
+Android 9+ (`hide_from_picker`); Android 8 still lists them:
 
-| Design | Style |
-| --- | --- |
-| Classic, Mihrab, Mosaic | Full day of prayers, Islamic geometry |
-| Countdown | "To Asr" with a large countdown |
-| Lantern, Celestial | Heavily decorated |
-| Line, Pill | Minimal |
-| **Orbit** | A true circle at any size (the face is one bitmap drawn by `OrbitDial`, shown fitCenter). A **24-hour ring**: midnight at the top, noon at the bottom; each prayer is a dot (Sunrise small and gold), the next prayer's dot is larger with a halo, a marker shows **now**, and an emerald arc fills from the last prayer to now, with a soft arc on to the next. Inside: **1×1** next prayer + "01:24" → **2×2** + "at 3:37" → **3×3+** adds the city and the Hijri date. Redrawn each minute. |
-| **Shamsa** | An **eight-point Islamic star** (gold rim, deep emerald face, fine inner star line), always in proportion. **1×1 / 2×2**: the star with the next prayer and countdown → **wide**: star on the left, the day's six times on the right (current highlighted) → **tall**: star on top, times below. |
-| **Ayah & Dua of the Day** | The same Ayah and Dua as the app's home cards on the same day (`daily_verses.json`, same selection formula, checked by `daily_widget_parity_test.dart` and `DailyWidgetTest.kt`). Headings, meaning and reference follow the app language ("Al-Baqara 2:45", "سورة البقرة ٢:٤٥"); in Arabic only the Qur'an text is shown, as in the app. Text is used exactly as bundled. `widget/Widgets.kt` → `DailyContent`. |
-| **Quran Radio** *(new)* | Live recitation from the home screen: a deep-emerald card with a gold **play / stop** button. **1×1**: the button and the reciter → **2×1**: + live status ("Live", "Connecting…" with a spinner ring, "Paused for the Athan") → **4×1 and wider**: + the Arabic name and riwayah, a red **live dot**, and **◀ ▶** to change reciter. The buttons start or stop the radio directly (no need to open the app); the widget updates the moment the radio starts, stops or changes station, from anywhere (app, notification or widget). It remembers the last reciter played. `widget/RadioWidget.kt`, stations in `alarm/RadioStations.kt` (kept identical to the app's list by `radio_stations_parity_test.dart`). |
-| **Hilal** *(new)* | A **crescent moon** whose shape follows tonight's Hijri day: thin at the start of the month, fuller toward the middle, lit on the right while waxing and on the left while waning, with two small stars in the night sky. The text sits in the dark part of the moon (its padding follows the phase). **1×1**: next prayer + "01:24" → **2×2**: + "at 3:37" → **wide**: the moon beside the Hijri date (big gold day number), the next prayer and its time on a night panel. |
-| **Horizon** *(new)* | A **sky dome** (half circle) on a green ground base, like a mosque dome. The sun moves along its path from sunrise (left) to sunset (right); at night a small moon crosses a night sky. Marks on the path: Sunrise, Dhuhr, Asr, Maghrib, with Fajr and Isha on the horizon; the next prayer's mark is gold. **1×1**: dome + countdown → **2×2**: + next prayer and time → **wide**: dome on the left, the next prayer and today's sunrise / sunset on the right. |
-| **Honeycomb** *(new)* | **Hexagons** (vector, always true hexagons): **1×1** one hexagon with the countdown → **2×2** a large hexagon with the next prayer, countdown and time → **wide** the next prayer above a row of six prayer hexagons, the current one gold → **large** a big hexagon above a honeycomb of the six prayers (second row offset by half a cell). |
-| **Calendar** | A **tear-off page** with two binder rings and an emerald month band. **1×1**: the big Hijri day number → **2×2**: + Hijri month and year, weekday and Gregorian date, and the next prayer with its countdown → **wide**: the page beside a large next-prayer panel → **tall**: + the full timetable. Follows the Hijri correction setting. |
-| Tile | Transforms as you resize it: **1×1** "To Maghrib" + countdown → **2×2** adds the time and a date line ("11 Nov · 2 Jumada al-Akhirah") → **wide** adds the day's six times (current one highlighted) → **large** (about 4×3) becomes a scalloped badge with the city on top and the Gregorian and Hijri dates below. 7 colour palettes, or **auto colour** per prayer (Settings → Appearance & widgets). |
+| Widget | Shows | Class |
+| --- | --- | --- |
+| **Minimal** | One line: next prayer and its time | `PillWidgetProvider` |
+| **Glass** | Today with no card, on the wallpaper | `LineWidgetProvider` |
+| **Mihrab** | Next prayer in a gold arch; the full day when large | `MihrabWidgetProvider` |
+| **Horizon** (Day path) | The sun's path through the day; countdown under the dome | `HorizonWidgetProvider` |
 
-Widgets update once a minute using a non-waking alarm, so they never wake the phone and
-never lag on budget devices.
+To show one again: remove `hide_from_picker` from its `res/xml/widget_*_info.xml` and update
+the list in `test/widget_resources_test.dart`.
+
+**Tile** (back in the list, 1 Dec 2026): flat colours with no gradients, the same rim and face
+colours as the palette swatches in Settings (a test checks they match). The highlighted row is
+the prayer the countdown points to ("To Maghrib" → Maghrib). On the large badge, the city and
+date pills use the palette colours too.
+
+**Older designs were merged or removed** (Nov 2026). Their classes stay registered, so widgets
+that people already placed keep working, and they are hidden from the widget list on Android 9+
+(`hide_from_picker`): Mosaic and Honeycomb draw **Today**, Shamsa draws **Countdown**, Lantern
+draws **Mihrab**, Orbit draws **Horizon**. The **Hilal** design was removed: placed Hilal and
+Celestial widgets now show **Today**.
+
+### Sizes
+
+From 1×1 to 4×4 and 5×2. Small: the most important thing only. Medium: + time left, + Hijri
+date. Large: place, dates and the full day. With larger phone text the widget uses a simpler
+layout instead of cutting text. Android 12+ gets every layout at once (size map); Android 8–11
+gets the layout for the size the launcher reports.
+
+### Settings (Today, Countdown, Minimal, Glass, Clock)
+
+A small screen when the widget is placed (optional on Android 12+) and from **Reconfigure**
+later, with a live preview:
+
+- **Theme**: follow the phone, light, dark, or Material You (wallpaper colours, Android 12+).
+- **Background**: 0–100 % (Glass starts at 0 %).
+- **Hijri date** and **Sunrise**: on or off.
+
+12/24-hour follows the app. The four art widgets (Mihrab, Tile, Calendar, Horizon) keep
+their own look: they are illustrated scenes, so light/dark does not apply to them.
+
+### Always correct
+
+- Times come from the app's own engine and settings (`AlarmScheduler.upcoming`).
+- Updated at each prayer (exact alarm), at 00:01 (new day and Hijri date), after any settings or
+  language change, after reboot, app update, time or time-zone change, and when the phone's
+  language changes.
+- The countdown moves once a minute with a **non-waking** alarm (no battery drain). The next
+  prayer's clock time is always shown too, so a delayed update never shows a wrong prayer.
+- After Isha the widget shows tomorrow's Fajr ("· tmrw") with tomorrow's time.
+- No city yet: "Open Salaad to set your location".
+- **Updates replace, never add.** A launcher applies each update on top of the widget already on
+  the screen. `W2.build` empties every container before adding to it; before this fix each
+  minute added another copy of the content (seen on a Samsung A16). `W2ReapplyTest` (in
+  `tools/widget-shots`, run by CI) updates every layout 3 times and checks nothing piles up.
+
+### Language and right-to-left
+
+Every word comes from the app's language (`L10n`), not the phone's. Arabic mirrors because the
+manifest has `android:supportsRtl="true"` (added Nov 2026; without it Android ignores layout
+direction) and each widget sets its direction from the app language. Times use Western digits
+unless the user chose Arabic-Indic. **Known limit:** the Clock widget uses the phone's own
+clock (always exact, even when the app sleeps), so its digits follow the phone's language.
+
+### Code
+
+- `widget/v2/W2.kt`: renderer for the five new-look widgets, built from small blocks (header,
+  hero, line, cells, rows, clock, progress bar) in `res/layout/w2_*.xml`.
+- `widget/Widgets.kt`: providers, `PRAYER_PROVIDERS` (one list for rendering and the minute
+  tick), the art designs, and Ayah & Dua.
+- `widget/W2Glue.kt`: per-widget options and themes. `widget/WidgetSettingsActivity.kt`: settings.
+- `widget/NextPrayer.kt`: which prayer is current and next (pure, tested).
+- `widget/art/`: the Horizon drawing (`Gfx`, Canvas on the phone, java.awt in tests).
+
+### Tests
+
+- `tools/widget-shots` (Paparazzi, the real Android layout engine, no phone needed): renders
+  every new-look widget at 10 sizes plus the "no location" state and the settings screen, and
+  **fails if any text is cut**. Run for 5 languages × font size 1.0, 1.3 and 2.0. Also makes the
+  widget-list preview images (`previews.py`).
+- Kotlin: layout choice per size and font size (`W2SizeTest`), options and themes
+  (`W2OptionsTest`), providers and merges (`WidgetProvidersTest`), next prayer across midnight and
+  time zones and countdown digits (`NextPrayerTest`), Horizon art (`WidgetArtTest`, plain JVM).
+- Flutter: `widget_resources_test.dart` checks every layout has the views the code writes to,
+  every widget is registered, resources exist, RTL is on, and settings are wired.
+- On a real phone: the checklist in the Salaad project (`claude/widgets-phone-test.md`).
 
 ---
 
@@ -681,8 +750,9 @@ android/app/src/main/kotlin/com/kulmis/salaad/
   alarm/KeepAliveService.kt    Keep Athan running
   alarm/Notifier.kt            Notification channels and notifications
   alarm/SilentController.kt    Auto-silent and travel mode
-  widget/Widgets.kt            All home-screen widgets
-  widget/OrbitDial.kt          Draws the Orbit widget's 24-hour dial (unit-tested geometry)
+  widget/Widgets.kt            Widget providers, art designs, Ayah & Dua
+  widget/v2/W2.kt              New-look widgets (Today, Countdown, Minimal, Glass, Clock)
+  widget/WidgetSettingsActivity.kt  Widget settings (theme, background, Hijri, sunrise)
   sensors/HeadingStreamHandler.kt  Tilt-proof compass heading
 
 tools/make_short_athans.py     Builds the short (takbeer) Athans
@@ -696,7 +766,11 @@ docs/privacy/, docs/terms/     The same pages as static HTML (for hosts without 
 lib/core/website.dart          The website address; "Read online" opens /<language>/privacy/ and /terms/
 QUESTIONS.md                   Decisions taken during the final Play check
 test/                          Dart tests (engine vs reference, defaults, Qibla, widget layouts, Play rules, guards)
-android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, Orbit dial)
+android/app/src/test/          Kotlin tests (native engine vs reference, alarm rules, widgets)
+android/app/src/testDesktop/   Widget art tests on a plain JVM (java.awt)
+tools/widget-shots/            Widget screenshots and "no cut text" check (Paparazzi)
+docs/widgets.md                Widget design spec (7 widgets listed)
+.github/workflows/ci.yml       CI: analyze, tests, release build, Kotlin and art tests
 backup/                        Earlier UI designs, kept for reference (not compiled)
 ```
 

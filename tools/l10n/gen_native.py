@@ -40,6 +40,10 @@ def main():
         ref = d['daily_surah_ref'].replace('{surah}', '%1$s').replace('{ref}', '%2$s')
         assert '%1$s' in ref and '%2$s' in ref, lang
         out.append(f'    <string name="w_daily_ref">{esc(ref)}</string>')
+        # Widget settings screen: the app's own words for the same choices.
+        for k, src in [('w2s_done', 'common_done'), ('w2s_system', 'set_theme_system'), ('w2s_light', 'set_theme_light'),
+                       ('w2s_dark', 'set_theme_dark'), ('w2s_hijri', 'set_hijri'), ('w2s_sunrise', 'prayer_sunrise')]:
+            out.append(f'    <string name="{k}">{esc(d[src])}</string>')
         for k, v in table['plurals'].items():
             out.append(f'    <plurals name="{k}">')
             out += [f'        <item quantity="{q}">{esc(t)}</item>' for q, t in v[lang].items()]

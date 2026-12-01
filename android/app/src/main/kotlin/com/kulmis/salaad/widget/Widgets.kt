@@ -8,7 +8,6 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
-import android.graphics.Color
 import android.util.SizeF
 import android.view.View
 import android.widget.RemoteViews
@@ -20,67 +19,86 @@ import com.kulmis.salaad.engine.Hijri
 import com.kulmis.salaad.engine.PrayerEngine
 import com.kulmis.salaad.engine.Store
 import com.kulmis.salaad.engine.WaqtConfig
+import com.kulmis.salaad.widget.v2.W2
+import com.kulmis.salaad.widget.v2.W2Kind
+import com.kulmis.salaad.widget.v2.W2Model
+import com.kulmis.salaad.widget.v2.W2Variant
 import org.json.JSONObject
 import java.util.Calendar
 import java.util.TimeZone
 
 // ----------------------------------------------------------------- providers
 
-/** Base: renders on update AND on resize, so every size gets its own layout. */
-abstract class ResponsivePrayerWidget(private val design: WidgetUpdater.Design) : AppWidgetProvider() {
+/**
+ * Base for every prayer widget: renders on update AND on resize, so every
+ * size gets its own layout. What it draws comes from [WidgetUpdater.PRAYER_PROVIDERS].
+ */
+abstract class SalaadWidget : AppWidgetProvider() {
     override fun onUpdate(ctx: Context, mgr: AppWidgetManager, ids: IntArray) {
-        WidgetUpdater.renderPrayers(ctx, mgr, ids, design)
+        WidgetUpdater.render(ctx, mgr, ids, javaClass)
     }
 
     override fun onAppWidgetOptionsChanged(ctx: Context, mgr: AppWidgetManager, id: Int, options: Bundle?) {
-        WidgetUpdater.renderPrayers(ctx, mgr, intArrayOf(id), design)
+        WidgetUpdater.render(ctx, mgr, intArrayOf(id), javaClass)
+    }
+
+    override fun onDeleted(ctx: Context, ids: IntArray) {
+        W2Options.delete(ctx, ids)
     }
 }
 
-/** Classic: slate card, six prayers, live countdown. */
-class PrayerWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.CLASSIC)
+// The 12 widgets (v2). Class names are kept so widgets already on home screens keep working.
+
+/** Today: next prayer and the day's times. */
+class PrayerWidgetProvider : SalaadWidget()
+
+/** Countdown: time left to the next prayer. */
+class CountdownWidgetProvider : SalaadWidget()
+
+/** Minimal: one line, next prayer and its time. */
+class PillWidgetProvider : SalaadWidget()
+
+/** Glass: Today without a card, on the wallpaper. */
+class LineWidgetProvider : SalaadWidget()
+
+/** Clock: the phone's clock and the next prayer. */
+class ClockWidgetProvider : SalaadWidget()
 
 /** Mihrab: emerald niche with a gold pointed arch framing the next prayer. */
-class MihrabWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.MIHRAB)
+class MihrabWidgetProvider : SalaadWidget()
 
-/** Mosaic: zellige star-tile backdrop with prayers as tiles. */
-class MosaicWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.MOSAIC)
+/** Tile: rounded colour tile with the countdown; palette from app settings. */
+class TileWidgetProvider : SalaadWidget()
 
-/** Countdown: "To Asr" over a big live countdown. */
-class CountdownWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.COUNTDOWN)
+/** Calendar: a tear-off page with the Hijri day and the next prayer. */
+class CalendarWidgetProvider : SalaadWidget()
 
-/** Lantern (ornate): amber fanous glow inside a star-cornered frame. */
-class LanternWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.LANTERN)
+/** Hilal: its design was removed (Nov 2026); hidden from the widget list, placed ones show Today. */
+class HilalWidgetProvider : SalaadWidget()
 
-/** Celestial (ornate): starfield with a glowing crescent. */
-class CelestialWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.CELESTIAL)
+/** Day path (Horizon): the sun's path through the day. */
+class HorizonWidgetProvider : SalaadWidget()
 
-/** Line (minimal): transparent, thin type floating on the wallpaper. */
-class LineWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.LINE)
+// Merged into the 12 (hidden from the widget list on Android 9+). Kept so
+// widgets placed before still work; they draw the widget they merged into.
 
-/** Pill (minimal): a quiet capsule with a dot, name and countdown. */
-class PillWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.PILL)
+/** Old Mosaic: now draws Today. */
+class MosaicWidgetProvider : SalaadWidget()
 
-/** Tile: 1x1 / 2x2 rounded tile with a raised rim and HH:MM countdown; colour from app settings. */
-class TileWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.TILE)
+/** Old Honeycomb: now draws Today. */
+class HoneycombWidgetProvider : SalaadWidget()
 
-/** Orbit: a round 24-hour day dial; prayers as dots, "now" moving round, countdown inside. */
-class OrbitWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.ORBIT)
+/** Old Shamsa: now draws Countdown. */
+class ShamsaWidgetProvider : SalaadWidget()
 
-/** Shamsa: an eight-point Islamic star with the countdown; stretch it for the day's times. */
-class ShamsaWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.SHAMSA)
+/** Old Lantern: now draws Mihrab. */
+class LanternWidgetProvider : SalaadWidget()
 
-/** Calendar: a tear-off page with a big Hijri day, the date and the next prayer. */
-class CalendarWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.CALENDAR)
+/** Old Celestial: hidden; placed ones show Today. */
+class CelestialWidgetProvider : SalaadWidget()
 
-/** Hilal: a crescent moon that follows the Hijri day; countdown in the night sky. */
-class HilalWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.HILAL)
-
-/** Horizon: a sky dome with the sun's path, on a ground base with the text. */
-class HorizonWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.HORIZON)
-
-/** Honeycomb: one hexagon, a row of six prayer hexagons, or a honeycomb. */
-class HoneycombWidgetProvider : ResponsivePrayerWidget(WidgetUpdater.Design.HONEYCOMB)
+/** Old Orbit: now draws Day path. */
+class OrbitWidgetProvider : SalaadWidget()
 
 /** Resizable Daily Ayah & Dua card. */
 class DailyWidgetProvider : AppWidgetProvider() {
@@ -96,7 +114,7 @@ class DailyWidgetProvider : AppWidgetProvider() {
 // ----------------------------------------------------------------- renderer
 
 object WidgetUpdater {
-    enum class Design { CLASSIC, MIHRAB, MOSAIC, COUNTDOWN, LANTERN, CELESTIAL, LINE, PILL, TILE, ORBIT, SHAMSA, CALENDAR, HILAL, HORIZON, HONEYCOMB }
+    enum class Design { MIHRAB, TILE, CALENDAR, HORIZON }
 
     /**
      * One concrete layout for one size class. Flags say which view ids exist,
@@ -122,30 +140,16 @@ object WidgetUpdater {
         val tileSize: String? = null,
         /** Compact "01:24" countdown instead of "1h 24m" (small sizes). */
         val clock: Boolean = false,
-        /** Orbit: ImageView R.id.orbit_dial gets the live 24-hour dial bitmap. */
-        val dial: Boolean = false,
         /** Calendar: R.id.cal_day / cal_month (and cal_week unless [calendarDayOnly]). */
         val calendar: Boolean = false,
         val calendarDayOnly: Boolean = false,
-        /** R.id.shape_art gets drawn art: "hilal" or "horizon". */
+        /** R.id.shape_art gets drawn art: "horizon". */
         val art: String? = null,
-        /** Hilal: R.id.text_box padding follows the moon phase; values are base dp (lit side, dark side). */
-        val moonPad: IntArray? = null,
-        /** Honeycomb: R.id.hex_0..5 images switch to the gold hexagon for the current prayer. */
-        val hex: Boolean = false,
         /** Horizon wide: R.id.sun_line ("Sunrise 5:49 · Sunset 6:03"). */
         val sunLine: Boolean = false,
     )
 
     private fun specs(d: Design): List<Spec> = when (d) {
-        Design.CLASSIC -> listOf(
-            Spec(R.layout.widget_classic_s, 100f, 40f, false, false, false, true,
-                R.drawable.widget_cell, R.drawable.widget_cell_active, R.color.widget_text, R.color.widget_muted, R.color.widget_accent),
-            Spec(R.layout.widget_classic_m, 220f, 90f, true, true, false, false,
-                R.drawable.widget_cell, R.drawable.widget_cell_active, R.color.widget_text, R.color.widget_muted, R.color.widget_accent),
-            Spec(R.layout.widget_classic_l, 200f, 200f, true, true, true, true,
-                R.drawable.widget_row, R.drawable.widget_row_active, R.color.widget_text, R.color.widget_muted, R.color.widget_accent),
-        )
         Design.MIHRAB -> listOf(
             Spec(R.layout.widget_mihrab_s, 100f, 40f, false, false, true, true,
                 R.drawable.mihrab_cell, R.drawable.mihrab_cell_active, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold),
@@ -153,50 +157,6 @@ object WidgetUpdater {
                 R.drawable.mihrab_cell, R.drawable.mihrab_cell_active, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold),
             Spec(R.layout.widget_mihrab_l, 180f, 200f, true, true, true, true,
                 R.drawable.mihrab_cell, R.drawable.mihrab_cell_active, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold),
-        )
-        Design.COUNTDOWN -> listOf(
-            Spec(R.layout.widget_countdown_s, 100f, 40f, false, false, false, false,
-                0, 0, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold, namePrefix = "To "),
-            Spec(R.layout.widget_countdown_m, 140f, 100f, false, false, false, true,
-                0, 0, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold, namePrefix = "To ", timePrefix = "at "),
-            Spec(R.layout.widget_countdown_l, 220f, 150f, false, false, true, true,
-                0, 0, R.color.mihrab_text, R.color.mihrab_muted, R.color.mihrab_gold, namePrefix = "To ", timePrefix = "at "),
-        )
-        Design.LANTERN -> listOf(
-            Spec(R.layout.widget_lantern_s, 100f, 40f, false, false, true, false,
-                R.drawable.lantern_cell, R.drawable.lantern_cell_active, R.color.lantern_text, R.color.lantern_muted, R.color.lantern_gold),
-            Spec(R.layout.widget_lantern_m, 220f, 90f, true, false, true, false,
-                R.drawable.lantern_cell, R.drawable.lantern_cell_active, R.color.lantern_text, R.color.lantern_muted, R.color.lantern_gold),
-            Spec(R.layout.widget_lantern_l, 200f, 200f, true, true, true, true,
-                R.drawable.lantern_cell, R.drawable.lantern_cell_active, R.color.lantern_text, R.color.lantern_muted, R.color.lantern_gold,
-                timePrefix = "at "),
-        )
-        Design.CELESTIAL -> listOf(
-            Spec(R.layout.widget_celestial_s, 100f, 40f, false, false, false, false,
-                R.drawable.celestial_chip, R.drawable.celestial_chip_active, R.color.celestial_text, R.color.celestial_muted, R.color.celestial_gold),
-            Spec(R.layout.widget_celestial_m, 220f, 90f, true, false, true, true,
-                R.drawable.celestial_chip, R.drawable.celestial_chip_active, R.color.celestial_text, R.color.celestial_muted, R.color.celestial_gold,
-                timePrefix = "at "),
-            Spec(R.layout.widget_celestial_l, 180f, 220f, true, true, true, true,
-                R.drawable.celestial_chip, R.drawable.celestial_chip_active, R.color.celestial_text, R.color.celestial_muted, R.color.celestial_gold,
-                timePrefix = "at "),
-        )
-        Design.LINE -> listOf(
-            Spec(R.layout.widget_line_s, 100f, 40f, false, false, false, true,
-                R.drawable.line_cell, R.drawable.line_cell_active, R.color.line_text, R.color.line_muted, R.color.line_accent),
-            Spec(R.layout.widget_line_m, 140f, 90f, false, false, false, true,
-                R.drawable.line_cell, R.drawable.line_cell_active, R.color.line_text, R.color.line_muted, R.color.line_accent),
-            Spec(R.layout.widget_line_l, 160f, 180f, true, false, false, false,
-                R.drawable.line_cell, R.drawable.line_cell_active, R.color.line_text, R.color.line_muted, R.color.line_accent),
-        )
-        Design.PILL -> listOf(
-            Spec(R.layout.widget_pill_s, 100f, 30f, false, false, false, false,
-                R.drawable.pill_row, R.drawable.pill_row_active, R.color.pill_text, R.color.pill_muted, R.color.pill_accent),
-            Spec(R.layout.widget_pill_m, 160f, 80f, false, false, false, true,
-                R.drawable.pill_row, R.drawable.pill_row_active, R.color.pill_text, R.color.pill_muted, R.color.pill_accent,
-                timePrefix = "at "),
-            Spec(R.layout.widget_pill_l, 160f, 180f, true, false, false, false,
-                R.drawable.pill_row, R.drawable.pill_row_active, R.color.pill_text, R.color.pill_muted, R.color.pill_accent),
         )
         Design.TILE -> listOf(
             Spec(R.layout.widget_tile_s, 40f, 40f, false, false, false, false,
@@ -222,28 +182,6 @@ object WidgetUpdater {
                 R.drawable.tile_row, R.drawable.tile_row_active, R.color.tile_midnight_title, R.color.tile_midnight_title, R.color.tile_midnight_digits,
                 namePrefix = "To ", timePrefix = "at ", tileSize = "x"),
         )
-        // Orbit: always a true circle (the dial is a square bitmap shown fitCenter).
-        Design.ORBIT -> listOf(
-            Spec(R.layout.widget_orbit_s, 40f, 40f, false, false, false, false,
-                0, 0, R.color.orbit_text, R.color.orbit_muted, R.color.orbit_accent, clock = true, dial = true),
-            Spec(R.layout.widget_orbit_m, 110f, 110f, false, false, false, true,
-                0, 0, R.color.orbit_text, R.color.orbit_muted, R.color.orbit_accent, timePrefix = "at ", dial = true),
-            Spec(R.layout.widget_orbit_l, 180f, 180f, false, true, false, true,
-                0, 0, R.color.orbit_text, R.color.orbit_muted, R.color.orbit_accent, timePrefix = "at ", dial = true),
-        )
-        // Shamsa: star alone when square; star + the day's times when wide or tall.
-        Design.SHAMSA -> listOf(
-            Spec(R.layout.widget_shamsa_s, 40f, 40f, false, false, false, false,
-                0, 0, R.color.shamsa_text, R.color.shamsa_muted, R.color.shamsa_rim, clock = true),
-            Spec(R.layout.widget_shamsa_m, 110f, 110f, false, false, false, true,
-                0, 0, R.color.shamsa_text, R.color.shamsa_muted, R.color.shamsa_rim, timePrefix = "at "),
-            Spec(R.layout.widget_shamsa_w, 220f, 90f, true, false, false, false,
-                R.drawable.shamsa_row, R.drawable.shamsa_row_active, R.color.shamsa_ptext, R.color.shamsa_pmuted, R.color.shamsa_accent,
-                clock = true),
-            Spec(R.layout.widget_shamsa_l, 180f, 230f, true, false, false, true,
-                R.drawable.shamsa_row, R.drawable.shamsa_row_active, R.color.shamsa_ptext, R.color.shamsa_pmuted, R.color.shamsa_accent,
-                timePrefix = "at "),
-        )
         // Calendar: Hijri day page; grows into the full timetable.
         Design.CALENDAR -> listOf(
             Spec(R.layout.widget_calendar_s, 40f, 40f, false, false, false, false,
@@ -255,44 +193,18 @@ object WidgetUpdater {
             Spec(R.layout.widget_calendar_l, 180f, 230f, true, false, false, false,
                 R.drawable.cal_row, R.drawable.cal_row_active, R.color.cal_text, R.color.cal_muted, R.color.cal_accent, calendar = true),
         )
-        // Hilal: a round moon (fitCenter); text sits in the dark part of the disc.
-        Design.HILAL -> listOf(
-            Spec(R.layout.widget_hilal_s, 40f, 40f, false, false, false, false,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, clock = true, art = "hilal", moonPad = intArrayOf(10, 4)),
-            Spec(R.layout.widget_hilal_m, 110f, 110f, false, false, false, true,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, timePrefix = "at ", art = "hilal", moonPad = intArrayOf(20, 8)),
-            Spec(R.layout.widget_hilal_w, 220f, 90f, false, false, false, true,
-                0, 0, R.color.hilal_text, R.color.hilal_muted, R.color.hilal_gold, namePrefix = "Next: ", timePrefix = "at ",
-                calendar = true, calendarDayOnly = true, art = "hilal"),
-        )
         // Horizon: a 2:1 sky dome sitting on a ground base that holds the text.
         Design.HORIZON -> listOf(
             Spec(R.layout.widget_horizon_s, 40f, 40f, false, false, false, false,
                 0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, clock = true, art = "horizon"),
+            // 2x1 and other short, wide sizes: dome and countdown on the left, next prayer on the right.
+            Spec(R.layout.widget_horizon_t, 100f, 40f, false, false, false, true,
+                0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, timePrefix = "at ", clock = true, art = "horizon"),
             Spec(R.layout.widget_horizon_m, 110f, 110f, false, false, false, true,
                 0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, timePrefix = "at ", art = "horizon"),
             Spec(R.layout.widget_horizon_w, 220f, 90f, false, false, false, true,
                 0, 0, R.color.horizon_text, R.color.horizon_muted, R.color.horizon_gold, namePrefix = "Next: ", timePrefix = "at ",
                 clock = true, art = "horizon", sunLine = true),
-        )
-        // Honeycomb: vector hexagons (fitCenter), so every size keeps true hexagons.
-        Design.HONEYCOMB -> listOf(
-            Spec(R.layout.widget_honeycomb_s, 40f, 40f, false, false, false, false,
-                0, 0, R.color.hex_text, R.color.hex_muted, R.color.hex_on_gold, clock = true),
-            Spec(R.layout.widget_honeycomb_m, 110f, 110f, false, false, false, true,
-                0, 0, R.color.hex_text, R.color.hex_muted, R.color.hex_on_gold, timePrefix = "at "),
-            Spec(R.layout.widget_honeycomb_w, 220f, 90f, true, false, false, false,
-                R.drawable.hex_none, R.drawable.hex_none, R.color.hex_text, R.color.hex_muted, R.color.hex_on_gold, namePrefix = "Next: ", hex = true),
-            Spec(R.layout.widget_honeycomb_l, 180f, 200f, true, false, false, true,
-                R.drawable.hex_none, R.drawable.hex_none, R.color.hex_text, R.color.hex_muted, R.color.hex_on_gold, timePrefix = "at ", hex = true),
-        )
-        Design.MOSAIC -> listOf(
-            Spec(R.layout.widget_mosaic_s, 100f, 40f, false, false, true, true,
-                R.drawable.mosaic_tile, R.drawable.mosaic_tile_active, R.color.mosaic_text, R.color.mosaic_muted, R.color.mosaic_gold),
-            Spec(R.layout.widget_mosaic_m, 220f, 90f, true, false, false, false,
-                R.drawable.mosaic_tile, R.drawable.mosaic_tile_active, R.color.mosaic_text, R.color.mosaic_muted, R.color.mosaic_gold),
-            Spec(R.layout.widget_mosaic_l, 200f, 200f, true, true, true, false,
-                R.drawable.mosaic_tile, R.drawable.mosaic_tile_active, R.color.mosaic_text, R.color.mosaic_muted, R.color.mosaic_gold),
         )
     }
 
@@ -300,7 +212,6 @@ object WidgetUpdater {
     private val cellIds = intArrayOf(R.id.cell_0, R.id.cell_1, R.id.cell_2, R.id.cell_3, R.id.cell_4, R.id.cell_5)
     private val nameIds = intArrayOf(R.id.name_0, R.id.name_1, R.id.name_2, R.id.name_3, R.id.name_4, R.id.name_5)
     private val timeIds = intArrayOf(R.id.time_0, R.id.time_1, R.id.time_2, R.id.time_3, R.id.time_4, R.id.time_5)
-    private val hexIds = intArrayOf(R.id.hex_0, R.id.hex_1, R.id.hex_2, R.id.hex_3, R.id.hex_4, R.id.hex_5)
 
     private class Snapshot(
         val times: LongArray,
@@ -312,18 +223,10 @@ object WidgetUpdater {
         val label: String,
         val hijri: String,
         val tileTheme: String,
-        /** Start of the current interval (previous prayer), for the Orbit progress arc. */
+        /** Start of the current interval (previous prayer), for the progress bar. */
         val prevAt: Long,
-        /** Day of the Hijri month (1..30), for the Hilal moon. */
-        val hijriDay: Int = 1,
     ) {
-        private var hilalBmp: android.graphics.Bitmap? = null
         private var horizonBmp: android.graphics.Bitmap? = null
-
-        /** Hilal moon, drawn once per render and shared by every size. */
-        fun hilal(): android.graphics.Bitmap = hilalBmp ?: android.graphics.Bitmap
-            .createBitmap(ART_PX, ART_PX, android.graphics.Bitmap.Config.ARGB_8888)
-            .also { com.kulmis.salaad.widget.art.HilalArt.draw(com.kulmis.salaad.widget.art.AndroidGfx(it), hijriDay); hilalBmp = it }
 
         /** Horizon sky dome (2:1), drawn once per render and shared by every size. */
         fun horizon(): android.graphics.Bitmap = horizonBmp ?: android.graphics.Bitmap
@@ -333,33 +236,53 @@ object WidgetUpdater {
                     com.kulmis.salaad.widget.art.AndroidGfx(it), times, System.currentTimeMillis(), next)
                 horizonBmp = it
             }
-
-        /** Orbit dial, drawn once per render and shared by every size (one bitmap in the size map). */
-        private var dialBmp: android.graphics.Bitmap? = null
-        fun dial(ctx: Context): android.graphics.Bitmap =
-            dialBmp ?: OrbitDial.draw(ctx, this.times, System.currentTimeMillis(), prevAt, nextAt, next).also { dialBmp = it }
     }
 
     /** Drawn art is 360 px across: sharp up to ~4 cells, ~0.5 MB per bitmap. */
     private const val ART_PX = 360
 
+    /** What a prayer widget draws: a v2 design or one of the existing art designs. */
+    sealed class Look {
+        data class New(val kind: W2Kind) : Look()
+        data class Old(val design: Design) : Look()
+    }
+
+    /**
+     * Every prayer-widget provider and what it draws. The single list for
+     * rendering, for updates and for the minute tick (before, the tick check
+     * missed Hilal, Horizon and Honeycomb, which froze their countdown).
+     */
+    val PRAYER_PROVIDERS: Map<Class<out AppWidgetProvider>, Look> = linkedMapOf(
+        PrayerWidgetProvider::class.java to Look.New(W2Kind.TODAY),
+        CountdownWidgetProvider::class.java to Look.New(W2Kind.COUNTDOWN),
+        PillWidgetProvider::class.java to Look.New(W2Kind.MINIMAL),
+        LineWidgetProvider::class.java to Look.New(W2Kind.GLASS),
+        ClockWidgetProvider::class.java to Look.New(W2Kind.CLOCK),
+        MihrabWidgetProvider::class.java to Look.Old(Design.MIHRAB),
+        TileWidgetProvider::class.java to Look.Old(Design.TILE),
+        CalendarWidgetProvider::class.java to Look.Old(Design.CALENDAR),
+        HilalWidgetProvider::class.java to Look.New(W2Kind.TODAY), // Hilal design removed (Nov 2026): placed ones show Today
+        HorizonWidgetProvider::class.java to Look.Old(Design.HORIZON),
+        // merged ones
+        MosaicWidgetProvider::class.java to Look.New(W2Kind.TODAY),
+        HoneycombWidgetProvider::class.java to Look.New(W2Kind.TODAY),
+        ShamsaWidgetProvider::class.java to Look.New(W2Kind.COUNTDOWN),
+        LanternWidgetProvider::class.java to Look.Old(Design.MIHRAB),
+        CelestialWidgetProvider::class.java to Look.New(W2Kind.TODAY),
+        OrbitWidgetProvider::class.java to Look.Old(Design.HORIZON),
+    )
+
+    fun render(ctx: Context, mgr: AppWidgetManager, ids: IntArray, cls: Class<*>) {
+        when (val look = PRAYER_PROVIDERS[cls]) {
+            is Look.New -> renderV2(ctx, mgr, ids, look.kind)
+            is Look.Old -> renderPrayers(ctx, mgr, ids, look.design)
+            null -> Unit
+        }
+    }
+
     fun updateAll(ctx: Context) {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return
-        renderPrayers(ctx, mgr, ids(ctx, mgr, PrayerWidgetProvider::class.java), Design.CLASSIC)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, MihrabWidgetProvider::class.java), Design.MIHRAB)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, MosaicWidgetProvider::class.java), Design.MOSAIC)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CountdownWidgetProvider::class.java), Design.COUNTDOWN)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, LanternWidgetProvider::class.java), Design.LANTERN)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CelestialWidgetProvider::class.java), Design.CELESTIAL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, LineWidgetProvider::class.java), Design.LINE)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, PillWidgetProvider::class.java), Design.PILL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, TileWidgetProvider::class.java), Design.TILE)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, OrbitWidgetProvider::class.java), Design.ORBIT)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, ShamsaWidgetProvider::class.java), Design.SHAMSA)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, CalendarWidgetProvider::class.java), Design.CALENDAR)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HilalWidgetProvider::class.java), Design.HILAL)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HorizonWidgetProvider::class.java), Design.HORIZON)
-        renderPrayers(ctx, mgr, ids(ctx, mgr, HoneycombWidgetProvider::class.java), Design.HONEYCOMB)
+        for (cls in PRAYER_PROVIDERS.keys) render(ctx, mgr, ids(ctx, mgr, cls), cls)
         renderDaily(ctx, mgr, ids(ctx, mgr, DailyWidgetProvider::class.java))
         RadioWidget.update(ctx)
     }
@@ -395,32 +318,27 @@ object WidgetUpdater {
     private fun snapshot(ctx: Context, cfg: WaqtConfig): Snapshot {
         val (today, tomorrow) = AlarmScheduler.upcoming(cfg)
         val now = System.currentTimeMillis()
-        var current = -1
-        for (i in 0..5) if (today[i] != PrayerEngine.UNDEFINED && today[i] <= now) current = i
-        val upcoming = (0..5).firstOrNull { today[it] != PrayerEngine.UNDEFINED && today[it] > now }
-        val isTomorrow = upcoming == null
-        val next = upcoming ?: 0
+        val np = NextPrayer.at(today, tomorrow[0], now)
         val c = Calendar.getInstance()
         val h = Hijri.fromGregorian(c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH), cfg.hijriAdjust)
         return Snapshot(
             times = today,
-            current = current,
-            next = next,
-            nextAt = if (isTomorrow) tomorrow[0] else today[next],
-            tomorrow = isTomorrow,
+            current = np.current,
+            next = np.next,
+            nextAt = np.nextAt,
+            tomorrow = np.tomorrow,
             use24h = cfg.use24h,
             label = cfg.label.substringBefore(',').ifEmpty { L10n.s(ctx, R.string.w_here) },
-            tileTheme = cfg.tileThemeFor(current),
-            // Before Fajr the interval started at yesterday's Isha (≈ today's minus a day).
-            prevAt = if (current >= 0) today[current] else if (today[5] != PrayerEngine.UNDEFINED) today[5] - 86_400_000L else now,
+            tileTheme = cfg.tileThemeFor(np.current),
+            prevAt = np.prevAt,
             hijri = L10n.hijri(ctx, h),
-            hijriDay = h[2],
         )
     }
 
     private fun build(ctx: Context, spec: Spec, snap: Snapshot?): RemoteViews {
         val rv = RemoteViews(ctx.packageName, spec.layout)
         rv.setOnClickPendingIntent(R.id.widget_root, openApp(ctx))
+        rv.setInt(R.id.widget_root, "setLayoutDirection", L10n.layoutDirection(ctx))
         if (snap == null) {
             rv.setTextViewText(R.id.next_name, L10n.s(ctx, R.string.w_open))
             return rv
@@ -447,21 +365,7 @@ object WidgetUpdater {
             val ms = snap.nextAt - System.currentTimeMillis()
             rv.setTextViewText(R.id.countdown, if (spec.tileSize != null || spec.clock) L10n.digits(ctx, hhmm(ms)) else left(ctx, ms))
         }
-        if (spec.dial) rv.setImageViewBitmap(R.id.orbit_dial, snap.dial(ctx))
         when (spec.art) {
-            "hilal" -> {
-                rv.setImageViewBitmap(R.id.shape_art, snap.hilal())
-                spec.moonPad?.let { (lit, dark) ->
-                    // Keep the text in the dark part of the moon: more padding on the lit side.
-                    val ph = com.kulmis.salaad.widget.art.HilalArt.phase(snap.hijriDay)
-                    val d = ctx.resources.displayMetrics.density
-                    val litPx = ((lit + lit * 3f * ph.thickness) * d).toInt() // clears the crescent
-                    val darkPx = (dark * d).toInt()
-                    val v = (dark * 1.5f * d).toInt()
-                    if (ph.litRight) rv.setViewPadding(R.id.text_box, darkPx, v, litPx, v)
-                    else rv.setViewPadding(R.id.text_box, litPx, v, darkPx, v)
-                }
-            }
             "horizon" -> rv.setImageViewBitmap(R.id.shape_art, snap.horizon())
         }
         if (spec.sunLine) {
@@ -476,14 +380,14 @@ object WidgetUpdater {
             if (!spec.calendarDayOnly) rv.setTextViewText(R.id.cal_week, weekdayDate(ctx))
         }
         if (spec.cells) {
+            val lit = highlightRow(spec.tileSize != null, snap.current, snap.next)
             for (i in 0..5) {
-                val active = i == snap.current
+                val active = i == lit
                 rv.setTextViewText(nameIds[i], names[i])
                 rv.setTextViewText(timeIds[i], format(ctx, snap.times[i], snap.use24h))
                 rv.setInt(cellIds[i], "setBackgroundResource", if (active) spec.cellBgActive else spec.cellBg)
                 rv.setTextColor(timeIds[i], ctx.getColor(if (active) spec.accent else spec.text))
                 rv.setTextColor(nameIds[i], ctx.getColor(if (active) spec.accent else spec.muted))
-                if (spec.hex) rv.setImageViewResource(hexIds[i], if (active) R.drawable.hex_cell_active else R.drawable.hex_cell)
             }
         }
         // 2x2 and wide tiles: one short date line ("11 Nov · 2 Jumada al-Akhirah").
@@ -491,8 +395,75 @@ object WidgetUpdater {
             rv.setTextViewText(R.id.tile_date, "${gregorianShort(ctx)} · ${snap.hijri.substringBeforeLast(' ')}")
         }
         // After the cells loop so palette colours win.
-        if (spec.tileSize != null) applyTile(ctx, rv, spec.tileSize, snap.tileTheme, spec.nextTime, if (spec.cells) snap.current else -2)
+        if (spec.tileSize != null) applyTile(ctx, rv, spec.tileSize, snap.tileTheme, spec.nextTime, if (spec.cells) highlightRow(true, snap.current, snap.next) else -2)
         return rv
+    }
+
+    /** The v2 widgets: one layout per size (Android 12+: all sizes at once). */
+    fun renderV2(ctx: Context, mgr: AppWidgetManager, ids: IntArray, kind: W2Kind) {
+        if (ids.isEmpty()) return
+        val cfg = Store.config(ctx)
+        val snap = cfg?.let { snapshot(ctx, it) }
+        val res = L10n.res(ctx)
+        val rtl = L10n.isRtl(L10n.lang(ctx))
+        val fontScale = ctx.resources.configuration.fontScale
+        val all = W2.variants(kind)
+        AlarmScheduler.scheduleWidgetTick(ctx)
+        for (id in ids) {
+            val o = W2Options.read(ctx, id)
+            val theme = W2Themes.resolve(ctx, o, kind)
+            val m = snap?.let { v2Model(ctx, it, o) }
+            fun one(v: W2Variant) = W2.build(ctx, res, kind, v, m, theme, rtl, openApp(ctx))
+            val rv = if (Build.VERSION.SDK_INT >= 31) {
+                RemoteViews(all.associate { v -> W2.startSize(v, fontScale).let { (w, h) -> SizeF(w, h) } to one(v) })
+            } else {
+                val opts = mgr.getAppWidgetOptions(id)
+                val w = opts?.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH, 0) ?: 0
+                val h = opts?.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0) ?: 0
+                // Size not reported yet: a medium layout until the launcher tells us.
+                one(if (w == 0 || h == 0) W2.pick(all, 180f, 110f, fontScale) else W2.pick(all, w.toFloat(), h.toFloat(), fontScale))
+            }
+            mgr.updateAppWidget(id, rv)
+        }
+    }
+
+    /** The provider class of a placed widget, if it is one of ours. */
+    fun providerOf(ctx: Context, id: Int): Class<out AppWidgetProvider>? {
+        val name = AppWidgetManager.getInstance(ctx)?.getAppWidgetInfo(id)?.provider?.className ?: return null
+        return PRAYER_PROVIDERS.keys.firstOrNull { it.name == name }
+    }
+
+    /** Today's real data for the settings preview (null: no location yet). */
+    fun previewModel(ctx: Context, o: W2Options): W2Model? =
+        Store.config(ctx)?.let { v2Model(ctx, snapshot(ctx, it), o) }
+
+    private fun v2Model(ctx: Context, s: Snapshot, o: W2Options): W2Model {
+        val now = System.currentTimeMillis()
+        val names = L10n.prayers(ctx).toList()
+        val times = (0..5).map { format(ctx, s.times[it], s.use24h) }.toMutableList()
+        // After Isha the next prayer is tomorrow's Fajr: show its time in the list too.
+        if (s.tomorrow) times[0] = format(ctx, s.nextAt, s.use24h)
+        val known = s.nextAt != PrayerEngine.UNDEFINED
+        val ms = if (known) s.nextAt - now else 0L
+        val span = if (known) s.nextAt - s.prevAt else 0L
+        return W2Model(
+            names = names,
+            times = times,
+            next = s.next,
+            nextName = if (s.tomorrow) L10n.s(ctx, R.string.w_tomorrow, names[s.next]) else names[s.next],
+            nextTime = if (s.nextAt == PrayerEngine.UNDEFINED) "--:--" else com.kulmis.salaad.alarm.Notifier.clock(ctx, s.nextAt, s.use24h),
+            // No time for the next prayer (high latitudes): dashes, never a wrong "now".
+            left = if (known) left(ctx, ms) else "--",
+            leftShort = if (known) L10n.digits(ctx, hhmm(ms)) else "--:--",
+            progress = if (span > 0) (((now - s.prevAt) * 1000) / span).toInt().coerceIn(0, 1000) else 0,
+            place = s.label,
+            hijri = s.hijri,
+            weekdayDate = weekdayDate(ctx),
+            rtl = L10n.isRtl(L10n.lang(ctx)),
+            use24h = s.use24h,
+            showHijri = o.hijri,
+            showSunrise = o.sunrise,
+        )
     }
 
     fun renderDaily(ctx: Context, mgr: AppWidgetManager, ids: IntArray) {
@@ -508,6 +479,7 @@ object WidgetUpdater {
         fun build(layout: Int, withDua: Boolean): RemoteViews {
             val rv = RemoteViews(ctx.packageName, layout)
             rv.setOnClickPendingIntent(R.id.daily_root, openApp(ctx))
+            rv.setInt(R.id.daily_root, "setLayoutDirection", L10n.layoutDirection(ctx))
             rv.setTextViewText(R.id.daily_ayah_title, L10n.s(ctx, R.string.w_daily_ayah))
             if (withDua) rv.setTextViewText(R.id.daily_dua_title, L10n.s(ctx, R.string.w_daily_dua))
             if (content != null) {
@@ -535,12 +507,24 @@ object WidgetUpdater {
         return L10n.duration(ctx, mins.toLong())
     }
 
-    /** "01:06" = hours:minutes left, rounded up (matches what people expect). */
-    private fun hhmm(ms: Long): String {
+    /**
+     * "01:06" = hours:minutes left, rounded up (matches what people expect).
+     * Always Western digits here (Locale.ROOT); L10n.digits switches to
+     * Arabic-Indic only when the user chose them. Before, the phone's own
+     * locale could turn them into Arabic-Indic or Persian digits.
+     */
+    internal fun hhmm(ms: Long): String {
         if (ms <= 0) return "00:00"
         val mins = ((ms + 59_999) / 60_000).toInt()
-        return "%02d:%02d".format(mins / 60, mins % 60)
+        return "%02d:%02d".format(java.util.Locale.ROOT, mins / 60, mins % 60)
     }
+
+    /**
+     * Which row of the day's list is highlighted. Tile highlights the prayer its
+     * countdown points to ("To Maghrib" → Maghrib), like the new-look widgets; the
+     * other art widgets keep highlighting the current prayer.
+     */
+    internal fun highlightRow(tile: Boolean, current: Int, next: Int): Int = if (tile) next else current
 
     /** [current] = highlighted row for the wide layout, or -2 when there is no list. */
     private fun applyTile(ctx: Context, rv: RemoteViews, size: String, theme: String, hasTime: Boolean, current: Int) {
@@ -557,10 +541,16 @@ object WidgetUpdater {
         if (hasTime) color("sub")?.let { rv.setTextColor(R.id.next_time, it) }
         if (size == "m" || size == "w") color("sub")?.let { rv.setTextColor(R.id.tile_date, it) }
         if (size == "x") {
-            // Badge colours from the palette: a deep rim and a lighter face.
-            val (top, bottom) = BADGE[t] ?: BADGE.getValue("midnight")
-            rv.setInt(R.id.badge_rim, "setColorFilter", shade(bottom, 0.55f))
-            rv.setInt(R.id.badge_fill, "setColorFilter", mix(top, bottom, 0.55f))
+            // Badge: the palette's dark face colour as the scalloped edge, its rim colour inside. Flat.
+            val (rim, face) = BADGE[t] ?: BADGE.getValue("midnight")
+            rv.setInt(R.id.badge_rim, "setColorFilter", face)
+            rv.setInt(R.id.badge_fill, "setColorFilter", rim)
+            // City and date pills in the palette's face colour, with its text colour (Sand is light).
+            val pill = res.getIdentifier("tile_${t}_face", "drawable", pkg)
+            for (id in intArrayOf(R.id.location, R.id.hijri)) {
+                if (pill != 0) rv.setInt(id, "setBackgroundResource", pill)
+                title?.let { rv.setTextColor(id, it) }
+            }
         }
         if (size == "w" || size == "x") {
             val face = res.getIdentifier("tile_${t}_face", "drawable", pkg)
@@ -583,25 +573,18 @@ object WidgetUpdater {
 
     private val TILE_THEMES = setOf("midnight", "plum", "ocean", "sand", "graphite", "amber", "sunset")
 
-    /** Palette gradient (top, bottom) colours, as in res/drawable/tile_*_w.xml. */
+    /**
+     * Palette (rim, face) colours: the same flat colours as res/drawable/tile_* and the
+     * swatches in Settings → Appearance (lib/features/settings/settings_screen.dart).
+     */
     private val BADGE = mapOf(
-        "midnight" to (0xFF56679B.toInt() to 0xFF2A3558.toInt()),
-        "plum" to (0xFF9A6796.toInt() to 0xFF55304F.toInt()),
-        "ocean" to (0xFF55A0B8.toInt() to 0xFF2A5D72.toInt()),
-        "sand" to (0xFFF1E6D0.toInt() to 0xFFC9B48C.toInt()),
-        "graphite" to (0xFF6B7079.toInt() to 0xFF353940.toInt()),
-        "amber" to (0xFFC99A5A.toInt() to 0xFF7A5427.toInt()),
-        "sunset" to (0xFFE08A6A.toInt() to 0xFF8E3E4A.toInt()),
-    )
-
-    private fun shade(c: Int, f: Float): Int = Color.rgb(
-        (Color.red(c) * f).toInt(), (Color.green(c) * f).toInt(), (Color.blue(c) * f).toInt(),
-    )
-
-    private fun mix(a: Int, b: Int, t: Float): Int = Color.rgb(
-        (Color.red(a) + (Color.red(b) - Color.red(a)) * t).toInt(),
-        (Color.green(a) + (Color.green(b) - Color.green(a)) * t).toInt(),
-        (Color.blue(a) + (Color.blue(b) - Color.blue(a)) * t).toInt(),
+        "midnight" to (0xFF3F4D7A.toInt() to 0xFF141D3B.toInt()),
+        "plum" to (0xFF784B73.toInt() to 0xFF301834.toInt()),
+        "ocean" to (0xFF3F7E95.toInt() to 0xFF0D3242.toInt()),
+        "sand" to (0xFFDDCCAA.toInt() to 0xFFF8F1E2.toInt()),
+        "graphite" to (0xFF50555D.toInt() to 0xFF1D2025.toInt()),
+        "amber" to (0xFFA27741.toInt() to 0xFF3B2810.toInt()),
+        "sunset" to (0xFFB7645A.toInt() to 0xFF3A1725.toInt()),
     )
 
     /** "11 Nov" */
@@ -625,12 +608,7 @@ object WidgetUpdater {
     /** True if any prayer widget (not the daily card) is on the home screen. */
     fun hasPrayerWidgets(ctx: Context): Boolean {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return false
-        return listOf(
-            PrayerWidgetProvider::class.java, MihrabWidgetProvider::class.java, MosaicWidgetProvider::class.java,
-            CountdownWidgetProvider::class.java, LanternWidgetProvider::class.java, CelestialWidgetProvider::class.java,
-            LineWidgetProvider::class.java, PillWidgetProvider::class.java, TileWidgetProvider::class.java,
-            OrbitWidgetProvider::class.java, ShamsaWidgetProvider::class.java, CalendarWidgetProvider::class.java,
-        ).any { mgr.getAppWidgetIds(ComponentName(ctx, it)).isNotEmpty() }
+        return PRAYER_PROVIDERS.keys.any { mgr.getAppWidgetIds(ComponentName(ctx, it)).isNotEmpty() }
     }
 
     private fun format(ctx: Context, t: Long, use24h: Boolean): String {
@@ -643,7 +621,7 @@ object WidgetUpdater {
         return L10n.digits(ctx, "%d:%02d".format(java.util.Locale.ROOT, h12, m))
     }
 
-    private fun openApp(ctx: Context): PendingIntent = PendingIntent.getActivity(
+    fun openApp(ctx: Context): PendingIntent = PendingIntent.getActivity(
         ctx, 2, Intent(ctx, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
         PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
     )

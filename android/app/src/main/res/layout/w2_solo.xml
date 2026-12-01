@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One thing only, filling the widget (smallest sizes and very large text). -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w2_solo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:autoSizeMaxTextSize="40sp"
+    android:autoSizeMinTextSize="8sp"
+    android:autoSizeStepGranularity="0.5sp"
+    android:autoSizeTextType="uniform"
+    android:gravity="center"
+    android:maxLines="1"
+    android:textStyle="bold" />

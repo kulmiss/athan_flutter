@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Merged into another widget: kept so placed widgets keep working, hidden from the widget list (Android 9+). -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/widget_lantern_l"
-    android:previewLayout="@layout/widget_lantern_l"
-    android:minWidth="200dp"
-    android:minHeight="220dp"
-    android:minResizeWidth="110dp"
+    android:initialLayout="@layout/widget_mihrab_l"
+    android:previewLayout="@layout/widget_mihrab_l"
+    android:minWidth="180dp"
+    android:minHeight="200dp"
+    android:minResizeWidth="40dp"
     android:minResizeHeight="40dp"
     android:targetCellWidth="3"
-    android:targetCellHeight="4"
+    android:targetCellHeight="3"
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
-    android:description="@string/widget_lantern_desc"
-    android:widgetCategory="home_screen" />
+    android:description="@string/widget_mihrab_desc"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="hide_from_picker" />

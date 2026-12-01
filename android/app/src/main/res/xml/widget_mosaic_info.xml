@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Resizable: the provider swaps small / medium / large layouts by size.
-     updatePeriodMillis=0: updates are pushed at each prayer time by exact
-     alarms; the Chronometer ticks the countdown with no wake-ups. -->
+<!-- Merged into another widget: kept so placed widgets keep working, hidden from the widget list (Android 9+). -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/widget_mosaic_m"
-    android:previewLayout="@layout/widget_mosaic_m"
+    android:configure="com.kulmis.salaad.widget.WidgetSettingsActivity"
+    android:initialLayout="@layout/w2_root"
+    android:previewImage="@drawable/w2_preview_today"
     android:minWidth="250dp"
     android:minHeight="110dp"
-    android:minResizeWidth="110dp"
+    android:minResizeWidth="40dp"
     android:minResizeHeight="40dp"
     android:targetCellWidth="4"
     android:targetCellHeight="2"
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
-    android:description="@string/widget_mosaic_desc"
-    android:widgetCategory="home_screen" />
+    android:description="@string/widget_prayers_desc"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable|configuration_optional|hide_from_picker" />

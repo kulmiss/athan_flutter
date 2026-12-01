@@ -2,7 +2,72 @@
 
 Updated after every finished step. Newest task at the top.
 
-## Current task: Qibla compass not moving on a Tecno phone (29 Nov 2026)
+## Current task: bring back the Tile widget, flat colours (PR #1, branch `widgets-12`)
+
+📍 Now: Step 4 of 4 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: Tile back in the widget list; no gradients; highlights the next prayer; badge pills match the palette
+⏭️ Next: CI, then install on your phone and look
+⚠️ Waiting for me: look at it on the phone; make the repo private again
+⏱️ Time left (estimate): none
+
+- [x] 1. Tile back in the widget list (7 widgets listed)
+- [x] 2. All 7 palettes: flat rim and face, same colours as the swatches in Settings; gloss layer removed (test)
+- [x] 3. The highlighted row is the prayer the countdown points to (test); large badge pills in palette colours
+- [x] 4. Pictures of all 7 palettes × 4 sizes checked; README, spec and release notes say 7
+
+## Earlier: show only the best 6 widgets (PR #1, branch `widgets-12`)
+
+📍 Now: Step 3 of 3 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: widget list shows 6; the other 5 are hidden but keep their code; test added; all checks pass
+⏭️ Next: CI on the PR, then your look on the phone
+⚠️ Waiting for me: make the repo private again
+⏱️ Time left (estimate): none
+
+- [x] 1. Picked 6: Today, Countdown, Clock, Calendar, Ayah & Dua, Quran Radio
+- [x] 2. Hidden (code kept, placed ones keep working): Minimal, Glass, Mihrab, Tile, Horizon
+- [x] 3. Test checks the exact list (failed before, passes after); README, spec and release notes say 6
+
+## Earlier: fix the widget bugs from your phone test (PR #1, branch `widgets-12`)
+
+📍 Now: Step 6 of 6 — Done
+📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left
+✅ Just finished: fixed build installed on your Samsung A16; all 8 widgets show once and correctly after 2 minutes of updates; CI green
+⏭️ Next: your own look at the widgets (resize Horizon to 2x1), then merge PR #1
+⚠️ Waiting for me: make the repo private again
+⏱️ Time left (estimate): none
+
+- [x] 1. Read the phone: Samsung A16 (Android 16), 8 Salaad widgets, no crashes in the log
+- [x] 2. Main bug: every update (each minute) added another copy of the content. Fixed in `W2.build`; `W2ReapplyTest` failed before (64 of 64 layouts) and passes after (0 of 64). Fixes Today, Countdown, Minimal, Glass and Clock
+- [x] 3. Hilal removed from the widget list; placed Hilal / Celestial widgets show Today (11 widgets now)
+- [x] 3b. Horizon: new 2x1 layout; bigger sizes show a big countdown in the left section (it was 0 pixels tall)
+- [x] 4. Installed as an update on your phone (release build); screenshots of every home page after 2 minutes
+- [x] 5. Phone check: Today, Countdown, Minimal, Glass, Clock, Calendar and Horizon each show once, nothing stacked; the Clock shows the time
+- [x] 6. CI green (with the new update test), report updated
+
+## Earlier: 12 resizable widgets in the app language (PR #1, branch `widgets-12`)
+
+📍 Now: Step 9 of 9 — Waiting for your phone test
+📊 Progress: ▓▓▓▓▓▓▓▓▓░ 95% done / 5% left
+✅ Just finished: art widgets mirror in Arabic; Glass readable on any wallpaper; screenshot sheets; report updated; CI green
+⏭️ Next: your phone checklist on an internal-testing build, then merge and staged rollout
+⚠️ Waiting for me: the phone test; make the repo private
+⏱️ Time left (estimate): your phone test (about 1 hour)
+
+- [x] 1. Inventory of the 17 widgets; 12 approved; removed 6 stay working and hidden (Android 9+)
+- [x] 2. Baseline pushed; branch `widgets-12`; draft PR #1; CI green
+- [x] 3. Design system (`widget/v2/W2.kt`): light, dark, follow phone, Material You, opacity
+- [x] 4. Today, Countdown, Minimal, Glass, Clock: a layout per size; larger font → simpler layout
+- [x] 4b. Art widgets keep their look; mirror correctly in Arabic (110 texts aligned by widget direction)
+- [x] 5. Widget settings when placing, reconfigurable, live preview
+- [x] 6. Old providers draw their replacement; hidden from the picker on 9+
+- [x] 7. Previews, TalkBack, names and descriptions in 5 languages (drafts for review)
+- [x] 8. Tests: 55 Kotlin, all Flutter, 900+ renders without cut text, next prayer across midnight/time zones
+- [x] 9. Report and phone checklist (Salaad project), version 1.80.0 (180), release notes, rollout plan
+- [ ] 10. Phone test (you), then merge and staged rollout
+
+## Earlier: Qibla compass not moving on a Tecno phone (29 Nov 2026)
 
 📍 Now: Step 3 of 3 — Checks and docs
 📊 Progress: ▓▓▓▓▓▓▓▓▓▓ 100% done / 0% left

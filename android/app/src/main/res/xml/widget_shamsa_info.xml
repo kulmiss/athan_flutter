@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Shamsa: resize freely from 1x1 up; Android 12+ swaps layouts live while resizing. -->
+<!-- Merged into another widget: kept so placed widgets keep working, hidden from the widget list (Android 9+). -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/widget_shamsa_m"
-    android:previewLayout="@layout/widget_shamsa_m"
+    android:configure="com.kulmis.salaad.widget.WidgetSettingsActivity"
+    android:initialLayout="@layout/w2_root"
+    android:previewImage="@drawable/w2_preview_countdown"
     android:minWidth="110dp"
     android:minHeight="110dp"
     android:minResizeWidth="40dp"
@@ -11,5 +12,6 @@
     android:targetCellHeight="2"
     android:resizeMode="horizontal|vertical"
     android:updatePeriodMillis="0"
-    android:description="@string/widget_shamsa_desc"
-    android:widgetCategory="home_screen" />
+    android:description="@string/widget_countdown_desc"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable|configuration_optional|hide_from_picker" />
