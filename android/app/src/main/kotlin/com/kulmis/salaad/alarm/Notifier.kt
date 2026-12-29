@@ -205,11 +205,18 @@ object Notifier {
         return b.build()
     }
 
-    fun prayerTime(ctx: Context, prayer: Int, withSound: Boolean) {
+    /**
+     * The time a "Time for …" notification shows: the prayer's own time [at],
+     * not when the alarm arrived (a late alarm showed the wrong time).
+     * [at] = 0: no prayer time known, show now.
+     */
+    internal fun shownTime(at: Long, now: Long): Long = if (at > 0) at else now
+
+    fun prayerTime(ctx: Context, prayer: Int, withSound: Boolean, at: Long = 0L) {
         val channel = if (withSound) CH_PRAYER else CH_STATUS
         val b = builder(ctx, channel)
             .setContentTitle(L10n.s(ctx, R.string.n_time_for, L10n.prayer(ctx, prayer)))
-            .setContentText(clock(ctx, System.currentTimeMillis(), Store.config(ctx)?.use24h ?: false))
+            .setContentText(clock(ctx, shownTime(at, System.currentTimeMillis()), Store.config(ctx)?.use24h ?: false))
             .setCategory(Notification.CATEGORY_REMINDER)
             .setAutoCancel(true)
         if (Build.VERSION.SDK_INT < 26 && withSound) {
