@@ -273,12 +273,22 @@ object WidgetUpdater {
     )
 
     fun render(ctx: Context, mgr: AppWidgetManager, ids: IntArray, cls: Class<*>) {
-        when (val look = PRAYER_PROVIDERS[cls]) {
+        when (val look = PRAYER_PROVIDERS[cls]?.let { lookFor(it, hasLocation = Store.config(ctx) != null) }) {
             is Look.New -> renderV2(ctx, mgr, ids, look.kind)
             is Look.Old -> renderPrayers(ctx, mgr, ids, look.design)
             null -> Unit
         }
     }
+
+    /**
+     * What to draw. Before a location is set, the art designs (Tile, Calendar,
+     * Mihrab, Horizon) would keep their layouts' sample texts ("00:49",
+     * "Fajr 04:52", "Nairobi"): fake prayer times. They show the same
+     * "Open Salaad to set your location" card as the new designs instead.
+     * Pure (tested).
+     */
+    internal fun lookFor(look: Look, hasLocation: Boolean): Look =
+        if (look is Look.Old && !hasLocation) Look.New(W2Kind.TODAY) else look
 
     fun updateAll(ctx: Context) {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return

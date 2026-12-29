@@ -58,6 +58,19 @@ class WidgetProvidersTest {
         assertEquals(0, WidgetUpdater.highlightRow(tile = true, current = 5, next = 0))
     }
 
+    /**
+     * Before a location is set, art widgets (Tile, Calendar, Mihrab, Horizon)
+     * showed their layouts' sample texts: fake prayer times like "Fajr 04:52".
+     * They show the "Open Salaad to set your location" card instead.
+     */
+    @Test fun artWidgetsWithoutALocationShowTheSetLocationCard() {
+        for (d in WidgetUpdater.Design.values()) {
+            assertEquals(d.name, Look.New(W2Kind.TODAY), WidgetUpdater.lookFor(Look.Old(d), hasLocation = false))
+            assertEquals(d.name, Look.Old(d), WidgetUpdater.lookFor(Look.Old(d), hasLocation = true))
+        }
+        assertEquals(Look.New(W2Kind.CLOCK), WidgetUpdater.lookFor(Look.New(W2Kind.CLOCK), hasLocation = false))
+    }
+
     /** Widgets mirror for the app language, whatever the phone language is. */
     @Test fun onlyArabicIsRightToLeft() {
         assertTrue(L10n.isRtl("ar"))
