@@ -252,50 +252,29 @@ class PrayerMoment {
   final DateTime previousTime;
   final bool nextIsTomorrow;
 
+  /// Yesterday's, today's and tomorrow's prayers in time order; the next
+  /// prayer is the first one still ahead. One timeline covers every case:
+  /// Isha after midnight in early summer (Paris, 21 June: 01:07 on the 22nd),
+  /// Fajr before midnight east of a time-zone meridian (Kazan, June: 23:45 the
+  /// evening before), and missing times near the poles. Mirrors NextPrayer.kt.
   static PrayerMoment at(DateTime now, DaySchedule yesterday, DaySchedule today, DaySchedule tomorrow) {
-    // In early summer north of about 48°, Isha comes after midnight (Paris,
-    // 21 June: 01:07 on the 22nd). Until it has come, it is still the next
-    // prayer, ahead of today's Fajr. The native alarms keep it armed too.
-    final lateIsha = yesterday[Prayer.isha];
-    if (lateIsha != null && lateIsha.isAfter(now)) {
-      final firstToday = [for (final p in Prayer.values) today[p]].whereType<DateTime>().where((t) => t.isAfter(now));
-      if (firstToday.isEmpty || !lateIsha.isAfter(firstToday.first)) {
-        return PrayerMoment(
-          current: Prayer.maghrib,
-          previousTime: yesterday[Prayer.maghrib] ?? now,
-          next: Prayer.isha,
-          nextTime: lateIsha,
-          nextIsTomorrow: false,
-        );
-      }
-    }
-    Prayer? current;
-    DateTime? currentTime;
-    for (final p in Prayer.values) {
-      final t = today[p];
-      if (t != null && !t.isAfter(now)) {
-        current = p;
-        currentTime = t;
-      }
-    }
-    Prayer? next;
-    DateTime? nextTime;
-    for (final p in Prayer.values) {
-      final t = today[p];
-      if (t != null && t.isAfter(now)) {
-        next = p;
-        nextTime = t;
-        break;
-      }
-    }
-    final tomorrowFajr = tomorrow[Prayer.fajr] ?? now.add(const Duration(hours: 8));
-    final yesterdayIsha = yesterday[Prayer.isha] ?? now.subtract(const Duration(hours: 6));
+    final line = <(int, Prayer, DateTime)>[
+      for (final (day, s) in [(-1, yesterday), (0, today), (1, tomorrow)])
+        for (final p in Prayer.values)
+          if (s[p] case final t?) (day, p, t),
+    ]..sort((a, b) {
+        final byTime = a.$3.compareTo(b.$3);
+        return byTime != 0 ? byTime : a.$1.compareTo(b.$1);
+      });
+    final i = line.indexWhere((e) => e.$3.isAfter(now));
+    final next = i < 0 ? null : line[i];
+    final current = i < 0 ? (line.isEmpty ? null : line.last) : (i > 0 ? line[i - 1] : null);
     return PrayerMoment(
-      current: current ?? Prayer.isha,
-      previousTime: currentTime ?? yesterdayIsha,
-      next: next ?? Prayer.fajr,
-      nextTime: nextTime ?? tomorrowFajr,
-      nextIsTomorrow: next == null,
+      current: current?.$2 ?? Prayer.isha,
+      previousTime: current?.$3 ?? now.subtract(const Duration(hours: 6)),
+      next: next?.$2 ?? Prayer.fajr,
+      nextTime: next?.$3 ?? now.add(const Duration(hours: 8)),
+      nextIsTomorrow: next == null || next.$1 == 1,
     );
   }
 }

@@ -318,7 +318,7 @@ object WidgetUpdater {
     private fun snapshot(ctx: Context, cfg: WaqtConfig): Snapshot {
         val (today, tomorrow) = AlarmScheduler.upcoming(cfg)
         val now = System.currentTimeMillis()
-        val np = NextPrayer.at(today, tomorrow[0], now, AlarmScheduler.yesterday(cfg))
+        val np = NextPrayer.at(today, tomorrow, now, AlarmScheduler.yesterday(cfg))
         val c = Calendar.getInstance()
         val h = Hijri.fromGregorian(c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH), cfg.hijriAdjust)
         return Snapshot(

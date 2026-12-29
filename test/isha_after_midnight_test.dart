@@ -46,4 +46,22 @@ void main() {
     expect(m.current, Prayer.asr);
     expect(m.next, Prayer.maghrib);
   });
+
+  // East of its time zone's meridian, Fajr can come before midnight: Kazan
+  // (Moscow time), 22 June 2027, middle of the night: Fajr 23:45 on the 21st.
+  // At 23:50 the home screen waited for that past Fajr (and re-built every second).
+  test('Fajr before midnight is not shown as the next prayer', () {
+    DaySchedule kazan(int day) =>
+        PrayerCalculator.compute(year: 2027, month: 6, day: day, latitude: 55.79, longitude: 49.12, params: params);
+    final y = kazan(20), t = kazan(21), tm = kazan(22);
+    final at2350 = DateTime.utc(2027, 6, 21, 20, 50); // 23:50 UTC+3
+    expect(tm[Prayer.fajr]!.isBefore(at2350), isTrue, reason: 'Fajr of the 22nd is already past');
+    final m = PrayerMoment.at(at2350, y, t, tm);
+    expect(m.nextTime.isAfter(at2350), isTrue, reason: 'the next prayer must still be ahead');
+    expect(m.next, Prayer.sunrise);
+    expect(m.nextTime, tm[Prayer.sunrise]);
+    expect(m.nextIsTomorrow, isTrue);
+    expect(m.current, Prayer.fajr);
+  });
 }
+

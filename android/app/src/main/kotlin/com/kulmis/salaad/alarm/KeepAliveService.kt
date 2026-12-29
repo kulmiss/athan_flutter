@@ -8,8 +8,8 @@ import android.os.Build
 import android.os.IBinder
 import java.util.Calendar
 import com.kulmis.salaad.engine.Hijri
-import com.kulmis.salaad.engine.PrayerEngine
 import com.kulmis.salaad.engine.Store
+import com.kulmis.salaad.widget.NextPrayer
 
 /**
  * "Keep Athan running": a lightweight native foreground service (no Flutter
@@ -82,16 +82,10 @@ class KeepAliveService : Service() {
                 val (t, tomorrow) = AlarmScheduler.upcoming(cfg)
                 today = t
                 val now = System.currentTimeMillis()
-                val i = (0..5).firstOrNull { it != 1 && t[it] != PrayerEngine.UNDEFINED && t[it] > now }
-                // After midnight in early summer (north of ~48°), yesterday's Isha may still be ahead.
-                val lateIsha = AlarmScheduler.yesterday(cfg)[5].takeIf { it != PrayerEngine.UNDEFINED && it > now }
-                if (lateIsha != null && (i == null || lateIsha <= t[i])) {
-                    nextIdx = 5; nextAt = lateIsha
-                } else if (i != null) {
-                    nextIdx = i; nextAt = t[i]
-                } else if (tomorrow[0] != PrayerEngine.UNDEFINED) {
-                    nextIdx = 0; nextAt = tomorrow[0]
-                }
+                // Same timeline as the widgets (Isha after midnight, Fajr before it); Sunrise is not shown here.
+                NextPrayer.timeline(AlarmScheduler.yesterday(cfg), t, tomorrow)
+                    .firstOrNull { it.prayer != 1 && it.at > now }
+                    ?.let { nextIdx = it.prayer; nextAt = it.at }
                 val c = Calendar.getInstance()
                 // "27 Jumada al-Awwal 1448 AH" style, year included.
                 hijri = com.kulmis.salaad.L10n.s(ctx, com.kulmis.salaad.R.string.n_hijri, com.kulmis.salaad.L10n.hijri(ctx,

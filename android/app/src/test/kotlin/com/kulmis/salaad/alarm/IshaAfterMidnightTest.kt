@@ -54,4 +54,24 @@ class IshaAfterMidnightTest {
         assertEquals(0, r.next) // today's Fajr
         assertEquals(june22[0], r.nextAt)
     }
+
+    /**
+     * East of its time zone's meridian, Fajr can come before midnight: Kazan
+     * (Moscow time), 22 June 2027, middle of the night: Fajr 23:45 on the 21st.
+     * At 23:50 the "next" prayer was that Fajr, already past.
+     */
+    @Test fun fajrBeforeMidnightIsNotShownAsNext() {
+        fun kazan(d: Int) = PrayerEngine.compute(2027, 6, d, 55.79, 49.12, mwl)
+        val june21 = kazan(21)
+        val june22 = kazan(22)
+        val at2350 = PrayerEngine.utcMidnight(2027, 6, 21) + (20 * 60 + 50) * 60_000L // 23:50 UTC+3
+        assertTrue("Fajr of the 22nd is before midnight, already past", june22[0] < at2350)
+        val r = NextPrayer.at(june21, june22, at2350, yesterday = kazan(20))
+        assertTrue("the next prayer is still ahead", r.nextAt > at2350)
+        assertEquals("Sunrise of the 22nd", 1, r.next)
+        assertEquals(june22[1], r.nextAt)
+        assertTrue(r.tomorrow)
+        assertEquals("tomorrow's Fajr has started", 0, r.current)
+    }
 }
+
