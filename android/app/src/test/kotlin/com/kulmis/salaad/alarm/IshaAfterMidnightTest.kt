@@ -73,5 +73,23 @@ class IshaAfterMidnightTest {
         assertTrue(r.tomorrow)
         assertEquals("tomorrow's Fajr has started", 0, r.current)
     }
+
+    /** The widget list shows tomorrow's time in the next prayer's own row, not always in Fajr's. */
+    @Test fun widgetListPutsTomorrowsTimeInTheRightRow() {
+        fun kazan(d: Int) = PrayerEngine.compute(2027, 6, d, 55.79, 49.12, mwl)
+        val june21 = kazan(21)
+        val june22 = kazan(22)
+        val at2350 = PrayerEngine.utcMidnight(2027, 6, 21) + (20 * 60 + 50) * 60_000L
+        val r = NextPrayer.at(june21, june22, at2350, yesterday = kazan(20))
+        val rows = com.kulmis.salaad.widget.WidgetUpdater.rowTimes(june21, r.next, r.nextAt, r.tomorrow)
+        assertEquals("Fajr row keeps today's Fajr", june21[0], rows[0])
+        assertEquals("Sunrise row shows tomorrow's", june22[1], rows[1])
+        // The usual case after Isha: tomorrow's Fajr in the Fajr row.
+        val afterIsha = june21[5] + 60_000L
+        val r2 = NextPrayer.at(june21, longArrayOf(june21[5] + 3_600_000L, june22[1], june22[2], june22[3], june22[4], june22[5]), afterIsha, kazan(20))
+        val rows2 = com.kulmis.salaad.widget.WidgetUpdater.rowTimes(june21, r2.next, r2.nextAt, r2.tomorrow)
+        assertEquals(0, r2.next)
+        assertEquals(june21[5] + 3_600_000L, rows2[0])
+    }
 }
 
