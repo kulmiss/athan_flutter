@@ -190,11 +190,9 @@ class MainActivity : FlutterActivity() {
         // Once unrestricted, forget an earlier "no": if a phone update or
         // cleaner app restricts Salaad again, Fix starts with the popup again.
         if (unrestricted) prefs().edit().remove(KEY_POPUP_DECLINED).apply()
-        val notifications = if (Build.VERSION.SDK_INT >= 33) {
-            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
-        } else true
         return mapOf(
-            "notifications" to notifications,
+            // Also off when switched off in the phone settings (any Android version).
+            "notifications" to NotificationState.on(this),
             "exactAlarm" to AlarmScheduler.canScheduleExact(this),
             "batteryUnrestricted" to unrestricted,
             "dndAccess" to SilentController.hasPolicyAccess(this),
@@ -206,10 +204,10 @@ class MainActivity : FlutterActivity() {
     }
 
     private fun requestNotifications(result: MethodChannel.Result) {
-        if (Build.VERSION.SDK_INT < 33 ||
-            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
-        ) {
-            result.success(true)
+        if (NotificationState.permissionGranted(this)) {
+            // Nothing to ask; false if switched off in the phone settings, so the
+            // caller opens them (Reliability "Fix").
+            result.success(NotificationState.on(this))
             return
         }
         pendingPermission?.success(false)
@@ -220,7 +218,7 @@ class MainActivity : FlutterActivity() {
     override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults)
         if (requestCode == REQ_NOTIFICATIONS) {
-            pendingPermission?.success(grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED)
+            pendingPermission?.success(grantResults.firstOrNull() == PackageManager.PERMISSION_GRANTED && NotificationState.on(this))
             pendingPermission = null
         }
     }
