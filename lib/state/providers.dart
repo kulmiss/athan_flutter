@@ -65,6 +65,15 @@ class SettingsNotifier extends Notifier<AppSettings> {
 
   Future<void> syncNative() => NativeBridge.syncConfig(state.toNativeJson());
 
+  /// Sends a change that is still waiting in the batching pause right now.
+  /// Called when the app leaves the screen: Android may stop it before the
+  /// pause ends, and the alarms would keep the old setting.
+  void flushPendingSync() {
+    if (_syncDebounce?.isActive != true) return;
+    _syncDebounce!.cancel();
+    unawaited(syncNative());
+  }
+
   void setLocation(SavedLocation loc) => update((s) => s.copyWith(
         location: loc,
         // Pick a regional default (MWL for Somalia, Ethiopia and East Africa)

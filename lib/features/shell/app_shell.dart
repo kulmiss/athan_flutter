@@ -49,6 +49,10 @@ class _AppShellState extends ConsumerState<AppShell> with WidgetsBindingObserver
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.hidden || state == AppLifecycleState.paused || state == AppLifecycleState.detached) {
+      // Leaving the app: send a setting change that is still being batched.
+      ref.read(settingsProvider.notifier).flushPendingSync();
+    }
     if (state == AppLifecycleState.resumed) {
       ref.read(todayProvider.notifier).refresh();
       ref.invalidate(prayerMomentProvider);
