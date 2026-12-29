@@ -74,7 +74,8 @@ object W2Themes {
         return base.withAlpha(W2Options.alpha(o.opacityFor(kind))).forWallpaper()
     }
 
-    /** Material You: the wallpaper-based system palette (Android 12+). */
+    /** Material You: the wallpaper-based system palette (Android 12+; callers check). */
+    @android.annotation.TargetApi(31)
     private fun dynamic(ctx: Context, dark: Boolean): W2Theme {
         fun c(id: Int) = ctx.getColor(id)
         return if (dark) W2Theme(

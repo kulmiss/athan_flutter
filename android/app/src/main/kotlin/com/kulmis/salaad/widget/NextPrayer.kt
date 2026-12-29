@@ -19,21 +19,50 @@ object NextPrayer {
         val prevAt: Long,
     )
 
-    /** [today]: six instants (some may be UNDEFINED at high latitudes); [tomorrowFajr]: tomorrow's Fajr. */
-    fun at(today: LongArray, tomorrowFajr: Long, now: Long): Result {
+    /** One prayer instant on the timeline: [day] -1 yesterday, 0 today, 1 tomorrow; [prayer] 0..5. */
+    data class Entry(val day: Int, val prayer: Int, val at: Long)
+
+    /**
+     * Yesterday's, today's and tomorrow's prayers in time order. One timeline
+     * covers every case: Isha after midnight in early summer (Paris, 21 June:
+     * 01:07 on the 22nd), Fajr before midnight east of a time-zone meridian
+     * (Kazan, June: 23:45 the evening before), and missing times near the poles.
+     */
+    fun timeline(yesterday: LongArray, today: LongArray, tomorrow: LongArray): List<Entry> {
         val u = PrayerEngine.UNDEFINED
-        var current = -1
-        for (i in 0..5) if (today[i] != u && today[i] <= now) current = i
-        val upcoming = (0..5).firstOrNull { today[it] != u && today[it] > now }
-        val tomorrow = upcoming == null
-        val next = upcoming ?: 0
-        // Before Fajr the interval started at yesterday's Isha (about today's minus a day).
-        val lastToday = (5 downTo 0).firstOrNull { today[it] != u }
-        val prevAt = when {
-            current >= 0 -> today[current]
-            lastToday != null -> today[lastToday] - 86_400_000L
-            else -> now
-        }
-        return Result(current, next, if (tomorrow) tomorrowFajr else today[next], tomorrow, prevAt)
+        return listOf(-1 to yesterday, 0 to today, 1 to tomorrow)
+            .flatMap { (d, t) -> (0..5).filter { t[it] != u }.map { Entry(d, it, t[it]) } }
+            .sortedWith(compareBy<Entry>({ it.at }, { it.day }, { it.prayer }))
     }
+
+    /**
+     * Current and next prayer at [now]. [yesterday] null: approximated as
+     * today minus a day (enough for the interval before Fajr).
+     */
+    fun at(today: LongArray, tomorrow: LongArray, now: Long, yesterday: LongArray? = null): Result {
+        val u = PrayerEngine.UNDEFINED
+        val y = yesterday ?: LongArray(6) { if (today[it] == u) u else today[it] - 86_400_000L }
+        val line = timeline(y, today, tomorrow)
+        val i = line.indexOfFirst { it.at > now }
+        val next = line.getOrNull(i)
+        val cur = if (i < 0) line.lastOrNull() else line.getOrNull(i - 1)
+        // Before today's Fajr no prayer of today is in progress (-1), except while
+        // yesterday's Isha is still ahead: then yesterday's Maghrib is.
+        val current = when {
+            cur == null -> -1
+            cur.day == -1 && next?.day != -1 -> -1
+            else -> cur.prayer
+        }
+        return Result(
+            current = current,
+            next = next?.prayer ?: 0,
+            nextAt = next?.at ?: u,
+            tomorrow = next == null || next.day == 1,
+            prevAt = cur?.at ?: now,
+        )
+    }
+
+    /** As [at], when only tomorrow's Fajr is known. */
+    fun at(today: LongArray, tomorrowFajr: Long, now: Long, yesterday: LongArray? = null): Result =
+        at(today, LongArray(6) { if (it == 0) tomorrowFajr else PrayerEngine.UNDEFINED }, now, yesterday)
 }

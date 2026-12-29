@@ -131,6 +131,10 @@ English, Arabic (العربية), Somali (Soomaali), Afaan Oromo (Afaan Oromoo) 
   same frame.
   - Measured: **4 ms** to load and switch on the test machine (test `lang_switch_test.dart`, limit 100 ms).
 - **Android side:** it follows at the same moment.
+  - All five languages are always installed: the app bundle is **not split by language**
+    (`bundle { language { enableSplit = false } }` in `android/app/build.gradle.kts`). With Play's default split, a
+    phone in English only got the English pack, so notifications and widgets stayed English when the app was set to
+    Somali or Arabic (checked with bundletool, Dec 2026; costs about 180 KB). Test: `play_policy_test.dart`.
   - Notification texts and channel names change.
   - The next-prayer notification and the radio notification are re-posted.
   - Widgets are refreshed.
@@ -806,6 +810,26 @@ The engine uses the standard astronomical method (as PrayTimes and adhan do), wi
 refinement passes, high-latitude rules and a polar fallback (nearest 65° latitude). It was
 checked against published times for London, Oslo and the Makkah Umm al-Qura timetable.
 `flutter test` covers these cases.
+
+**Isha after midnight.** In early summer north of about 48° (Paris, London, Stockholm,
+Toronto…), Isha falls after midnight: Paris, 21 June 2027 (MWL, middle of the night):
+01:07 on the 22nd, before Fajr at 01:52. So the native alarms are armed from **yesterday** to
+today + 7 (`AlarmScheduler.WINDOW`); arming from today alone dropped last evening's Isha at the
+00:01 refresh.
+
+**Next prayer = one timeline.** The home screen (`PrayerMoment.at`), widgets and the next-prayer
+notification (`NextPrayer.timeline` / `NextPrayer.at`) sort yesterday's, today's and tomorrow's
+prayers by time; the next prayer is the first one still ahead. That covers Isha after midnight,
+Fajr **before** midnight east of a time-zone meridian (Kazan, 22 June 2027: 23:45 the evening
+before) and missing times near the poles. Tests: `isha_after_midnight_test.dart`,
+`IshaAfterMidnightTest.kt`. Both copies must agree on 1,248 shared cases (equator to the Arctic,
+solstices and equinoxes, a moment every 37 minutes): `test/fixtures/next_prayer_cases.json`,
+checked by `next_prayer_parity_test.dart` and `NextPrayerParityTest.kt`.
+
+**Cached times follow the engine.** Months of times are cached (offline, fast start). The cache
+key includes an engine version (`AppSettings.calcVersion`) and the method's numbers, so an
+update that corrects a method or the engine recomputes them instead of showing old times.
+Test: `schedule_cache_test.dart`.
 
 ---
 

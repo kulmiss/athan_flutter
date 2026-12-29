@@ -9,13 +9,7 @@ class HijriDate {
   final int month;
   final int day;
 
-  static const monthNames = [
-    'Muharram', 'Safar', "Rabi' al-Awwal", "Rabi' al-Thani", 'Jumada al-Ula',
-    'Jumada al-Akhirah', 'Rajab', "Sha'ban", 'Ramadan', 'Shawwal', "Dhu al-Qi'dah",
-    'Dhu al-Hijjah',
-  ];
-
-  /// [monthNames] is the English reference (mirrors Hijri.kt); the UI uses this.
+  /// The month's name in the app language (hijri_m1..hijri_m12 in the language files).
   String get monthName => tr('hijri_m$month');
 
   /// "14 Jumada al-Ula"

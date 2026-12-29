@@ -35,7 +35,7 @@ object L10n {
         // Override only the language (not a full copy of today's configuration),
         // so later system changes keep it and everything else stays current.
         val conf = Configuration()
-        val locale = Locale(lang)
+        val locale = Locale.forLanguageTag(lang) // en, ar, so, am, om
         conf.setLocale(locale)
         conf.setLayoutDirection(locale)
         val r = base.createConfigurationContext(conf).resources
@@ -55,7 +55,7 @@ object L10n {
      * widget settings): their XML strings and layout follow the app, not the phone.
      */
     fun wrap(base: Context): Context {
-        val locale = Locale(lang(base))
+        val locale = Locale.forLanguageTag(lang(base))
         val conf = Configuration(base.resources.configuration)
         conf.setLocale(locale)
         conf.setLayoutDirection(locale)

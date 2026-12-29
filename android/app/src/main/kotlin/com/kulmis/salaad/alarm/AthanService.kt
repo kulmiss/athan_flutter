@@ -86,8 +86,12 @@ class AthanService : Service() {
         } else {
             startForeground(Notifier.ID_ATHAN, n)
         }
-        // Quran Radio steps aside for a real Athan and resumes afterwards.
-        if (!preview) RadioService.onAthanStart()
+        // Quran Radio steps aside for a real Athan and resumes afterwards; a preview
+        // that happens to be playing stops, so two Athans never play at once.
+        if (!preview) {
+            RadioService.onAthanStart()
+            PreviewPlayer.stop()
+        }
         current = sound
         notifyState(true, sound)
         handler.removeCallbacksAndMessages(null)

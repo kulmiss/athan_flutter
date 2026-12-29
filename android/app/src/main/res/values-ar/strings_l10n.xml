@@ -172,7 +172,6 @@
     <string name="widget_pill_desc">بسيط: الصلاة القادمة ووقتها فقط.</string>
     <string name="widget_tile_desc">مربع: عدّ تنازلي للصلاة القادمة. 1×1 أو 2×2 أو اسحبه عرضًا لرؤية كل الأوقات. اختر لونه من الإعدادات، المظهر.</string>
     <string name="widget_calendar_desc">تقويم: ورقة يومية بالتاريخ الهجري والصلاة القادمة. طوّله للجدول كاملًا.</string>
-    <string name="widget_hilal_desc">هلال: قمر يتبع اليوم الهجري الليلة، مع العدّ التنازلي في سماء الليل. وسّعه للتاريخ الهجري.</string>
     <string name="widget_horizon_desc">أفق: قبة سماء بمسار الشمس. تتحرك الشمس عليها نهارًا والقمر ليلًا.</string>
     <string name="widget_radio_desc">إذاعة القرآن: تلاوة مباشرة على مدار الساعة. شغّل وأوقف وغيّر القارئ من الشاشة الرئيسية.</string>
     <string name="widget_daily_desc">آية ودعاء لليوم، دون إنترنت</string>

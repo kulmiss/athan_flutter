@@ -158,13 +158,8 @@ object PrayerEngine {
     private fun fixHour(a: Double) = a - 24.0 * floor(a / 24.0)
 }
 
-/** Mirror of lib/core/prayer/hijri.dart (tabular Kuwaiti algorithm). */
+/** Mirror of lib/core/prayer/hijri.dart (tabular Kuwaiti algorithm). Month names: L10n.hijri (translated). */
 object Hijri {
-    private val months = arrayOf(
-        "Muharram", "Safar", "Rabi' al-Awwal", "Rabi' al-Thani", "Jumada al-Ula",
-        "Jumada al-Akhirah", "Rajab", "Sha'ban", "Ramadan", "Shawwal", "Dhu al-Qi'dah", "Dhu al-Hijjah",
-    )
-
     /** Returns [year, month, day]. */
     fun fromGregorian(y: Int, m: Int, d: Int, adjustDays: Int): IntArray {
         val jd = julianDayNumber(y, m, d) + adjustDays
@@ -177,8 +172,6 @@ object Hijri {
         val day = l - (709 * month) / 24
         return intArrayOf(30 * n + j - 30, month, day)
     }
-
-    fun format(h: IntArray) = "${h[2]} ${months[h[1] - 1]} ${h[0]}"
 
     fun julianDayNumber(y: Int, m: Int, d: Int): Int {
         val a = (14 - m) / 12

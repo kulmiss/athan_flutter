@@ -27,7 +27,7 @@ class AlarmReceiver : BroadcastReceiver() {
                         // no loud Athan at the wrong time, but don't hide that the
                         // prayer time came. Ignore alarms from hours ago (after reboot).
                         late < 2 * 60 * 60_000L && cfg.modes[prayer] != "off" && prayer != 1 ->
-                            Notifier.prayerTime(ctx, prayer, withSound = false)
+                            Notifier.prayerTime(ctx, prayer, withSound = false, at = at)
                     }
                 }
                 TravelMonitor.check(ctx)
@@ -56,7 +56,7 @@ class AlarmReceiver : BroadcastReceiver() {
                 val sound = cfg?.sounds?.getOrNull(2) ?: "default"
                 Diagnostics.recordDelivery(ctx, -1, at, late)
                 if (!AthanService.start(ctx, 2, sound, preview = true, test = true, scheduledAt = at)) {
-                    Notifier.prayerTime(ctx, 2, withSound = true)
+                    Notifier.prayerTime(ctx, 2, withSound = true, at = at)
                 }
             }
             AlarmScheduler.T_REFRESH -> {
@@ -75,13 +75,13 @@ class AlarmReceiver : BroadcastReceiver() {
                 val am = ctx.getSystemService(AudioManager::class.java)
                 val quiet = am != null && am.ringerMode != AudioManager.RINGER_MODE_NORMAL
                 if (quiet && !athanWhenSilent) {
-                    Notifier.prayerTime(ctx, prayer, withSound = false)
+                    Notifier.prayerTime(ctx, prayer, withSound = false, at = at)
                 } else if (!AthanService.start(ctx, prayer, sound, scheduledAt = at)) {
                     // Foreground-service start refused (e.g. inexact alarm on Android 12+).
-                    Notifier.prayerTime(ctx, prayer, withSound = true)
+                    Notifier.prayerTime(ctx, prayer, withSound = true, at = at)
                 }
             }
-            "notify" -> Notifier.prayerTime(ctx, prayer, withSound = true)
+            "notify" -> Notifier.prayerTime(ctx, prayer, withSound = true, at = at)
             else -> Unit
         }
     }

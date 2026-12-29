@@ -436,7 +436,9 @@ class _AlertsPage extends ConsumerWidget {
           trailing: DropdownButton<int>(
             value: s.preReminder,
             underline: const SizedBox.shrink(),
-            items: const [0, 5, 10, 15, 20, 30]
+            // A saved value that is not in the list (older options, a damaged file) is
+            // listed too: DropdownButton throws when its value is not one of its items.
+            items: ({0, 5, 10, 15, 20, 30, s.preReminder}.toList()..sort())
                 .map((m) => DropdownMenuItem(value: m, child: Text(m == 0 ? tr('common_off') : tr('common_min', {'n': m}))))
                 .toList(),
             onChanged: (v) {
@@ -664,7 +666,8 @@ class _SilentPage extends ConsumerWidget {
             child: Text(tr('common_minutes', {'n': s.silentDuration}), style: const TextStyle(fontWeight: FontWeight.w600)),
           ),
           Slider(
-            value: s.silentDuration.toDouble(),
+            // A saved value outside 5..60 (older limits, a damaged file) must not break the page.
+            value: s.silentDuration.clamp(5, 60).toDouble(),
             min: 5,
             max: 60,
             divisions: 11,

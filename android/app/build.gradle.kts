@@ -38,6 +38,17 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    // The app picks its own language (Settings → Language) and native text
+    // (notifications, widgets) comes from res/values-<lang>. Play would split the
+    // bundle by language and install only the phone's languages, so a phone in
+    // English with the app in Somali got English notifications and widgets.
+    // Keep every language in the base APK (a few KB).
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+
     defaultConfig {
         // Play Store ID (permanent once uploaded). Same as the namespace and the
         // Kotlin package (com.kulmis.salaad).

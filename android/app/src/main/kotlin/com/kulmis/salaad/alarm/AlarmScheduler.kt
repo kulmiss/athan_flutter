@@ -26,7 +26,8 @@ import java.util.Calendar
  *  - Prayers set to "Off" only refresh widgets, so they use a non-waking
  *    exact alarm: no battery cost, no wake-up.
  * About 23 alarms per day at most (6 prayers, 5 reminders, 10 silent, 2
- * Ramadan) x 8 days = 184, well under Android's 500-per-app limit.
+ * Ramadan) x 9 days (yesterday + 8) = 207, well under Android's 500-per-app
+ * limit (yesterday's are mostly past, so far fewer are really armed).
  */
 object AlarmScheduler {
     const val ACTION = "com.kulmis.salaad.ALARM"
@@ -52,13 +53,32 @@ object AlarmScheduler {
     private const val SLOT_RAMADAN = 5
 
     const val DAYS = 8
+
+    /**
+     * Days armed, relative to today: from yesterday to today + 7. In early
+     * summer north of about 48° Isha comes after midnight (Paris, 21 June:
+     * 01:07 on the 22nd). Re-arming at 00:01 from today alone dropped last
+     * evening's Isha, so its Athan never sounded. Past alarms are skipped.
+     */
+    val WINDOW: IntRange = -1 until DAYS
     private const val REFRESH_CODE = 9_999
     private const val RESTORE_CODE = 9_998
     private const val TEST_CODE = 9_997
     private const val WATCHDOG_CODE = 9_996
     private const val TICK_CODE = 9_995
 
-    private fun code(day: Int, type: Int, prayer: Int) = day * 100 + type * 10 + prayer
+    /** Request code; [day] is in [WINDOW] (slot day + 1, so every code is >= 0). */
+    private fun code(day: Int, type: Int, prayer: Int) = (day + 1) * 100 + type * 10 + prayer
+
+    /** A prayer instant still to come: [day] relative to today, [prayer] 0..5. */
+    data class Pending(val day: Int, val prayer: Int, val at: Long)
+
+    /** Every prayer instant in [WINDOW] that is still ahead of [now]. Pure (tested). */
+    fun pendingPrayers(now: Long, timesForDay: (Int) -> LongArray): List<Pending> =
+        WINDOW.flatMap { d ->
+            val t = timesForDay(d)
+            (0..5).filter { t[it] != PrayerEngine.UNDEFINED && t[it] > now }.map { Pending(d, it, t[it]) }
+        }
 
     @Synchronized
     fun rescheduleAll(ctx: Context) {
@@ -67,7 +87,7 @@ object AlarmScheduler {
         val cfg = Store.config(ctx) ?: return
         val now = System.currentTimeMillis()
 
-        for (day in 0 until DAYS) {
+        for (day in WINDOW) {
             val cal = Calendar.getInstance().apply { add(Calendar.DAY_OF_YEAR, day) }
             val times = cfg.timesFor(cal)
             for (p in 0..5) {
@@ -185,6 +205,10 @@ object AlarmScheduler {
         return today to tomorrow
     }
 
+    /** Yesterday's times: after midnight its Isha can still be ahead (see [WINDOW]). */
+    fun yesterday(cfg: WaqtConfig): LongArray =
+        cfg.timesFor(Calendar.getInstance().apply { add(Calendar.DAY_OF_YEAR, -1) })
+
     fun canScheduleExact(ctx: Context): Boolean {
         if (Build.VERSION.SDK_INT < 31) return true
         return ctx.getSystemService(AlarmManager::class.java)?.canScheduleExactAlarms() == true
@@ -244,7 +268,8 @@ object AlarmScheduler {
 
     private fun cancelAll(ctx: Context, am: AlarmManager) {
         val codes = buildList {
-            for (d in 0 until DAYS) for (t in T_PRAYER..SLOT_RAMADAN) for (p in 0..5) add(code(d, t, p))
+            // One extra slot: codes from before the window started at yesterday.
+            for (d in -1..DAYS) for (t in T_PRAYER..SLOT_RAMADAN) for (p in 0..5) add(code(d, t, p))
             add(REFRESH_CODE)
             add(RESTORE_CODE)
         }

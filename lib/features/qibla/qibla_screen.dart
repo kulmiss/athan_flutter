@@ -42,7 +42,7 @@ class QiblaScreen extends ConsumerStatefulWidget {
   ConsumerState<QiblaScreen> createState() => _QiblaScreenState();
 }
 
-class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProviderStateMixin {
+class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProviderStateMixin, WidgetsBindingObserver {
   final _heading = ValueNotifier<double>(0); // what the dial shows
   final _offBy = ValueNotifier<int?>(null); // whole degrees to turn, signed; null until first reading
   final _accuracy = ValueNotifier<int>(3);
@@ -59,17 +59,36 @@ class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProv
 
   static const _alignTolerance = 3.0;
 
+  /// The app is on screen (not in the background).
+  bool _visible = true;
+
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     if (widget.active) _listen();
   }
 
   @override
   void didUpdateWidget(QiblaScreen old) {
     super.didUpdateWidget(old);
-    if (widget.active && !old.active) _listen();
+    if (widget.active && !old.active && _visible) _listen();
     if (!widget.active && old.active) _stop();
+  }
+
+  /// The compass runs only while the Qibla tab is on screen. In the background
+  /// (Home pressed) it stops: with a foreground service running (Keep the Athan
+  /// running, Quran Radio) Android would keep delivering sensor events all day.
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    final visible = state == AppLifecycleState.resumed || state == AppLifecycleState.inactive;
+    if (visible == _visible) return;
+    _visible = visible;
+    if (!visible) {
+      _stop();
+    } else if (widget.active) {
+      _listen();
+    }
   }
 
   void _listen() {
@@ -182,6 +201,7 @@ class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProv
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _stop();
     _ticker.dispose();
     _heading.dispose();
@@ -197,7 +217,7 @@ class _QiblaScreenState extends ConsumerState<QiblaScreen> with SingleTickerProv
     final hasLocation = ref.watch(settingsProvider.select((s) => s.location != null));
     // Re-subscribe with the new coordinates (magnetic declination) when the city changes.
     ref.listen(settingsProvider.select((s) => s.effectiveLocation), (_, _) {
-      if (widget.active) _listen();
+      if (widget.active && _visible) _listen();
     });
     final qibla = Qibla.bearing(loc.lat, loc.lng);
     _qibla = qibla;

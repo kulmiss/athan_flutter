@@ -26,8 +26,8 @@ object PreviewPlayer {
     fun play(ctx: Context, sound: String, prayer: Int): Boolean {
         stop()
         RadioService.stopForPreview(ctx) // never two sounds at once
+        val mp = MediaPlayer()
         return try {
-            val mp = MediaPlayer()
             mp.setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
@@ -48,6 +48,8 @@ object PreviewPlayer {
             main.postDelayed(autoStop, 30_000L)
             true
         } catch (e: Exception) {
+            // Not yet handed to [player] when prepare fails: release it here.
+            if (player !== mp) runCatching { mp.release() }
             stop()
             false
         }

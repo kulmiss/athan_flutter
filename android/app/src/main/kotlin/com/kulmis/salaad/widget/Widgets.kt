@@ -273,12 +273,22 @@ object WidgetUpdater {
     )
 
     fun render(ctx: Context, mgr: AppWidgetManager, ids: IntArray, cls: Class<*>) {
-        when (val look = PRAYER_PROVIDERS[cls]) {
+        when (val look = PRAYER_PROVIDERS[cls]?.let { lookFor(it, hasLocation = Store.config(ctx) != null) }) {
             is Look.New -> renderV2(ctx, mgr, ids, look.kind)
             is Look.Old -> renderPrayers(ctx, mgr, ids, look.design)
             null -> Unit
         }
     }
+
+    /**
+     * What to draw. Before a location is set, the art designs (Tile, Calendar,
+     * Mihrab, Horizon) would keep their layouts' sample texts ("00:49",
+     * "Fajr 04:52", "Nairobi"): fake prayer times. They show the same
+     * "Open Salaad to set your location" card as the new designs instead.
+     * Pure (tested).
+     */
+    internal fun lookFor(look: Look, hasLocation: Boolean): Look =
+        if (look is Look.Old && !hasLocation) Look.New(W2Kind.TODAY) else look
 
     fun updateAll(ctx: Context) {
         val mgr = AppWidgetManager.getInstance(ctx) ?: return
@@ -318,7 +328,7 @@ object WidgetUpdater {
     private fun snapshot(ctx: Context, cfg: WaqtConfig): Snapshot {
         val (today, tomorrow) = AlarmScheduler.upcoming(cfg)
         val now = System.currentTimeMillis()
-        val np = NextPrayer.at(today, tomorrow[0], now)
+        val np = NextPrayer.at(today, tomorrow, now, AlarmScheduler.yesterday(cfg))
         val c = Calendar.getInstance()
         val h = Hijri.fromGregorian(c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH), cfg.hijriAdjust)
         return Snapshot(
@@ -381,10 +391,11 @@ object WidgetUpdater {
         }
         if (spec.cells) {
             val lit = highlightRow(spec.tileSize != null, snap.current, snap.next)
+            val rows = rowTimes(snap.times, snap.next, snap.nextAt, snap.tomorrow)
             for (i in 0..5) {
                 val active = i == lit
                 rv.setTextViewText(nameIds[i], names[i])
-                rv.setTextViewText(timeIds[i], format(ctx, snap.times[i], snap.use24h))
+                rv.setTextViewText(timeIds[i], format(ctx, rows[i], snap.use24h))
                 rv.setInt(cellIds[i], "setBackgroundResource", if (active) spec.cellBgActive else spec.cellBg)
                 rv.setTextColor(timeIds[i], ctx.getColor(if (active) spec.accent else spec.text))
                 rv.setTextColor(nameIds[i], ctx.getColor(if (active) spec.accent else spec.muted))
@@ -437,12 +448,18 @@ object WidgetUpdater {
     fun previewModel(ctx: Context, o: W2Options): W2Model? =
         Store.config(ctx)?.let { v2Model(ctx, snapshot(ctx, it), o) }
 
+    /**
+     * The instant shown in each row of the day's list. After the day's last
+     * prayer the next one is tomorrow's (usually Fajr; Sunrise when Fajr came
+     * before midnight): its row shows tomorrow's time. Pure (tested).
+     */
+    internal fun rowTimes(today: LongArray, next: Int, nextAt: Long, tomorrow: Boolean): LongArray =
+        today.copyOf().also { if (tomorrow && nextAt != PrayerEngine.UNDEFINED) it[next] = nextAt }
+
     private fun v2Model(ctx: Context, s: Snapshot, o: W2Options): W2Model {
         val now = System.currentTimeMillis()
         val names = L10n.prayers(ctx).toList()
-        val times = (0..5).map { format(ctx, s.times[it], s.use24h) }.toMutableList()
-        // After Isha the next prayer is tomorrow's Fajr: show its time in the list too.
-        if (s.tomorrow) times[0] = format(ctx, s.nextAt, s.use24h)
+        val times = rowTimes(s.times, s.next, s.nextAt, s.tomorrow).map { format(ctx, it, s.use24h) }
         val known = s.nextAt != PrayerEngine.UNDEFINED
         val ms = if (known) s.nextAt - now else 0L
         val span = if (known) s.nextAt - s.prevAt else 0L
