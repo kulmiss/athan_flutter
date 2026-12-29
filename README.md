@@ -822,7 +822,9 @@ notification (`NextPrayer.timeline` / `NextPrayer.at`) sort yesterday's, today's
 prayers by time; the next prayer is the first one still ahead. That covers Isha after midnight,
 Fajr **before** midnight east of a time-zone meridian (Kazan, 22 June 2027: 23:45 the evening
 before) and missing times near the poles. Tests: `isha_after_midnight_test.dart`,
-`IshaAfterMidnightTest.kt`.
+`IshaAfterMidnightTest.kt`. Both copies must agree on 1,248 shared cases (equator to the Arctic,
+solstices and equinoxes, a moment every 37 minutes): `test/fixtures/next_prayer_cases.json`,
+checked by `next_prayer_parity_test.dart` and `NextPrayerParityTest.kt`.
 
 **Cached times follow the engine.** Months of times are cached (offline, fast start). The cache
 key includes an engine version (`AppSettings.calcVersion`) and the method's numbers, so an
