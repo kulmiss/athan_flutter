@@ -184,11 +184,20 @@ class AppSettings {
   SavedLocation get effectiveLocation =>
       location ?? const SavedLocation(21.422487, 39.826206, 'Makkah');
 
+  /// Bump when the prayer-time engine changes what it computes, so months
+  /// cached by an older app version are recomputed after an update.
+  static const calcVersion = 2;
+
   /// Anything that changes computed times. Used as the monthly-cache key.
+  /// The cache survives app updates, so this includes the engine version and
+  /// the method's numbers (not just its name): an update that corrects a
+  /// method must not leave the app showing old times while the native Athan,
+  /// always recomputed, uses the new ones.
   String get scheduleFingerprint {
     final l = effectiveLocation;
     return [
-      l.lat.toStringAsFixed(3), l.lng.toStringAsFixed(3), method.name,
+      'v$calcVersion', l.lat.toStringAsFixed(3), l.lng.toStringAsFixed(3), method.name,
+      method.fajrAngle, method.ishaAngle, method.ishaMinutes, method.maghribAngle, method.adjust.join(','),
       highLat.index, offsets.join(','), hijriAdjust, ramadanIsha120, asrHanafi,
     ].join('|');
   }
