@@ -811,6 +811,18 @@ refinement passes, high-latitude rules and a polar fallback (nearest 65° latitu
 checked against published times for London, Oslo and the Makkah Umm al-Qura timetable.
 `flutter test` covers these cases.
 
+**Isha after midnight.** In early summer north of about 48° (Paris, London, Stockholm,
+Toronto…), Isha falls after midnight: Paris, 21 June 2027 (MWL, middle of the night):
+01:07 on the 22nd, before Fajr at 01:52. So the native alarms are armed from **yesterday** to
+today + 7 (`AlarmScheduler.WINDOW`); arming from today alone dropped last evening's Isha at the
+00:01 refresh. The home screen, widgets and the next-prayer notification also treat it as the
+next prayer until it has come. Tests: `isha_after_midnight_test.dart`, `IshaAfterMidnightTest.kt`.
+
+**Cached times follow the engine.** Months of times are cached (offline, fast start). The cache
+key includes an engine version (`AppSettings.calcVersion`) and the method's numbers, so an
+update that corrects a method or the engine recomputes them instead of showing old times.
+Test: `schedule_cache_test.dart`.
+
 ---
 
 ## Icons

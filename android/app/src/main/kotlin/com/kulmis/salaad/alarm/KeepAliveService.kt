@@ -83,7 +83,11 @@ class KeepAliveService : Service() {
                 today = t
                 val now = System.currentTimeMillis()
                 val i = (0..5).firstOrNull { it != 1 && t[it] != PrayerEngine.UNDEFINED && t[it] > now }
-                if (i != null) {
+                // After midnight in early summer (north of ~48°), yesterday's Isha may still be ahead.
+                val lateIsha = AlarmScheduler.yesterday(cfg)[5].takeIf { it != PrayerEngine.UNDEFINED && it > now }
+                if (lateIsha != null && (i == null || lateIsha <= t[i])) {
+                    nextIdx = 5; nextAt = lateIsha
+                } else if (i != null) {
                     nextIdx = i; nextAt = t[i]
                 } else if (tomorrow[0] != PrayerEngine.UNDEFINED) {
                     nextIdx = 0; nextAt = tomorrow[0]

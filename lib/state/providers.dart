@@ -253,6 +253,22 @@ class PrayerMoment {
   final bool nextIsTomorrow;
 
   static PrayerMoment at(DateTime now, DaySchedule yesterday, DaySchedule today, DaySchedule tomorrow) {
+    // In early summer north of about 48°, Isha comes after midnight (Paris,
+    // 21 June: 01:07 on the 22nd). Until it has come, it is still the next
+    // prayer, ahead of today's Fajr. The native alarms keep it armed too.
+    final lateIsha = yesterday[Prayer.isha];
+    if (lateIsha != null && lateIsha.isAfter(now)) {
+      final firstToday = [for (final p in Prayer.values) today[p]].whereType<DateTime>().where((t) => t.isAfter(now));
+      if (firstToday.isEmpty || !lateIsha.isAfter(firstToday.first)) {
+        return PrayerMoment(
+          current: Prayer.maghrib,
+          previousTime: yesterday[Prayer.maghrib] ?? now,
+          next: Prayer.isha,
+          nextTime: lateIsha,
+          nextIsTomorrow: false,
+        );
+      }
+    }
     Prayer? current;
     DateTime? currentTime;
     for (final p in Prayer.values) {

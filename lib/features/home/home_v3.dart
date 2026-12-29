@@ -299,8 +299,10 @@ class _PrayerCardsState extends ConsumerState<PrayerCards> {
           separatorBuilder: (_, _) => const SizedBox(width: _gap),
           itemBuilder: (_, i) {
             final p = Prayer.values[i];
-            final t = today[p];
             final isNext = !m.nextIsTomorrow && p == m.next;
+            // The next prayer's own instant: after midnight in early summer the
+            // next Isha is yesterday's (in minutes), not tonight's (in a day).
+            final t = isNext ? m.nextTime : today[p];
             return SizedBox(
               width: _w,
               child: _PrayerCard(

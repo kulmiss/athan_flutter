@@ -19,12 +19,21 @@ object NextPrayer {
         val prevAt: Long,
     )
 
-    /** [today]: six instants (some may be UNDEFINED at high latitudes); [tomorrowFajr]: tomorrow's Fajr. */
-    fun at(today: LongArray, tomorrowFajr: Long, now: Long): Result {
+    /**
+     * [today]: six instants (some may be UNDEFINED at high latitudes); [tomorrowFajr]: tomorrow's Fajr.
+     * [yesterday]: yesterday's six instants. In early summer north of about 48° its Isha comes after
+     * midnight (Paris, 21 June: 01:07 on the 22nd); until then it is the next prayer, not today's Fajr.
+     */
+    fun at(today: LongArray, tomorrowFajr: Long, now: Long, yesterday: LongArray? = null): Result {
         val u = PrayerEngine.UNDEFINED
         var current = -1
         for (i in 0..5) if (today[i] != u && today[i] <= now) current = i
         val upcoming = (0..5).firstOrNull { today[it] != u && today[it] > now }
+        val lateIsha = yesterday?.get(5)?.takeIf { it != u && it > now }
+        if (lateIsha != null && (upcoming == null || lateIsha <= today[upcoming])) {
+            val maghrib = yesterday[4]
+            return Result(4, 5, lateIsha, false, if (maghrib != u) maghrib else now)
+        }
         val tomorrow = upcoming == null
         val next = upcoming ?: 0
         // Before Fajr the interval started at yesterday's Isha (about today's minus a day).
