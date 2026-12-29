@@ -131,6 +131,10 @@ English, Arabic (العربية), Somali (Soomaali), Afaan Oromo (Afaan Oromoo) 
   same frame.
   - Measured: **4 ms** to load and switch on the test machine (test `lang_switch_test.dart`, limit 100 ms).
 - **Android side:** it follows at the same moment.
+  - All five languages are always installed: the app bundle is **not split by language**
+    (`bundle { language { enableSplit = false } }` in `android/app/build.gradle.kts`). With Play's default split, a
+    phone in English only got the English pack, so notifications and widgets stayed English when the app was set to
+    Somali or Arabic (checked with bundletool, Dec 2026; costs about 180 KB). Test: `play_policy_test.dart`.
   - Notification texts and channel names change.
   - The next-prayer notification and the radio notification are re-posted.
   - Widgets are refreshed.

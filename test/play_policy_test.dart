@@ -95,4 +95,16 @@ void main() {
     // A saved choice is kept.
     expect(AppSettings.fromJson(const {'keepAlive': true}).keepAlive, isTrue);
   });
+
+  // The app picks its own language (Settings → Language), and native text
+  // (notifications, widgets) comes from res/values-<lang>. Play splits an app
+  // bundle by language and installs only the phone's own languages, so a phone
+  // in English with the app in Somali or Arabic got English notifications and
+  // widgets. Every language must stay in the base APK.
+  test('app bundle: no per-language split (in-app language switch)', () {
+    if (!hasAndroid) return markTestSkipped('android/ not in this copy');
+    final g = gradleFile.readAsStringSync();
+    expect(RegExp(r'bundle\s*\{[^}]*language\s*\{[^}]*enableSplit\s*=\s*false', dotAll: true).hasMatch(g), isTrue,
+        reason: 'android { bundle { language { enableSplit = false } } } is missing');
+  });
 }
