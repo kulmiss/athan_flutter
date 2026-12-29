@@ -164,7 +164,6 @@
     <string name="widget_pill_desc">ቀላል፦ ቀጣዩ ሶላት እና ሰዓቱ ብቻ።</string>
     <string name="widget_tile_desc">Tile፦ የቀጣዩ ሶላት ቆጠራ። 1x1፣ 2x2፣ ወይም ሁሉንም ሰዓቶች ለማየት ያስፉት። ቀለሙን በቅንብሮች፣ ገጽታ ይምረጡ።</string>
     <string name="widget_calendar_desc">ቀን መቁጠሪያ፦ የዛሬ የሂጅራ ቀን እና ቀጣይ ሶላት ያለበት ገጽ። ለሙሉ መርሐ ግብር ያርዝሙት።</string>
-    <string name="widget_hilal_desc">ሂላል፦ የዛሬ ማታን የሂጅራ ቀን የምትከተል ጨረቃ ከቆጠራ ጋር። ለሂጅራ ቀን ያስፉት።</string>
     <string name="widget_horizon_desc">አድማስ፦ የፀሐይ መንገድ ያለበት የሰማይ ጉልላት። ፀሐይ ቀን ትጓዝበታለች፣ ጨረቃ ሌሊት።</string>
     <string name="widget_radio_desc">የቁርኣን ሬዲዮ፦ የቀጥታ ቂርኣት፣ 24/7። ከመነሻ ገጹ ያጫውቱ፣ ያቁሙ እና ቃሪእ ይቀይሩ።</string>
     <string name="widget_daily_desc">የዛሬ አንቀጽ እና ዱዓ፣ ያለ ኢንተርኔት</string>

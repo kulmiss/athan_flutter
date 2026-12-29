@@ -5,4 +5,5 @@
     android:layout_height="match_parent"
     android:padding="6dp"
     android:scaleType="fitCenter"
-    android:src="@drawable/w2_ic_location" />
+    android:src="@drawable/w2_ic_location"
+    android:importantForAccessibility="no" />

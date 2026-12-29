@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Salaad</string>
+    <string name="app_name" translatable="false">Salaad</string>
     <string name="widget_prayers_desc">Today: the next prayer and all prayer times. Resize it to see more.</string>
     <string name="widget_mihrab_desc">Mihrab: the next prayer framed in a golden arch. Resize for the full day.</string>
     <string name="widget_countdown_desc">Countdown: time left to the next prayer, with a progress bar when larger.</string>
@@ -8,7 +8,6 @@
     <string name="widget_pill_desc">Minimal: just the next prayer and its time.</string>
     <string name="widget_tile_desc">Tile: countdown to the next prayer. 1x1, 2x2, or stretch it wide to see all prayer times. Pick its colour in Settings, Appearance.</string>
     <string name="widget_calendar_desc">Calendar: a tear-off page with today\'s Hijri date and the next prayer. Make it tall for the full timetable.</string>
-    <string name="widget_hilal_desc">Hilal: a crescent moon that follows tonight\'s Hijri day, with the countdown in the night sky. Make it wide for the Hijri date.</string>
     <string name="widget_horizon_desc">Horizon: a sky dome with the sun\'s path. The sun moves along it through the day, the moon at night.</string>
     <string name="widget_radio_desc">Quran Radio: live recitation, 24/7. Play, stop and change reciter from the home screen.</string>
     <string name="widget_daily_desc">A verse and a dua for today, offline</string>
